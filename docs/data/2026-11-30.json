@@ -1,0 +1,730 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T17:01+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+    "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+    "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "France 24",
+     "Politico Europe",
+     "Reuters"
+    ],
+    "published": "2026-11-30T15:46:43+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Zamykają granicę z Rosją",
+    "summary": "Estonia zamknie wszystkie drogowe przejścia graniczne z Rosją. Choć decyzja formalnie wejdzie w życie 1 grudnia, ruch zostanie wstrzymany już 30 listopada o godzinie 19 czasu lokalnego - poinformowała ambasada Estonii w Warszawie.",
+    "link": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-zamknieta-granica-miedzy-estonia-a-rosja-ph9365301/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Polsat News",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-11-30T14:20:15+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+    "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
+    "source": "BBC News",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-11-30T15:42:06+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Były prezydent Francji Sarkozy skazany przez sąd apelacyjny na 5 lat więzienia ws. funduszy z Libii",
+    "summary": "Sąd Apelacyjny w Paryżu uznał byłego prezydenta Francji Nicolasa Sarkozy'ego za winnego spisku przestępczego, którego celem było sfinansowania jego kampanii prezydenckiej przez libijską dyktaturę Mu’ammara al-Kaddafiego. Skazał polityka na 5 lat więzienia. To jedna z wielu afer, które ciągną się za byłym prezydentem.",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUdCMzlKZkpULUU4Z0lSRjJXT3dCWVVIeVVHWTJxckphUGYwM2RCUVkwSkpTa08tM1N3VVNfYkhoTzFSX1JVSlhiUEdzeHFXMlNkcU1pVXA0dVBQNDFHLU9NTTRtUDM2VmF3c1N3cGR2M1dZbVVJdmotLWR2cU1JTlJjZno3VmVwQjJjNjlBVFVQRHNMTDYyTjNhNENSSk1ZWWxPMHFhek0yQ0V6c1BpTHNodG9QMEprSmxz?oc=5",
+    "image": "http://s19.tvp.pl/images2/9/d/e/uid_9de48ed77f244de5899e947da7facd7d_width_1280_play_0_pos_0_gs_0_height_720.jpg",
+    "source": "PAP",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-11-30T14:48:56+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "summary": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+    "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press"
+    ],
+    "published": "2026-11-30T14:28:39+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Spain’s far right will play kingmaker to Alberto Núñez Feijóo. The only question is the price",
+    "summary": "Alberto Núñez Feijóo during a campaign closing rally on Friday in Seville, Spain.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZlZPWFFub3pxOU05Z2lIOVE4dmlQR2ZmcnVjalpEcndaTGVEeXM1Xzd3REtmbXpMOVNqVmlwM0hOb25oM1MzOG5LTS03RHIzQmVsSEpRRDZzekgtSXJ2bUh5d1FFb0UtNkRmS0s2TDZ3S2ZXcmJ0blJIVlVEVmdDanViUU1RcjFKaUswMjNfVDAxUHVpOVQ0VkwzdEp0YW93SGZtZW1CNFAwMFNqeVJndEFwTQ?oc=5",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-11-30T11:20:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Polska Misja Medyczna: rosyjski dron zniszczył w Charkowie pojazd naszej mobilnej kliniki",
+    "summary": "Rosyjski dron zniszczył w Charkowie samochód kliniki mobilnej Polskiej Misji Medycznej. W aucie nikogo nie było. - Dla nas najważniejsze jest, że nic nie stało się naszym pracownikom. Ale straciliśmy narzędzie pracy i pomocy najbardziej potrzebującym - komentuje Małgorzata Olasińska-Chart z PMM.",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXhOMnZMc2JITjNGcW4xUW9fNnViV2ZzZ0d4akoweFh0SUM3Y090T2ZST3V3cnNtSE9XS2JUNHVEOE9QNVlnWS1vY0NvajVwSUJFRUY4MmwxRkUydnV6YmszR0hfWDZGYzduMEl3UEtEdVk4X3BvdnRWUDhWWmwwdVJMZlBYQnU2YWQwaGFXdUJvMFRWWEUtOTBjMEhSdDU3LUFWakFqUEFWUkdKV0J4bUZKcw?oc=5",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/7c/7c6na4wjn5hiv4j9vjvcpatvru27djry.png",
+    "source": "PAP",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-11-30T10:43:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "5 lat więzienia dla byłego prezydenta Francji. 71-latek zapewniał o niewinności",
+    "summary": "Były prezydent Francji Nicolas Sarkozy został skazany w poniedziałek przez sąd apelacyjny w Paryżu na karę pięciu lat więzienia w sprawie, w której był on oskarżony o nielegalne finansowanie jego kampanii wyborczej przez Libię.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-5-lat-wiezienia-dla-bylego-prezydenta-francji-71-latek-zapew,nIdn,1028304",
+    "image": "https://rmf.rmffm.pl/news/attachments/23/06/nicolas-sarkozy-podczas-meczu-psg-le-mans-w-pazdzierniku-2026-r-636x421-2306ba9e.jpg",
+    "source": "RMF24",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-11-30T14:40:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Meta makes it easier to report illegal content, avoids EU tech fine",
+    "summary": "Meta has agreed to make content reports available in two clicks, as opposed to the 11 to 20 previously required.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclpaeHhIcGFWS2dKV3J6WW1YT3JVNDR4TjlXam9VN0hIdUdLZWtoVjJLYV9qSWRZbF9hampjSUZVblRRSk9aT045Nzl5UDJ2c19JZ2tCS1Jud0ZKR0NPQm1sUTk4c3o3WWhhSm9HQW10bmxRcUx3bVNuYTNnZ0RNRWxKMy1sWktKZGUwZFFDQ2RSY3g5b2p6WUJxZGxyODBiMHFjM3ZmV0tBV0hC?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Politico Europe"
+    ],
+    "published": "2026-11-30T11:18:34+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+    "summary": "Smoke rising from an oil refinery after a Ukrainian drone strike in Moscow in September. Kyiv has been trying to turn Russia’s immense geographic scale and far-flung military and economic assets into a liability.",
+    "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-11-30T15:48:08+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Two admit breaking into William and Catherine’s Norfolk home and stealing cufflinks",
+    "summary": "Mirgen Doku and Arilen Ndoci, who scaled drainpipe at Anmer Hall, said in court they were ‘so sorry’ Two men have apologised and asked for “forgiveness” after admitting to breaking into the Prince and Princess of Wales’s country mansion in Norfolk and stealing six pairs of cufflinks and a clock.",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/two-admit-breaking-into-william-and-catherine-norfolk-home-anmer-hall",
+    "image": "https://i.guim.co.uk/img/media/f6b523a9f71d8c35f339c0cf48cea470295fda70/665_0_2778_2223/master/2778.jpg?width=140&quality=85&auto=format&fit=max&s=07e304f50ac9e984c6e820394340a9c6",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-11-30T15:05:08+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Kent pupil referred to Prevent after singing Irish protest song at school",
+    "summary": "Parents of A-level student question whether racial stereotyping played a role in referral to counter-terrorism programme An A-level student has been referred to the counter-terrorism programme Prevent after he sang an Irish protest song at a remembrance assembly at his Kent school.",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
+    "image": "https://i.guim.co.uk/img/media/755e55d274c75f036994227e9626b0b94d2dd226/1064_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=0ece85eb8c06c3f88669365dce7dfdda",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-11-30T14:00:54+00:00",
+    "topic": "społeczeństwo"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows",
+    "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "BBC News",
+     "NPR"
+    ],
+    "published": "2026-11-30T01:22:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+    "summary": "Pakistani troops during a parade in Islamabad in 2024. The country’s Parliament declined some aid to Saudi Arabia in a previous intervention in Yemen.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-pakistan-military-chzf/29int-pakistan-military-chzf-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "Euronews",
+     "NPR",
+     "The New York Times"
+    ],
+    "published": "2026-11-29T18:58:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Is Israel's Eisenkot close to forming a government?",
+    "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "NPR"
+    ],
+    "published": "2026-11-30T10:46:05+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
+    "summary": "Myanmar has been ravaged by civil war since a 2021 coup sparked conflict between the military and various rebel factions opposed to its rule.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONXBzOTJtWGpkVjJSZU9oc0JzNmtzcllfWG52RVNWbi1mQXV2MDJmWlY2ZUhtUzNvS1RYSTlIY2lNa1kwQ1AxaUR1M1dUTVBzdTFRRndOUjd6YWp6T3pNQVBDZGpPa2tLZ1B1Q2szeVREd1d1LS1TWHdjRldHUnFSeW9URQ?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera",
+     "Euronews"
+    ],
+    "published": "2026-11-30T08:04:40+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Rugby",
+    "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBGdm1kT2tMRTRtU1BOOHN2U1otMVBuOEd1cEVKS1U0aUdGYXpwbzFmNzlMRHhHVFRFOE5fNVdnQ0xQUQ?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b691/live/b8df3350-ec45-11f1-ba15-df0a292b8db2.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News"
+    ],
+    "published": "2026-11-30T13:05:02+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
+    "summary": "Pakistan’s Zeeshan Ali has returned to Earth after a historic five-day mission aboard China’s Tiangong space station.",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Associated Press"
+    ],
+    "published": "2026-11-29T16:25:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+    "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+    "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+    "source": "BBC News",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-11-30T06:29:34+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Upadek banku za oceanem. Największy w USA od ponad dwóch lat",
+    "summary": "Amerykańskie organy regulacyjne odebrały w piątek licencję United Fidelity Bank. Aktywa, depozyty i kredyty przejął First Citizens Bank, a klienci upadłej instytucji automatycznie stają się jego klientami.",
+    "link": "https://www.money.pl/banki/najwiekszy-upadek-banku-w-usa-od-ponad-dwoch-lat-mial-aktywa-warte-prawie-6-mld-dol-7356602541058208a.html",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/2492c105-04a5-42c2-b4b1-d599558ecc04",
+    "source": "money.pl",
+    "also": [
+     "Bankier.pl"
+    ],
+    "published": "2026-11-30T14:18:14+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+    "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+    "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5ad6/live/264a1350-ecc4-11f1-99b6-a35a62fa4264.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-11-30T10:37:42+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Brazil legend Neymar passes 500 career goals",
+    "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-11-30T08:07:46+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
+    "summary": "Witnesses say ICE agent sprayed them with a chemical substance as they tried to stop arrest of a grocery store worker A masked federal immigration officer dragged a worker from inside a California grocery store like “a dog” and sprayed two people clinging on to him in an effort to stop the arrest with a chemical…",
+    "link": "https://www.theguardian.com/us-news/2026/nov/30/ice-dragged-man-california",
+    "image": "https://i.guim.co.uk/img/media/cfd5e84091274f4ab5297cb47037cf8cb109d0da/161_0_2044_1636/master/2044.jpg?width=140&quality=85&auto=format&fit=max&s=5d39a8fded14e6c4bd80d60ea9f682e7",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-11-30T15:54:36+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Burnham says he wants global agreement on AI controls – UK politics live",
+    "summary": "PM is answering committee questions on domestic and global challenges for first time Andy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns about the speed at which advanced artificial intelligence technology is moving, Downing Street said.",
+    "link": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+    "image": "https://i.guim.co.uk/img/media/f759063bb994a73d19d0d75247471dbcc3b72c83/293_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=9d07da905aac86913f5ab027c7a77aa4",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-11-30T15:52:10+00:00",
+    "topic": "technologie"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "Jedna danina zamiast PIT i składek ZUS oraz NFZ? Marcin Horała z ruchu Mateusza Morawieckiego uważa, że taki system byłby sprawiedliwszy. To pomysł, do którego Prawo i Sprawiedliwość przymierzało się już dekadę temu. Wtedy jednak z reformy zrezygnowano.",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/aa/ce/shutterstock-636x421-aacefa18.jpg",
+    "source": "PAP",
+    "also": [
+     "Bankier.pl",
+     "Polsat News",
+     "RMF24",
+     "Radio Kraków"
+    ],
+    "published": "2026-11-30T12:54:52+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Dożywocie za zabójstwo w myjni samochodowej [WIDEO]",
+    "summary": "W poniedziałek sąd ogłosił wyroki w sprawie zabójstwa w myjni samochodowej, do którego doszło w 2023 roku w Łodzi. Adam K. został skazany na dożywocie, Konrad K. - na 15 lat pozbawienia wolności.",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGlhcnp5b1ZpMVlBUF8xWXJYQVc3MXE5N0F6TWVFVVd5cEhyU3JPQ1A3eFFFLWI5QzgzVEZkb1ZlNXk3Q1dZQnJHaFMya3ZtVGNNRU1pdUp4YkNva1UyYVAxbVpPUXY4Rk5vUGwwZ251LXhleDd3SXpZWXFMR2RRb3M4bE1vQQ?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/18/eb/okarzeni-adam-k-i-konrad-k-w-siedzibie-sadu-okregowego-w-lodzi-zdj-636x421-18ebb6d7.jpg",
+    "source": "PAP",
+    "also": [
+     "RMF24",
+     "TVN24",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-11-30T12:31:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Burmistrz Miastka Jerzy Wójtowicz odwołany w referendum -",
+    "summary": "Burmistrz Miastka Jerzy Wójtowicz został odwołany ze stanowiska podczas niedzielnego referendum. Za pozbawieniem go urzędu opowiedziało się 3069 osób. Natomiast próba odwołania Rady Miejskiej w Miastku przed upływem kadencji okazała się nieudana - nie było wymaganego progu wyborczego, przez co w tej kwestii referendum…",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUp5NlB0TEp6VFJlbUFabHRFX05mS0piWXZrUVR4Z2dlc19rcWhqankxcjlIZEZMSGQxdlVjZTRKTGc2VTZONDgweVVGRWRJZXQ5Y1Z0ek9wdUxkY3hVQ3daUzE2d3U0aVcyZmJRSG9fa21DSEJoUnl3ZUVacGY5aDV1WEI3a0doS3pqcFpTMno2TWdIYkZuek1NOWxweHZrNjJn?oc=5",
+    "image": "https://i.iplsc.com/-/000NL1RHXS6GUUP0-C321.webp",
+    "source": "PAP",
+    "also": [
+     "Interia",
+     "Polsat News"
+    ],
+    "published": "2026-11-30T08:22:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "We wtorek drożej. Są nowe maksymalne ceny paliw",
+    "summary": "We wtorek litr benzyny 95 ma kosztować nie więcej niż 5,84 zł, benzyny 98 – 6,48 zł, a diesla – 7,25 zł – wynika z opublikowanego w poniedziałek obwieszczenia ministra energii. Oznacza to, że paliwa będą droższe niż w poniedziałek.",
+    "link": "https://www.rmf24.pl/fakty/ekonomia/news-we-wtorek-drozej-sa-nowe-maksymalne-ceny-paliw,nIdn,1028263",
+    "image": "https://rmf.rmffm.pl/news/attachments/49/58/znamy-nowe-maksymalne-ceny-paliw-636x421-4958ba1c.jpg",
+    "source": "RMF24",
+    "also": [
+     "Business Insider Polska",
+     "money.pl"
+    ],
+    "published": "2026-11-30T11:38:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Dorabianie emerytów i rencistów. Nowe limity",
+    "summary": "Z początkiem grudnia zmieniają się limity dorabiania dla osób pobierających wcześniejsze emerytury oraz renty. Będą mogli oni zarobić więcej bez ryzyka zmniejszenia lub zawieszenia wypłat z Zakładu Ubezpieczeń Społecznych.",
+    "link": "https://tvn24.pl/biznes/pieniadze/dorabianie-emerytow-i-rencistow-nowe-limity-st9365135?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-biuro-praca-kalkulator-finanse-shutterstock-2521118415-ph9103597/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Dziennik Gazeta Prawna",
+     "Interia"
+    ],
+    "published": "2026-11-30T13:58:53+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Po awansie do TOP 3 najbardziej medialnych marek smartfonów w Polsce realme otwiera nowy rozdział i inwestuje w gaming",
+    "summary": "Branża smartfonów przygotowuje się na wymagający 2027 rok, w którym presja kosztowa oraz rosnące ceny podzespołów będą ograniczać dostępność najtańszych urządzeń i zmuszać producentów do wyraźniejszej specjalizacji.",
+    "link": "https://businessinsider.com.pl/technologie/nowe-technologie/realme-stawia-na-gaming-nowa-strategia-i-premiery-na-rok-2027/xbfefq4",
+    "image": "https://cdn.businessinsider.com.pl/1/6V0k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NmVmYTM3N2NkOGViZWRmMWQ0YWVmNjhkOTg5MjE0Zi5qcGeSlQMAJM0EsM0Co5MFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-11-30T12:40:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Co się zmieni w prawie pracy od 1 stycznia 2027 r.? Wyższa płaca minimalna, nowe zasady L4 i inne ważne obowiązki pracodawców",
+    "summary": "Rok 2027 przyniesie zmiany w prawie pracy. Od stycznia wzrośnie minimalne wynagrodzenie, zmienią się zasady wystawiania zwolnień lekarskich osobom pracującym w kilku miejscach, a pracodawcy będą musieli uwzględnić nowe limity dotyczące pracy w wysokiej temperaturze. To jednak nie wszystko. W 2027 r.",
+    "link": "https://www.gazetaprawna.pl/praca/artykuly/11408888,co-sie-zmieni-w-prawie-pracy-od-1-stycznia-2027-r-wyzsza-placa-minimalna-nowe-zasady-l4.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN0YX/RpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcxODkyMy9maWxlcy9kemll/bi13b2xueS16YS1zd2lldG8tdy1zb2JvdGUtZ3J1ZHppZW4tMjAyNi1zdHljem/VuLTIwMjctYm96ZS1uYXJvZHplbmllLTM5MzM2MTMxLnBuZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-11-30T09:31:06.952000+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Napłynie powietrze znad Atlantyku. To zapowiedź zmiany w pogodzie",
+    "summary": "Przed nami kilka na ogół pogodnych - choć mroźnych - dni. Potem do Polski napłyną masy powietrza znad Atlantyku, które przyniosą pewną zmianę.",
+    "link": "https://tvn24.pl/tvnmeteo/pogoda/bedzie-pogodnie-a-potem-znowu-pochmurno-i-mgliscie-pogoda-na-grudzien-st9365198?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-1277306-mgla-poranek-ph8927735/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-11-30T15:52:22+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Koniec z mitem „silnej woli”. Polacy chcą odzyskiwać lekkość życia we własnym rytmie i w partnerstwie z lekarzem",
+    "summary": "Aż 85% Polaków mierzących się z nadwagą lub otyłością wie, że otyłość to choroba przewlekła . Mimo to wielu z nich wciąż odwleka rozmowę ze specjalistą, tkwiąc w pułapce przekonania, że jedyną drogą do zmiany jest „żelazna dyscyplina”.",
+    "link": "https://www.gazetaprawna.pl/biznes/zdrowie/artykuly/11409224,koniec-z-mitem-silnej-woli-polacy-chca-odzyskiwac-lekkosc-zycia.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2R/uLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMD/AwMDAwNzcxOTE4Mi9maWxlcy9mb3QtdG9tYXN6LWthcndpb/nNraS0zOTMzOTU3Mi0zOTMzOTU3OC5qcGciLCJ3IjozODQwfQ",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-11-30T15:45:25.370000+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Karol Nawrocki zawetował ustawy o aborcji. Koalicja ma już \"plan B\"",
+    "summary": "Weto prezydenta Karola Nawrockiego do ustaw aborcyjnych automatycznie uruchamia plan B rządzącej koalicji. Jego realizacja to tylko pierwszy krok na drodze, którą może podążyć rząd.",
+    "link": "https://www.newsweek.pl/polska/polityka/karol-nawrocki-zawetowal-ustawy-aborcyjne-koalicja-ma-juz-plan-b/v088vtm",
+    "image": "https://ocdn.eu/pulscms-transforms/1/w7xk9kpTURBXy9iYmNjNzgzODhjMDcyZTQ5OWFlYmFkZDdlZmZhYzcyZS5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-11-30T15:39:46+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Chińska rakieta już niedługo wejdzie w ziemską atmosferę. Ma przelecieć także nad Polską",
+    "summary": "Polska Agencja Kosmiczna wydała najnowszy komunikat w sprawie deorbitacji chińskiej rakiety Zhuque-2E. Fragmenty ważącego pięć ton członu obiektu mogą przetrwać wejście w atmosferę. Prognozowana trasa przelotu maszyny ma przebiegać także nad Polską.",
+    "link": "https://tvn24.pl/tvnmeteo/nauka/zhuque-2e-okno-sie-zaweza-kiedy-chinska-rakieta-wejdzie-w-atmosfere-st9361398?source=rss",
+    "image": "https://tvn24.pl/tvnmeteo/najnowsze/cdn-zdjecie-prognozowana-trasa-przelotu-rakiety-ph9365249/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-11-30T15:03:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Cheops pod postacią barana w Poznaniu. Nowa wystawa w Muzeum Archeologicznym pełna skarbów i zaskoczeń",
+    "summary": "Faraon Cheops zasłynął z wybudowania największej egipskiej piramidy. Mimo że był jednym z najpotężniejszych władców Egiptu, to do naszych czasów zachowała się tylko jedna rzeźba, która go przedstawia. Czy na pewno? Na nowej wystawie w Poznaniu można zobaczyć Cheopsa pod postacią… barana.",
+    "link": "https://www.national-geographic.pl/historia/cheops-pod-postacia-barana-w-poznaniu-nowa-wystawa-w-muzeum-archeologicznym-pelna-skarbow-i-zaskoczen/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/57/cheops-pod-postacia-barana-w-poznaniu-nowa-wystawa-w-muzeum-archeologicznym-pelna-skarbow-i-zaskoczen.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-11-30T14:42:42+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Nawrocki rozmawiał z Trumpem, jasna deklaracja. \"Potwierdził zobowiązania\"",
+    "summary": "Prezydent RP Karol Nawrocki rozmawiał w niedzielę z prezydentem USA Donaldem Trumpem - przekazał szef Biura Polityki Międzynarodowej Prezydenta RP Marcin Przydacz. \"Prezydent Donald Trump potwierdził zobowiązania wynikające z art. 5 NATO, zapewniając, że Polska jest i będzie bezpieczna\" - dodał prezydencki minister.",
+    "link": "https://wydarzenia.interia.pl/kraj/news-nawrocki-rozmawial-z-trumpem-jasna-deklaracja-potwierdzil-zo,nId,23580889",
+    "image": "https://i.iplsc.com/-/000NL1IXQ8X3KLD1-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-11-29T20:49:29+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Materiał, który można wzmocnić przeginaniem",
+    "summary": "Materiał, który można wzmocnić przeginaniem tryton pon., 11/30/2026 - 16:59 2 minuty",
+    "link": "https://naukawpolsce.pl/aktualnosci/news%2C116121%2Cmaterial-ktory-mozna-wzmocnic-przeginaniem.html",
+    "image": "https://naukawpolsce.pl/sites/default/files/styles/new_720_x_405/public/202611/AdobeStock_323676456.jpeg?itok=aK47i_BQ",
+    "source": "Nauka w Polsce",
+    "also": [],
+    "published": "2026-11-30T15:59:00+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Darowizna dla lotniska. Chodzi o teren warty miliony złotych",
+    "summary": "Cztery działki o łącznej powierzchni ponad 3 tys. mkw. przy ul. Powstania Listopadowego w Krakowie trafią w formie darowizny do portu lotniczego w Balicach. Wartość nieruchomości wynosi około 3,3 mln zł.",
+    "link": "https://lovekrakow.pl/darowizna-dla-lotniska-chodzi-o-teren-warty-miliony-zlotych",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2021-04/cb3fa242e5eac00781adf9d94d207572cfb286db.jpg.webp?h=c6cb2754&itok=laP8-8Vy",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-11-30T16:00:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Jak działa ogrzewanie w bloku? Najważniejsze zasady i odpowiedzi na nurtujące pytania",
+    "summary": "Kiedy zaczyna się sezon grzewczy, dlaczego płacimy za ciepło nawet w lipcu i do kogo zadzwonić, gdy w mieszkaniu jest za zimno? Miejskie Przedsiębiorstwo Energetyki Cieplnej w Krakowie wyjaśnia najważniejsze zasady działania miejskiego ogrzewania.",
+    "link": "https://lovekrakow.pl/jak-dziala-ogrzewanie-w-bloku-najwazniejsze-zasady-i-odpowiedzi-na-nurtujace-pytania",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-02/04b01a863ce8e440318c5764998bc557.JPG.webp?h=41f55a5b&itok=aRWuWZ96",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-11-30T15:59:01+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Wielu kandydatów na dyrektora miejskiej jednostki. 40 proc. nie przeszło pierwszego etapu",
+    "summary": "Blisko 30 osób zgłosiło się w konkursie na dyrektora Zarządu Infrastruktury Sportowej w Krakowie. Następca lub następczyni odwołanego po zmianie prezydenta Tomasza Marca ma rozpocząć pracę w grudniu lub styczniu.",
+    "link": "https://lovekrakow.pl/wielu-kandydatow-na-dyrektora-miejskiej-jednostki-40-proc-nie-przeszlo-pierwszego-etapu",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-06/db395e69e3662637f5956294cb3e8509.JPG.webp?h=41f55a5b&itok=7dj2ikJd",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-11-30T14:15:01+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Lądowanie w gęstszej mgle już w styczniu? Balice czekają na potwierdzenie",
+    "summary": "Druga kategoria systemu ILS na krakowskim lotnisku w Balicach najprawdopodobniej zostanie uruchomiona w styczniu - mówi Łukasz Strutyński, prezes Kraków Airport. Oznacza to, że samoloty będą mogły lądować przy znacznie ograniczonej widoczności i trudniejszych niż do teraz warunkach pogodowych.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/ladowanie-w-gestszej-mgle-juz-w-styczniu-balice-czekaja-na-potwierdzenie/188381",
+    "image": "https://radiokrakow.pl/media/article/188381/a274b920f0dc3aacd275a80e5a3eda1f.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-11-30T15:28:23+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Nie czarownica, lecz zielarka. Tylicz upamiętnił Orynę skazaną na śmierć za czary",
+    "summary": "Zbierała zioła, znała ich lecznicze właściwości, a poranną rosę zbierała do chust. W 1763 roku Oryna Pawliszanka, mieszkanka Tylicza, została skazana na śmierć za czary. Przez ponad dwa stulecia jej historia żyła w miejscowej legendzie, aż znalazła potwierdzenie w dokumentach sądowych.",
+    "link": "https://radiokrakow.pl/wiadomosci/nowy-sacz/nie-czarownica-lecz-zielarka-tylicz-upamietnil-oryne-skazana-na-smierc-za-czary/188380",
+    "image": "https://radiokrakow.pl/media/article/188380/c08f2a9c33e11219aa6b111a99fbb33f.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-11-30T15:17:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Oto jak mieszkają Sławomir i Kajra. Mają urocze gniazdko w Małopolsce pod Limanową. Ten dom robi wrażenie",
+    "summary": "Magdalena \"Kajra\" Kajrowicz i urodzony w Krakowie Sławomir Zapała od 12 lat są szczęśliwym małżeństwem i wychowują syna Kordiana. Swoim codziennym życiem chętnie dzielą się z fanami w mediach społecznościowych. Pokazują jak się urządzili.",
+    "link": "https://gazetakrakowska.pl/oto-jak-mieszkaja-slawomir-i-kajra-maja-urocze-gniazdko-w-malopolsce-pod-limanowa-ten-dom-robi-wrazenie/ar/c9-17913867",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/72/bc/650d7b0c57a8f_o,size,640x400,q,71,h,4d5b93.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-11-30T13:04:06+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Koniec epoki Orbána. Jak zmieniają się Węgry pod rządami Pétera Magyara?",
+    "summary": "Przygotowania do przyjęcia euro, rozliczanie kontraktów poprzedniej władzy, poprawa relacji z Ukrainą i ożywienie współpracy wyszehradzkiej – to główne kierunki polityki nowego rządu w Budapeszcie. Prof.",
+    "link": "https://radiokrakow.pl/podcasty/zachod-europy/koniec-epoki-orbana-jak-zmieniaja-sie-wegry-pod-rzadami-petera-magyara/188376",
+    "image": "https://radiokrakow.pl/media/article/188376/8e3ab2a3b8d8fab9a91440c3a8b94d72.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-11-30T13:58:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Kraków jak karczma zajezdna. Swoje i obce wojska, rekwizycje i zaraza doprowadziły Kraków w XVIII w. do katastrofy",
+    "summary": "MARZEC 1704. Do Krakowa wchodzą oddziały szwedzkie. Tak zaczyna się cały szereg wojskowych okupacji miasta. Początek XVIII w. jest dla Krakowa prawdziwie tragiczny.",
+    "link": "https://plus.gazetakrakowska.pl/krakow-jak-karczma-zajezdna-swoje-i-obce-wojska-rekwizycje-i-zaraza-doprowadzily-krakow-w-xviii-w-do-katastrofy/ar/c15-15482446",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/34/29/60489171c7236_o,size,640x400,q,71,h,977337.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-11-30T09:44:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Najciekawsze wróżby na ANDRZEJKI. Zarówno dla młodszych, jak i nieco starszych fanów magii",
+    "summary": "Andrzejki 2022. Lanie wosku, przebijanie kartek z imionami czy rzucanie monetą to tylko niektóre z popularnych wróżb na Andrzejki. W galerii przedstawiamy najlepsze pomysły na andrzejkowe wróżby, zarówno dla tych młodszych, jak i nieco starszych fanów magii. Niektóre z nich na pewno was zaskoczą.",
+    "link": "https://gazetakrakowska.pl/najciekawsze-wrozby-na-andrzejki-zarowno-dla-mlodszych-jak-i-nieco-starszych-fanow-magii/ar/c15-17035053",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/93/f8/636e44ec38812_o,size,640x400,q,71,h,d9f3e2.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-11-30T08:53:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "\"Zmiana zachowania jest wyraźna\". Po czym rozpoznasz, że dziecko wpadło w szpony ekstremistów? [WYJAŚNIAMY]",
+    "summary": "Głośne przypadki brutalnej przemocy z udziałem dzieci i nastolatków — w tym zamach w Krakowie oraz szkolny atak z użyciem noża — zmuszają do postawienia pytania: co dzieje się w cyfrowym świecie młodych ludzi. Sprawdziliśmy, jakie zachowania, symbole czy nowe hobby powinny wzbudzać niepokój wśród dorosłych.",
+    "link": "https://www.newsweek.pl/polska/spoleczenstwo/nowa-fala-radykalizacji-mlodziezy-po-czym-rozpoznasz-ze-dziecko-ma-z-nimi-kontakt/gj09e1y",
+    "image": "https://ocdn.eu/pulscms-transforms/1/CCwk9kpTURBXy9jZGJhMzdiYTMyYWU2OGRkMWI3OThkOTI5MjhkYzRiZi5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-11-30T06:24:31+00:00",
+    "topic": "bezpieczeństwo"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Małopolskie/ Gmina Oświęcim przejęła od starostwa XVIII-wieczny pałac",
+    "summary": "Gmina Oświęcim przyjęła w darowiźnie od miejscowego starostwa zespół pałacowo-parkowy w Grojcu. Wójt Mirosław Smolarek powiedział PAP, że w pierwszej kolejności uporządkowany zostanie park. Pałac czeka remont, ale samorząd musi znaleźć na to pieniądze.",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM3E4MC01Yl9UUmxRS3VuaGZSMnU2OHpxc2FGdVRtZFg2d19yMHc1N0w4azd6blA1ekJLUWNfYmRXcGNxSmhUeVV1VE9SM3pJbWEwR2FwSEhfTTZ1N3c1WDVBZjBtS3dQTUZpMENoVXVCLW5jaFFxbGlpVXhkQmJsOGZSeWJ2VGxBYnFnMUZhTkRxY1ltaEJUT1JFNlByQm5yeHl6NzFqelJQYVZrUGRUNE56alY2SGNpcFAwWlZvWVpGQQ?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202611/uid_a8bd59b72e85408f8e68f200bd537e62_width_900_play_0_pos_0_gs_0_height_506.jpg?itok=HhmwJSIH",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-11-30T06:47:29+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "How Art Basel Miami Beach Keeps Its Edge",
+    "summary": "Director Bridget Finn joins the pod to talk new floor plans, new collectors, and new real estate deals.",
+    "link": "https://news.artnet.com/multimedia/art-market-minute-nov-30-2842033",
+    "image": null,
+    "source": "Artnet News",
+    "also": [
+     "ARTnews"
+    ],
+    "published": "2026-11-30T14:09:35+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Victoria and Albert Museum agrees to pursue London Living Wage accreditation in agreement with union members",
+    "summary": "The concessions with Prospect and PCS union members also include pay raises from 3.6-10.99% across the London museum network, and water bottles and seating for V&A East Storehouse staff",
+    "link": "https://www.theartnewspaper.com/2026/11/30/victoria-and-albert-museum-agrees-to-pursue-london-living-wage-accreditation-in-agreement-with-union-members",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/4270dc926e6fce0292b0037c2b0b9b99096cf767-6450x4838.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-11-30T13:11:20+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Outcry as home of historic Latin American art centre in Paris put up for sale",
+    "summary": "The buildings housing the Maison de l’Amérique latine have been put on the market for €100m, with no requirement that they continue to house a cultural venue after 2030",
+    "link": "https://www.theartnewspaper.com/2026/11/30/home-of-historic-latin-american-art-centre-in-paris-put-up-for-sale-provoking-outcry",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/7cc2ae5e5463673ffca169d89ad549a68a6c2f5a-3612x2676.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-11-30T15:50:49+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "East Java protests and Kashmiri fog: photos of the day – Monday",
+    "summary": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world",
+    "link": "https://www.theguardian.com/news/gallery/2026/nov/30/east-java-protests-and-kashmiri-fog-photos-of-the-day-monday",
+    "image": "https://i.guim.co.uk/img/media/195c8495baadcd17abe06d34c057431201d1f50f/0_0_5000_4000/master/5000.png?width=140&quality=85&auto=format&fit=max&s=82efc4232efafb6ba0d803d7b92c201e",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-11-30T13:45:11+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+    "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
+    "link": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-11-30T14:36:25+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Rob Brydon and Gruffalo creator Julia Donaldson join Hay Festival 40th anniversary line-up",
+    "summary": "The annual festival begins 27 May and features chef Rick Stein and children's author Michael Rosen.",
+    "link": "https://www.bbc.co.uk/news/articles/c6lym94xm4n2o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4be7/live/eb972dc0-ecc2-11f1-b324-798a232d0975.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-11-30T12:12:13+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "‘I was considered a one-hit wonder’: Bruce Springsteen in the 70s – in pictures",
+    "summary": "In 1978, Bruce Springsteen was at a crossroads. While his Born to Run album had made him a star overnight, he spent years in a bitter legal dispute with Mike Appel, his ex-manager and producer.",
+    "link": "https://www.theguardian.com/music/gallery/2026/nov/30/bruce-springsteen-e-street-band-photo-book",
+    "image": "https://i.guim.co.uk/img/media/a2b7539e381db1f6427ded1a95fc43e1c0972bd3/0_32_960_768/master/960.jpg?width=140&quality=85&auto=format&fit=max&s=25d9057a8e07e648ccdd95a919d36dd6",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-11-30T11:00:58+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Twórczość Lupy, Quesne'a, Czapskiego, Mirgi-Tas i Muter częścią Sezonu Polska-Francja 2027",
+    "summary": "Spektakle Krystiana Lupy i Philippe’a Quesne’a, wystawy sztuki Józefa Czapskiego, Małgorzaty Mirgi-Tas i Meli Muter, koncerty eksperymentalnej muzyki elektronicznej w ramach festiwalu Unsound, artystyczne wymiany rezydencyjne to tylko niektóre z licznych wydarzeń zaplanowanych w ramach Sezonu Polska-Francja 2027.",
+    "link": "https://dzieje.pl/wiadomosci/tworczosc-lupy-quesnea-czapskiego-mirgi-tas-i-muter-czescia-sezonu-polska-francja-2027",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202611/pap_20120607_10Y.jpg?h=7a778d8e&itok=6fQ3W3Ts",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-11-30T06:50:16+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Laureatka Oscara zdradziła, dlaczego polskie kino jest jej bliskie. Wspomniała Wajdę",
+    "summary": "Tilda Swinton odwiedziła Polskę w ramach promocji wyjątkowej wystawy. Wzięła również udział w otwarciu warszawskiego kina. - Potrzebujemy kin bardziej niż kiedykolwiek. Wszyscy jesteśmy głodni wielkiego ekranu, a ten głód będzie tylko rósł - mówiła w rozmowie z dziennikarzami.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,33156606,laureatka-oscara-zdradzila-dlaczego-polskie-kino-jest-jej-bliskie.html",
+    "image": "https://bi.im-g.pl/im/4f/9e/1f/z33156943IHG,Andrzej-Wajda---Tilda-Swinton.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-11-30T09:34:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Daniel Craig o początkach grania Bonda: Czujesz, że już nigdy nie wyjdziesz",
+    "summary": "W listopadzie dowiedzieliśmy się, że kolejnym odtwórcą roli Jamesa Bonda będzie Robert Pattinson. To pierwszy tak rozpoznawalny aktor, który zagra 007 - do tej pory rolę dostawali mniej znani, dla których występ w serii był trampoliną do ogólnoświatowej sławy. Jak początki tej filmowej przygody wspominał Daniel Craig?",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,31504333,daniel-craig-o-poczatkach-grania-bonda-czujesz-ze-juz-nigdy.html",
+    "image": "https://bi.im-g.pl/im/27/9e/1f/z33156647IHG,Daniel-Craig.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-11-30T08:20:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Dzieci Clinta Eastwooda mają dość. \"Pracował przez całe życie\"",
+    "summary": "Po ponad siedmiu dekadach spędzonych w Hollywood Clint Eastwood zwolnił tempo. Legenda kina, która w maju skończyła 96 lat, coraz więcej czasu poświęca rodzinie i odpoczynkowi. Jak przyznają jego dzieci, namówienie go do emerytury wcale nie było jednak łatwe.",
+    "link": "https://kultura.onet.pl/wiadomosci/clint-eastwood-na-emeryturze-rodzina-pilnuje-by-nie-wrocil-do-pracy/0qf6kpn",
+    "image": "https://cdn.kultura.onet.pl/1/CwPk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMTg4NDA1YzJmNTQ5MWNhMTY3MTVhMmM1OTQ4MWFmOS5qcGeSlQMAzM3NCSvNBSmTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-11-30T15:35:46+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Bielskie muzeum prezentuje obraz „Dziewczęta Wilamowickie” Bunscha",
+    "summary": "Obraz „Dziewczęta Wilamowickie” Adama Bunscha został wystawiony w bielskim Muzeum Historycznym na Zamku Sułkowskich. Spotkanie z córka jednej ze sportretowanych przez artystę kobiet zaplanowano na 10 grudnia.",
+    "link": "https://dzieje.pl/dzieje-sie/bielskie-muzeum-prezentuje-obraz-dziewczeta-wilamowickie-bunscha",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202611/wilamowickie.jpg?itok=4wSJySRF",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-11-29T10:40:11+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Japonia sprzed 100 lat na drzeworytach Kawase Hasuiego – w Muzeum Manggha",
+    "summary": "Drzeworyty Kawase Hasuiego, przedstawiające japońskie pejzaże sprzed około 100 lat, składają się na wystawę „Szepty deszczu, cisza śniegu” w Muzeum Sztuki i Techniki Japońskiej Manggha. Ekspozycja od niedzieli (29 listopada) jest dostępna dla zwiedzających.",
+    "link": "https://dzieje.pl/wiadomosci/japonia-sprzed-100-lat-na-drzeworytach-kawase-hasuiego-w-muzeum-manggha",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202611/manggha_hasui.jpeg?h=225cd4f8&itok=yTzuiKp8",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-11-29T10:24:39+00:00",
+    "topic": "muzea"
+   }
+  ]
+ }
+}
