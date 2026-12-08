@@ -1,0 +1,727 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T16:50+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Far right takes power in German state for first time since World War Two",
+    "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "Financial Times",
+     "NPR",
+     "Politico Europe"
+    ],
+    "published": "2026-12-08T15:00:06+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+    "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+    "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg",
+    "source": "BBC News",
+    "also": [
+     "ARTnews",
+     "Euronews Culture",
+     "The New York Times"
+    ],
+    "published": "2026-12-07T13:43:25+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Zelenskyy urges pressure on Russia after Trump threatened to cut US aid to Ukraine",
+    "summary": "Speaking in London, Zelenskyy said Russia is the \"weakest\" it has been on the battlefield in years. On Tuesday, the Ukrainian president headed for Finland to host an international security summit. DW has the latest.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
+    "image": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg",
+    "source": "Associated Press",
+    "also": [
+     "Deutsche Welle",
+     "France 24"
+    ],
+    "published": "2026-12-08T14:43:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Belgian woman escapes prison after swapping places with teenage daughter",
+    "summary": "Jessica Lancini swapped clothes and places with her teenage daughter on Sunday in order to escape prison in Belgium.",
+    "link": "https://www.bbc.co.uk/news/videos/cm9d7444l0d6o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ead8/live/50fc6b80-f263-11f1-99b6-a35a62fa4264.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "The New York Times"
+    ],
+    "published": "2026-12-07T17:32:07+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "First far-right politician elected as German state premier since Nazi era – video",
+    "summary": "The AfD’s Ulrich Siegmund was elected as the Saxony-Anhalt premier on Tuesday. The 36-year-old former fragrance salesperson received 44 votes in the second round of a secret ballot, meaning several MPs from other parties defied their party line to support him.",
+    "link": "https://www.theguardian.com/world/video/2026/dec/08/first-far-right-politician-elected-as-german-state-premier-since-nazi-era-video",
+    "image": "https://i.guim.co.uk/img/media/52d6944f1c2becb0061b51e938e94e01c9cc0fe7/106_0_2173_1739/master/2173.jpg?width=140&quality=85&auto=format&fit=max&s=ffd15c1daa2c53ba82a60a5473a19162",
+    "source": "The Guardian",
+    "also": [
+     "France 24"
+    ],
+    "published": "2026-12-08T15:25:31+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Atak na infrastrukturę Starlink w Polsce. Dwaj obywatele Turcji z zarzutami",
+    "summary": "Dwaj obywatele Turcji usłyszeli zarzuty działania na rzecz rosyjskiego wywiadu. Według prokuratury mieli dokonać aktu dywersji, podpalając stację Starlink. Do zdarzenia doszło w ramach działań zleconych przez rosyjskie służby.",
+    "link": "https://wiadomosci.wp.pl/atak-na-infrastrukture-starlink-w-polsce-dwaj-obywatele-turcji-z-zarzutami-7359457425897856a",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/ad86ed16-e6e2-4152-8267-101cfdf122d9",
+    "source": "Wirtualna Polska",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-08T15:37:46+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "UN condemns attacks on hospitals during conflicts and demands a halt. US and Russia abstain",
+    "summary": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMG5uLVAyWllsbC1KUWQxazJpYUZ3RHNNVTZ6V0lKZHczcXcwYlpkaWIybGY3dmRLX2Z0dXFYTlhoSVJMcnpkT08wcUpHcXpOamNwb0JNR2hqRFVsbUQ3c3d1NktTTHlWSGZUNldjUmFlTnlGbWNfdnZyYmNoekhQQmhIZXc5WjFJc0RUMzIzNGs4b2JXX1VQZGwtZjd2ZU9KdkJuaVNpTDdFUQ?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-08T00:46:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+    "summary": "Ulrich Siegmund of the far-right AfD party in Magdeburg, eastern Germany, on Tuesday.",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-08T15:32:11+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Herd of bison freed from swampy prison after heroic rescue mission in Poland",
+    "summary": "Rescuers pull nine European bison, continent’s heaviest land animal, from bog that had snared them A white-haired conservationist wearing delicate glasses reaches toward a massive European bison, looking the mud-caked animal in the eye as he struggles to free it from a swamp where it is trapped alongside its herd.",
+    "link": "https://www.theguardian.com/world/2026/dec/08/herd-nine-european-bison-freed-swamp-rescue-mission-poland",
+    "image": "https://i.guim.co.uk/img/media/30cea46199476722f0a61f23df97ce5252f67230/3_0_1280_1024/master/1280.jpg?width=140&quality=85&auto=format&fit=max&s=15376ed865a4071e94684e8c9456b223",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-08T14:43:44+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
+    "summary": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in the world.",
+    "link": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
+    "image": "https://i.guim.co.uk/img/media/a25606dd5a7b0c00c19e111ed675b3669af6b8f9/469_0_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=47a07251951e1255db3aa6ba6db5a715",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-08T12:00:31+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Tę londyńską tradycję zapoczątkowała ucieczka króla Norwegii. Trwa nieprzerwanie od 79 lat",
+    "summary": "Trafalgar Square rozświetliły już setki lampek umieszczonych na świątecznym drzewku. Choinka, która tradycyjnie od niemal 80 lat staje w centrum Londynu, przypływa do Wielkiej Brytanii aż z Norwegii. To dyplomatyczny gest podziękowania za pomoc Brytyjczyków z czasów II wojny światowej.",
+    "link": "https://www.national-geographic.pl/traveler/kierunki/te-londynska-tradycje-zapoczatkowala-ucieczka-krola-w-1940-roku-trwa-nieprzerwanie-od-79-lat/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/prezent-zza-morza-jak-co-roku-stanal-w-centrum-londynu-tej-swiatecznej-tradycji-zagraza-niewielki-szkodnik.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-08T14:15:20+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Francja jeszcze mocniej wchodzi w atom. Macron zapowiada",
+    "summary": "Emmanuel Macron wskazał cztery francuskie lokalizacje przeznaczone pod osiem kolejnych reaktorów jądrowych. Prezydent przedstawił te informacje we wtorek podczas posiedzenia Rady do spraw Polityki Nuklearnej, a przyjęte ustalenia oznaczają potwierdzenie rozszerzenia programu poza sześć bloków planowanych wcześniej.",
+    "link": "https://businessinsider.com.pl/gospodarka/francja-stawia-na-energie-jadrowa-macron-ujawnia-nowe-lokalizacje-reaktorow/f5q2nlq",
+    "image": "https://cdn.businessinsider.com.pl/1/2vKk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NGMyMmJlN2ZjMjI4YWM1MDFmN2FlMGIzMDYxMWNjYi5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-08T13:42:18+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ffd3/live/be2fceb0-f30b-11f1-99b6-a35a62fa4264.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "BBC News",
+     "Financial Times"
+    ],
+    "published": "2026-12-08T14:20:46+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+    "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
+    "image": "https://i.guim.co.uk/img/media/e836b3c9d9a0ed03c33364b86e05b0fe9c173305/337_0_3423_2739/master/3423.jpg?width=140&quality=85&auto=format&fit=max&s=d919f3b69f16f534074bde87529dc821",
+    "source": "Reuters",
+    "also": [
+     "Financial Times",
+     "The Guardian"
+    ],
+    "published": "2026-12-08T10:54:54+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Australian man accused of spying for China charged with foreign interference",
+    "summary": "Federal police say accountant will be charged with providing information to Ministry of State Security",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Deutsche Welle",
+     "Financial Times"
+    ],
+    "published": "2026-12-08T07:37:21+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+    "summary": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announcing it wants to cut 12,500 jobs as part of 100,000 layoffs being made by Volkswagen as it attempts to compete with Chinese rivals.",
+    "link": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+    "image": "https://i.guim.co.uk/img/media/4db26549d67d1b1027a33b1b0fe3fb9aaadadb52/116_0_1559_1247/master/1559.jpg?width=140&quality=85&auto=format&fit=max&s=5b727193d357ecf1f17da6fc5856dc5a",
+    "source": "The Guardian",
+    "also": [
+     "Financial Times"
+    ],
+    "published": "2026-12-08T15:27:35+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "A Chinese chef's death in the US sparks online anger in China as Asian celebrities pay tribute",
+    "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "NPR"
+    ],
+    "published": "2026-12-08T13:19:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe",
+    "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaU1MVjF1SkF0TVhsMVBVTEg2TUlEd09jX0JBbUxNRjVBOC1qY3MycVRIS2dVMTJteWpRQzZyMm5WQ0wwYU9UN3VsMV9kY2pnbExoY0xUdzRNbmgwN3k5YzJScVdCRE8zQTlTN2Q2WWJ5aXJUZ0hiWUdmdk9hTEk1VjZ6UnRiaTlZdk8xdFdwc1I2QkU4NUs0?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa1/live/36bcc1b0-f2d2-11f1-a094-5fdc692f3e33.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News"
+    ],
+    "published": "2026-12-08T00:13:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "White House taps $300M from TikTok settlement to pay for Trump’s construction projects in Washington",
+    "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVTIyQUJ5R21QUG1MVHZJbDVaNTBfNm9NbGxzSF9UTWdrNThFZHp1aUhKM3g5cHM1R0hSUHNHTFc3ejBzTF8wc19ZSV84bHNsd0pzZzRRMHNSbUtzYlRpdFIwci01dGxldTV3UEJnSGhCYmg2aXptTUY2TjIyQzQ2bTNnWXFMODN4Q0VwWmJMNU81cXNMcFAtSTJha19JS1k?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News"
+    ],
+    "published": "2026-12-07T21:51:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Snubs and surprises from this year's Golden Globe nominations",
+    "summary": "Christopher Nolan's film epic The Odyssey leads with nine nominations, as Hollywood's awards season gets fully under way.",
+    "link": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/07e9/live/524ee6e0-f289-11f1-a094-5fdc692f3e33.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-07T21:19:41+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Donald Trump grozi wycofaniem wojsk USA z Europy i reszty świata",
+    "summary": "Prezydent USA Donald Trump zagroził, że jeśli w Stanach Zjednoczonych dojdzie do shutdownu, to wycofa amerykańskie wojska z Europy i całego świata. Dodatkowo zapowiedział, że jego kraj nie będzie w stanie udzielać dalszej pomocy Ukrainie.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-donald-trump-grozi-wycofaniem-wojsk-usa-z-europy-i-reszty-sw,nIdn,1029362",
+    "image": "https://rmf.rmffm.pl/news/attachments/92/e7/donald-trump-636x421-92e7bc0c.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-07T19:12:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+    "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+    "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-08T11:15:45+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+    "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+    "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f2da/live/39ac9400-f2e5-11f1-9540-23dedee026a3.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-08T09:21:13+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+    "summary": "Gadi Eisenkot, the center-right Israeli opposition leader, appears closer to being able to form a government after weeks of negotiations with potential partners.",
+    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-08T15:44:58+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "polska": [
+   {
+    "title": "„Kukiriniarz” Młodzieżowym Słowem Roku 2026",
+    "summary": "Młodzieżowym Słowem Roku 2026 został „kukiriniarz”. Wyniki jedenastej edycji plebiscytu Wydawnictwa Naukowego PWN ogłoszono 8 grudnia podczas uroczystej gali w Warszawie, którą poprowadzili Paulina Mikuła i Dominik Więcek.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV0lxc0p2YWhrUVVBTmtSUFM2SWQxQzl6bkcwOGJzQTlWV3JjaWttbGthZlFDOGNqemp1XzItT0huOHgzbnZacWdCUHRCdVZlY1dIYVFfT2tVcXJ6d0txRGNNQ3phVjk3TE91Y0VkTEMxZThfU3N0TGZXVkpzVGVfU3hCdVpMLU1fS2VscGV5SVpxLXJKM2xRa1pBRjZOZw?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/3b/dc/shutterstock_2247631569 (1)-c8b70672-636x421-3bdc03a5.jpg",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna",
+     "Interia",
+     "Polsat News",
+     "RMF24"
+    ],
+    "published": "2026-12-08T13:26:45+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/73125f9c807488a047cfc7452e7f80c5.jpg.webp?itok=il1YoPL-",
+    "source": "PAP",
+    "also": [
+     "LoveKraków",
+     "RMF24",
+     "RMF24 Ekonomia"
+    ],
+    "published": "2026-12-08T13:31:53+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Plan ograniczeń dla Polskiej Spółki Gazownictwa zatwierdzony przez prezes URE",
+    "summary": "W dniu 2 grudnia 2026 r. Prezes Urzędu Regulacji Energetyki zatwierdziła aktualizację Planu wprowadzania ograniczeń w poborze gazu ziemnego Nr 1/2026 dla Polskiej Spółki Gazownictwa sp. z o.o. (PSG). Dokument obowiązuje od dnia zatwierdzenia do jego kolejnej aktualizacji.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTZmMkNDNnZOSFo0Szh1bjgxSExVUWxTbHZucmI1WVdVRzhRNExzWWJOeDQzRFNVYUxXRE9wN1BVVjJEc091SVZmeWdXdWs5RF9zMGk5SjZDSzR3RWdRNW1UdGhNckRoQ1lMZHVfQ2c5V2R2WGs0c0NxRnVrWVJ1cU9jNnFIR0dzQXFkcXlFbFg4M3Z6WDg1VnRybC1YNnltZE5FbXNYV0hsdw?oc=5",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmlu/Y2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAw/MDAwMDAwMDAwNzcyNTQ4Mi9maWxlcy9nYXotdy1ldXJv/cGllLWRyb3plamUtMzkzMTM3ODIuanBnIiwidyI6Mzg0MH0",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna"
+    ],
+    "published": "2026-12-08T13:26:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Hakerzy zaatakowali Urząd Transportu Kolejowego. Wyciekły dane kilku tysięcy maszynistów",
+    "summary": "Doszło do cyberataku na Urząd Transportu Kolejowego. Sprawca uzyskał dostęp do części zasobów instytucji i pobrał pliki zawierające dane osobowe m.in. części maszynistów oraz korespondencję z urzędu. UTK ostrzega przed możliwymi próbami wyłudzenia kredytów i pożyczek, a także apeluje o zastrzeżenie numerów PESEL.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-hakerzy-zaatakowali-urzad-transportu-kolejowego-wyciekly-dan,nIdn,1029438",
+    "image": "https://rmf.rmffm.pl/news/attachments/b1/aa/zdjeciepogladowe-636x421-b1aa68f0.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-08T11:00:00+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Warmińsko-mazurskie/ W okolicach Biskupca spadł meteoryt",
+    "summary": "Warmińsko-mazurskie/ W okolicach Biskupca spadł meteoryt tryton wt., 12/08/2026 - 09:01 2 minuty",
+    "link": "https://scienceinpoland.pap.pl/aktualnosci/news%2C116296%2Cwarminsko-mazurskie-w-okolicach-biskupca-spadl-meteoryt.html",
+    "image": "https://rmf.rmffm.pl/news/attachments/e6/5a/zdjecie-ilustracyjne-636x421-e65a763d.jpg",
+    "source": "Nauka w Polsce",
+    "also": [
+     "RMF24 Nauka"
+    ],
+    "published": "2026-12-08T08:01:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Donald Tusk w Chinach. \"Ważne, by uniknąć wojny celnej\"",
+    "summary": "Donald Tusk ocenił, że to ważne, by uniknąć jakiejkolwiek wojny celnej między UE a Chinami. Jego zdaniem sytuacja na granicy polsko-białoruskiej będzie stabilniejsza po wtorkowych rozmowach z przedstawicielami Chin.",
+    "link": "https://businessinsider.com.pl/gospodarka/donald-tusk-w-chinach-wazne-by-uniknac-wojny-celnej/l0fdcb7",
+    "image": "https://cdn.businessinsider.com.pl/1/6jlk9lGaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85MTBkM2E5Yy1hN2I0LTRkYTctODUzMi03N2UxMzI1YWE0NzcuanBlZ5KVAwDMos0UIM0LUpMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-08T13:37:27+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Incredible moment nine trapped bison rescued from swamp in Poland - video",
+    "summary": "A herd of nine bison were rescued from a swamp in western Poland on Monday. Members of the West Pomeranian Nature Society (ZTP), alongside state and volunteer firefighters, helped rescue the herd. According to the state fire service, the bison were reported stuck in the Mirosławiec forest district before noon.",
+    "link": "https://www.theguardian.com/world/video/2026/dec/08/incredible-moment-nine-trapped-bison-rescued-from-swamp-in-poland-video",
+    "image": "https://i.guim.co.uk/img/media/30cea46199476722f0a61f23df97ce5252f67230/43_0_1280_1024/master/1280.jpg?width=140&quality=85&auto=format&fit=max&s=8451a78e10885e44a724f516b8e02c31",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-08T14:36:11+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Orlen wkłada 100 zł, gospodarka zyskuje 300 zł. Ekonomiści policzyli, ile koncern znaczy dla Polski",
+    "summary": "Co setna złotówka? Znacznie więcej. Z działalnością Orlenu związane jest ok. 3 proc. polskiego PKB i 2 proc. rynku pracy. Ekonomiści z Oxford Economics policzyli, jak inwestycje koncernu mogą zmienić gospodarkę i ceny energii.",
+    "link": "https://businessinsider.com.pl/gospodarka/orlen-napedza-polska-gospodarke-eksperci-zdradzili-skale-wplywu-koncernu/jdd42h6",
+    "image": "https://cdn.businessinsider.com.pl/1/-i_k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kOGQzYjAzZWI2ZjBiODQzODRkNTBjMDczYjhmNDUxZC5qcGeSlQMAzLvNF3DNDS-TBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-08T15:00:43+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Następca Hubble’a pokazał pierwsze zdjęcia kosmosu. Te 5 kadrów otwiera nową erę astronomii",
+    "summary": "Całe pokolenia wychowały się na kultowych zdjęciach z Teleskopu Hubble’a. Dziś jego następca otwiera nową erę – i już na starcie pokazuje panoramy tak wielkie, że w pełnej skali nie wyświetli ich żaden ekran na Ziemi. Ale ich fragmenty i tak trzeba zobaczyć.",
+    "link": "https://www.national-geographic.pl/kosmos/nastepca-hubble-a-pokazal-pierwsze-zdjecia-kosmosu-te-5-kadrow-otwiera-nowa-ere-astronomii/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/nastepca-hubble-a-pokazal-pierwsze-zdjecia-kosmosu-te-5-kadrow-otwiera-nowa-ere-astronomii.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-08T15:00:07+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Odprawa emerytalna 2027. Komu przysługuje i ile wynosi? Nie każdy dostanie tyle samo",
+    "summary": "Odprawa emerytalna to szczególne świadczenie dla pracowników związane z przejściem na emeryturę, ale nie tylko. Ustawodawca ustalił w sposób szczegółowy jej minimalną wysokość. W 2027 roku nie wszyscy pracownicy mogą jednak liczyć na taką samą odprawę, nawet tę w najmniejszej wysokości.",
+    "link": "https://www.gazetaprawna.pl/praca/prawo-pracy/artykuly/11414291,odprawa-emerytalna-2027-komu-przysluguje-i-ile-wynosi-nie-kazdy-dostanie-tyle-samo.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN/0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcxMzg1MC9maWxlcy/93eXpzemUtbmFncm9keS1qdWJpbGV1c3pvd2UtaS1vZHByYXd5LW5vd2Utc/HJ6ZXBpc3ktanV6LW9ib3dpYXp1amEtMzkzMjcwMjQuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-08T14:59:51+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Dajesz w prezencie voucher lub kartę podarunkową? O tych 5 rzeczach musisz koniecznie pamiętać",
+    "summary": "Grudzień to czas otrzymywania i obdarowywania naszych bliskich prezentami. Dużą popularnością, zwłaszcza w okresie świątecznym, cieszą się karty podarunkowe i vouchery. Trzeba jednak pamiętać, że te mają określoną datę ważności. Co, jeśli przegapimy termin ich wykorzystania?",
+    "link": "https://www.gazetaprawna.pl/twoje-prawo/prawo-konsumenta/artykuly/11414507,dajesz-w-prezencie-voucher-lub-karte-podarunkowa-o-tych-5-rzeczach-mu.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGl/jLmluY2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudH/MvRk9CMDAwMDAwMDAwMDAwNzcyNTQ4MC9maWxlc/y9pbWFnZS0zOTM0OTAwMC5qcGciLCJ3IjozODQwfQ",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-08T14:20:52+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Najstarsze kadzidło na świecie palono prawie 7 tysięcy lat temu",
+    "summary": "Najstarsze kadzidło na świecie palono prawie 7 tysięcy lat temu tryton wt., 12/08/2026 - 16:23 2 minuty",
+    "link": "https://scienceinpoland.pap.pl/aktualnosci/news%2C116305%2Cnajstarsze-kadzidlo-na-swiecie-palono-prawie-7-tysiecy-lat-temu.html",
+    "image": "https://naukawpolsce.pl/sites/default/files/styles/new_720_x_405/public/202612/AdobeStock_271291844%20%C5%BCywica.jpg?itok=1bCjKgFv",
+    "source": "Nauka w Polsce",
+    "also": [],
+    "published": "2026-12-08T15:23:04+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Kto w Polsce należy do elity? \"Wiedzą, jak dojść do dużych pieniędzy\"",
+    "summary": "— Chłopaki znają życie i doskonale wiedzą, że do dużych pieniędzy mogą dojść, doskonaląc się w swoim fachu — mówi Arkadiusz Cyruk, trener boksu i kick-boxingu z Zielonej Góry. Po latach doszedł do wniosku, że walcząc o awans społeczny, poszedł w dobrym kierunku. Jednak elita to dla niego coś więcej niż pieniądze.",
+    "link": "https://www.newsweek.pl/polska/spoleczenstwo/kto-w-polsce-nalezy-do-elity-doskonala-sie-w-swoim-fachu/bhyl5yp",
+    "image": "https://ocdn.eu/pulscms-transforms/1/3hnk9kpTURBXy9mZjRmZTE0MGMzMTU0ZTMxNmY1MGE2ZDMyODVhYjA5OS5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-08T12:42:00+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Smród więzi ich w domach, drżenie nie pozwala oglądać seriali. Życie w cieniu Dawtony nazywają piekłem",
+    "summary": "\"Piekło\" — tak opisują swoje życie mieszkańcy bloków sąsiadujących z zakładem firmy Dawtona w Lesznie. Przez całą dobę trwa załadunek tirów. Drżą szyby w oknach. A w powietrzu unosi się trudny do zniesienia smród. Przypominamy tekst z listopada 2025 r.",
+    "link": "https://www.newsweek.pl/polska/spoleczenstwo/zyja-w-cieniu-dawtony-od-halasu-nie-moga-spac-smrod-wiezi-ich-w-domu/mr11wf5",
+    "image": "https://ocdn.eu/pulscms-transforms/1/BEFk9kpTURBXy8xNGY1NmMzYzE4MjFmODYyOTU3ODI4MTFkZTcxYjFkMi5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-08T11:32:00+00:00",
+    "topic": "kultura"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Drugie gniazdo szerszenia żółtonogiego w Polsce. Znaleziono je w Bronowicach",
+    "summary": "W Bronowicach odkryto drugie w Polsce gniazdo szerszenia żółtonogiego – poinformował Uniwersytet Rolniczy w Krakowie. Inwazyjny gatunek pochodzący z Azji poluje na pszczoły miodne i może powodować straty w pasiekach. Naukowcy apelują o zgłaszanie podejrzanych owadów i gniazd.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/drugie-gniazdo-szerszenia-zoltonogiego-w-polsce-znaleziono-je-w-bronowicach/188717",
+    "image": "https://rmf.rmffm.pl/news/attachments/3e/f4/abaca-636x421-3ef44681.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24",
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-08T15:11:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Łukasz Gibała rezygnuje z prezydenckiego przywileju",
+    "summary": "Prezydent Krakowa poinformował o rezygnacji z 10 miejsc w loży prezydenckiej na Tauron Arenie oraz ze skyboxa na Stadionie Miejskim im. Henryka Reymana. Zgodnie z jego dyspozycją zwolnione miejsca mają zostać udostępnione w otwartej sprzedaży.",
+    "link": "https://lovekrakow.pl/lukasz-gibala-rezygnuje-z-prezydenckiego-przywileju",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/3c7d38e9c204313f9c7599e678bd43a0.JPG.webp?itok=jUwo7zgs",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-08T15:13:29+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Tony niebezpiecznych odpadów wciąż zalegają w Skawinie. „Kilka centymetrów dzieli nas od katastrofy”",
+    "summary": "Tysiące ton odpadów wciąż zalegają na terenie dawnej firmy Clif w Skawinie, a ich usuwanie zostało wstrzymane. Okoliczni przedsiębiorcy biją na alarm, wskazując na ryzyko wycieków, pożaru i zagrożenia dla środowiska. „Dosłownie kilka centymetrów dzieli nas od katastrofy” – ostrzegają.",
+    "link": "https://lovekrakow.pl/tony-niebezpiecznych-odpadow-wciaz-zalegaja-w-skawinie-kilka-centymetrow-dzieli-nas-od-katastrofy",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/712a5746608bfc8957e9e3bfc96cd9c3.jpg.webp?itok=3dNgM0Ah",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-08T14:45:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Nie można było dłużej czekać. Pilny remont nawierzchni spowoduje zmiany na trasach autobusów",
+    "summary": "Na ulicy Stachiewicza rozpoczyna się awaryjna naprawa nawierzchni. Przez dwie doby niektóre linie autobusowe będą kursować trasami objazdowymi, a pasażerowie muszą liczyć się z utrudnieniami.",
+    "link": "https://lovekrakow.pl/nie-mozna-bylo-dluzej-czekac-pilny-remont-nawierzchni-spowoduje-zmiany-na-trasach-autobusow",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/photo_library/2020-10-07/07_10_2020_MPK_BILETY_215_KALI.jpg.webp?h=c6cb2754&itok=VXcyf3rV",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-08T12:30:01+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Polski Nobel dla chemiczki z Krakowa",
+    "summary": "Prof. Małgorzata Barańska z Wydziału Chemii Uniwersytetu Jagiellońskiego otrzymała Nagrodę Fundacji na rzecz Nauki Polskiej. Wyróżnienie trafia do wybitnych badaczy, których odkrycia przesuwają granice wiedzy, napędzają rozwój cywilizacyjny kraju i stawiają polską naukę w czołówce podmiotów mierzących się z wyzwaniami…",
+    "link": "https://radiokrakow.pl/audycje/nauka/pracuja-na-nobla/polski-nobel-dla-chemiczki-z-krakowa/188714",
+    "image": "https://radiokrakow.pl/media/article/188714/c3ccebdd938a154f3ce5e7fef61f6a6b.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-08T15:04:10+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Tak Kraków wyglądał jeszcze 19 lat temu. To rok 2007. Aż trudno uwierzyć!",
+    "summary": "Przez ostatnie 19 lat Kraków zmienił się nie do poznania. Zebraliśmy dla Państwa zdjęcia właśnie dokładnie z 2007 roku, pokazujące, jak wtedy wyglądało miasto. Wielki parking na placu Szczepańskim - dziś nie do pomyślenia - do dopiero początek. Przejdź do galerii zdjęć i zobacz!",
+    "link": "https://gazetakrakowska.pl/tak-krakow-wygladal-jeszcze-19-lat-temu-to-rok-2007-az-trudno-uwierzyc/ar/c1-16699833",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/f0/da/62fe146df3112_o,size,640x400,q,71,h,172845.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-08T11:25:37+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "AI może zwiększyć wydajność pracownika nawet trzykrotnie. Ekspert ostrzega przed pułapką",
+    "summary": "Sztuczna inteligencja zmienia nie tylko sposób wykonywania obowiązków zawodowych, ale także relacje między pracownikami, rolę menedżerów i zasady podejmowania decyzji. – Jeden pracownik, który dobrze obsługuje AI, może osiągać wydajność dwóch, a nawet trzech osób – mówi w radiu Kraków Dariusz Ambroziak, psycholog…",
+    "link": "https://radiokrakow.pl/audycje/publicystyka/o-tym-sie-mowi/ai-moze-zwiekszyc-wydajnosc-pracownika-nawet-trzykrotnie-ekspert-ostrzega-przed-pulapka/188701",
+    "image": "https://radiokrakow.pl/media/article/188701/edaeff5e997876fb91f7287abbe7e020.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-08T12:57:00+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "25 lat temu otwarto most Kotlarski. Ta inwestycja zmieniła Kraków",
+    "summary": "Dokładnie 25 lat temu, 8 grudnia 2001 roku w Krakowie otwarto Most Kotlarski – łączący Grzegórzki z Zabłociem, ulicami Kotlarską i Herlinga-Grudzińskiego. Tę inwestycję można było w tamtych czasach odbierać jako rewolucję komunikacyjną. Przejdź do galerii zdjęć i zobacz, jak powstawał ten obiekt.",
+    "link": "https://gazetakrakowska.pl/25-lat-temu-otwarto-most-kotlarski-ta-inwestycja-zmienila-krakow/ar/c1-15939761",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/4b/31/61aef9f8af93c_o,size,640x400,q,71,h,8ea388.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-08T09:24:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Śmiertelny wypadek w Kosmolowie. Kierowcy grozi 20 lat więzienia",
+    "summary": "Michał T. usłyszał zarzut spowodowania śmiertelnego wypadku, prowadzenia Mazdy po alkoholu oraz ucieczki z miejsca zdarzenia. Mężczyzna potrącił pieszego w Kosmolowie w Małopolsce. Sąd zdecydował o jego trzymiesięcznym areszcie. Kierowca nie przyznał się do winy.",
+    "link": "https://wiadomosci.wp.pl/smiertelny-wypadek-w-kosmolowie-kierowcy-grozi-20-lat-wiezienia-7359449714411904a",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e45f400a-d582-438e-b680-eb335b3225b8",
+    "source": "Wirtualna Polska",
+    "also": [],
+    "published": "2026-12-08T15:01:18+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Szerszeń z Azji w natarciu. Polscy naukowcy wpadli na kolejny trop",
+    "summary": "Na krakowskich Bronowicach odkryto drugie w Polsce gniazdo inwazyjnego szerszenia żółtonogiego. Owady z Azji założyły kolonię na elewacji budynku mieszkalnego. Stanowią one śmiertelne zagrożenie dla pszczół miodnych, ich głównego pożywienia.",
+    "link": "https://www.polsatnews.pl/wiadomosc/2026-12-08/szerszen-z-azji-w-natarciu-polscy-naukowcy-wpadli-na-kolejny-trop/",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/e5/e53j8g3y58bbxjcysxd3a3143c7frabo.jpg",
+    "source": "Polsat News",
+    "also": [],
+    "published": "2026-12-08T14:55:00+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "The London Job: Banksy tribute to Michael Caine appears in Whitehall",
+    "summary": "The street artist debuted a new work in central London to commemorate the actor Michael Caine, who died last week",
+    "link": "https://www.theartnewspaper.com/2026/12/08/banksy-tribute-to-michael-caine-appears-in-whitehall",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/a37555ad739694ce1074bbef97b0607053677cd1-5925x3950.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [
+     "Euronews Culture",
+     "The Guardian"
+    ],
+    "published": "2026-12-08T12:28:38+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "The 50 best albums of 2026",
+    "summary": "Kim Petras deals out the death-drive pop, Arlo Parks makes music for the morning after, Kurt Vile slows things down and Thundercat brings the funk • Tell us your favourite albums of 2026 • Read more about the best music of the year ***",
+    "link": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+    "image": "https://i.guim.co.uk/img/media/68fc660bf3a8eacc66b00a4fd8991e274f695ae3/0_581_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=6707a60b7617f2f77dedef865cebb412",
+    "source": "The Guardian",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-08T13:57:51+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Pink Floyd’s The Dark Side of the Moon becomes first album to hit 1,000 weeks on US chart",
+    "summary": "Prog rockers’ 1973 classic passes milestone ahead of nearest competitors Bob Marley and Journey Pink Floyd’s 1973 opus The Dark Side of the Moon has become the first album in history to notch up 1,000 weeks on the US album chart.",
+    "link": "https://www.theguardian.com/music/2026/dec/08/pink-floyd-the-dark-side-of-the-moon-first-album-1000-weeks-us-chart",
+    "image": "https://i.guim.co.uk/img/media/cbfb6b7f6eab23f3733bb6acb6e8293c3783fe42/0_123_2940_2351/master/2940.jpg?width=140&quality=85&auto=format&fit=max&s=37314aec05c5112de4778c6b5e688a78",
+    "source": "The Guardian",
+    "also": [
+     "Euronews Culture"
+    ],
+    "published": "2026-12-08T08:51:27+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Antwerp museum housing world’s oldest printing presses—and dozens of works by Rubens—reopens after major renovation",
+    "summary": "The Unesco-listed Plantin-Moretus Museum occupies a former printing house that helped to spread artistic and scientific knowledge across Europe for three centuries",
+    "link": "https://www.theartnewspaper.com/2026/12/08/antwerp-museum-housing-worlds-oldest-printing-pressesand-dozens-of-works-by-rubensreopens-after-major-renovation",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/6e26668163e9d4de81737eb3b76cccc8d44be0d3-6946x4628.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-08T13:22:35+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Szydło i Metsola otworzyły wspólnie w PE wystawę szopek krakowskich",
+    "summary": "Szefowa delegacji PiS w PE, europosłanka Beata Szydło, i przewodnicząca Parlamentu Europejskiego Roberta Metsola zainaugurowały we wtorek w",
+    "link": "https://dzieje.pl/wiadomosci/szydlo-i-metsola-otworzyly-wspolnie-w-pe-wystawe-szopek-krakowskich",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20261208_0VN.jpg?h=285b1c3b&itok=5qqOFteg",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-08T14:34:26+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "„Tarnowskie Góry: 500 lat Wolnego Srebrnego Miasta Gwarków” – wystawa w Senacie",
+    "summary": "Marszałek Senatu Małgorzata Kidawa-Błońska otworzyła w Senacie wystawę „Tarnowskie Góry: 500 lat Wolnego Srebrnego Miasta Gwarków”. Ekspozycję, zorganizowaną z inicjatywy Przewodniczącej Senackiego Zespołu ds.",
+    "link": "https://dzieje.pl/wiadomosci/tarnowskie-gory-500-lat-wolnego-srebrnego-miasta-gwarkow-wystawa-w-senacie",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20261208_0RV.jpg?h=131105d7&itok=Ylb_XcGR",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-08T14:02:13+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Sam Thorne to take on Camden Art Centre directorship",
+    "summary": "Currently director general of Japan House London, Thorne will succeed Martin Clark, who is leaving the north London institution to lead Towner Eastbourne",
+    "link": "https://www.theartnewspaper.com/2026/12/08/sam-thorne-to-take-on-camden-art-centre-directorship",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/3f251c7ab73142f0342898441bdcb731a5e45f03-3598x4800.tif?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-08T12:05:42+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "TRNSMT organisers axe Scotland's biggest music festival",
+    "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/75ea/live/b78e35a0-f311-11f1-88b9-059a8c8889e3.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-08T14:34:49+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Premiera filmu „Radomski wymiar niesprawiedliwości”",
+    "summary": "Premiera filmu dokumentalnego „Radomski wymiar niesprawiedliwości” odbędzie się w środę (9 grudnia) o godz. 17.30 w Centralnym Przystanku Historia IPN im. Prezydenta Lecha Kaczyńskiego przy ul. Marszałkowskiej 107 w Warszawie.",
+    "link": "https://dzieje.pl/dzieje-sie/premiera-filmu-radomski-wymiar-niesprawiedliwosci",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/radomski%20kopia.jpg?h=d0aa4590&itok=zECXflr5",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-08T15:03:48+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Pride and Prejudice just got given a new ending – and it changes everything",
+    "summary": "Dolly Alderton’s adaptation sidelines Mr Bennet, elevating his wife, played to perfection by Olivia Colman, to the ultimate arbiter of her family’s fate. Surely Jane Austen would approve? One thing that’s guaranteed to divide an audience is tearing apart classic literature.",
+    "link": "https://www.theguardian.com/tv-and-radio/2026/dec/08/pride-and-prejudice-just-got-given-a-new-ending-and-it-changes-everything",
+    "image": "https://i.guim.co.uk/img/media/f0d656970e58752d1b1014364c3c2ae5add6a760/1290_0_5838_4671/master/5838.jpg?width=140&quality=85&auto=format&fit=max&s=f09fca3e8487df3e2dca1ab5da8dbb52",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-08T15:02:36+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "\"Dziedzictwo\", odcinek 1088. Co wydarzy się w serialu?",
+    "summary": "W 1088. odcinku serialu \"Dziedzictwo\" Pelin celowo spada ze schodów. Udaje amnezję, twierdząc, że wróciła do okresu, gdy była w związku z Poyrazem. Lekarz sugeruje mężczyźnie, aby przez jakiś czas udawał, że nadal są parą. Co jeszcze wydarzy się w odcinku? Emisja najnowszego epizodu już 9 grudnia 2026 antenie TVP1.",
+    "link": "https://kultura.onet.pl/telewizja/seriale-zagraniczne/dziedzictwo-odcinek-1088-co-wydarzy-sie-w-serialu/054cwxb",
+    "image": "https://cdn.kultura.onet.pl/1/oM6k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82MTA1NWMzODc3ZmQ5NGM3YWY5MzJmNTJhZTg4NDMxMS5qcGeRkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-08T06:03:19+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Tłumy w kinach na polskim filmie. Najwyższy wynik dekady. \"Epicki\"",
+    "summary": "Polski film przyciągnął do naszych kin miliony widzów. W ostatniej dekadzie żadna rodzima produkcja nie mogła pochwalić się tak imponującym wynikiem.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,33169964,tlumy-w-kinach-na-polskim-filmie-najwyzszy-wynik-dekady-epicki.html",
+    "image": "https://bi.im-g.pl/im/31/64/1f/z32916529IHG,-Lalka----kadr-z-filmu.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-08T10:50:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Biel, która pamięta",
+    "summary": "Dla Hanki Krzeptowskiej-Marusarz zimowe Tatry są jednocześnie domem, rodzinnym archiwum i krajobrazem, który powoli znika. Maluje je prosto i prawdziwie, bez patosu, z czułością. Nam opowiada o swoim najnowszym cyklu obrazów.",
+    "link": "https://kultura.onet.pl/sztuka/biel-ktora-pamieta/9ynvwyk",
+    "image": "https://cdn.kultura.onet.pl/1/l7Ak9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xNDkyMTZlMzg4MGMwM2ZmZmQ3NmIxODVkMGUzOGFlMi5qcGeSlQMAzQKKzRq-zQ8LkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-08T08:00:00+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Polska zapisała się w historii Metalliki. Koncert w Chorzowie wyróżniony",
+    "summary": "Ostatni koncert Metalliki w Polsce okazał się historyczną datą dla zespołu. Pobito wówczas istotny rekord.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114526,33169230,polska-zapisala-sie-w-historii-metalliki-na-koncercie-w-chorzowie.html",
+    "image": "https://bi.im-g.pl/im/c8/47/1f/z32798152IHG,Metallica-koncert.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-08T06:15:00+00:00",
+    "topic": "muzyka"
+   }
+  ]
+ }
+}
