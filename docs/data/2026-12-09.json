@@ -1,0 +1,750 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T19:18+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Far-right party takes power in a German state for the first time since World War II",
+    "summary": "The AfD politician Ulrich Siegmund, center, celebrating his election as premier of the state of Saxony-Anhalt, Germany, on Tuesday.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "France 24",
+     "NPR",
+     "The New York Times"
+    ],
+    "published": "2026-12-08T20:29:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Niemcy: parlament Saksonii-Anhaltu wybrał Ulricha Siegmunda z AfD na premiera landu (PAP/AFP) - PAP",
+    "summary": "8 grudnia landtag w Magdeburgu wybrał Ulricha Siegmunda (AfD) na premiera Saksonii-Anhalt. W drugiej turze głosowania uzyskał on poparcie 44 z 83 członków parlamentu (wymagane były minimum 42 głosy, a AfD dysponuje 39 mandatami), pięcioro deputowanych wstrzymało się od głosu.",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWozQ19qVVJHNk9Eck5QcVoxVUNCdDBreVp1dHpnYzRBYWdGM1g1UDl1emNQZTV5XzdjVldua1phZDZZLTI4dDFVR0hKNjA4UUsxX2lMbTUwZTg5N0dlaHN1QUk2Yk1wUnhIT0RxRnpzX0g0UG0yWEh2X1VBbS1YXzlsdFZOcW9BMXppOHk0VlBQX3RIdS1yWnFLZ2d2bktaSW00YUJQeUtSbFcwRmNBN0hwSlZIMy12Ym92WHlobEk3OG5weXZRbDVB?oc=5",
+    "image": null,
+    "source": "PAP",
+    "also": [
+     "OSW"
+    ],
+    "published": "2026-12-09T14:48:09+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Władimir Putin wskazał kolejny cel rosyjskiej armii. „Priorytetowe zadanie”",
+    "summary": "Rosyjski przywódca Władimir Putin podczas rozmowy z szefem sztabu generalnego sił zbrojnych Rosji generałem Walerijem Gierasimowem powiedział, że zajęcie całego Donbasu, na wschodzie Ukrainy, pozostaje priorytetowym zadaniem wojsk rosyjskich - podała w środę agencja Reutera.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-wladimir-putin-wskazal-kolejny-cel-rosyjskiej-armii-prioryte,nIdn,1029616",
+    "image": "https://rmf.rmffm.pl/news/attachments/d4/93/wladimir-putin-fot-636x421-d4939398.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-09T12:34:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Denmark's Eriksen announces retirement at 34",
+    "summary": "Denmark midfielder Christian Eriksen announces his retirement from professional football.",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYS1VZmk3d3o4RE5mTUF1eGc1QnRLMEZURkhDRW43eXA1M25xcF9iYkZhazZ5RkhBVlVnX3N5ZFhtQWRwbk9OMUN4UndhVzRpZ29MVXVSU05aQmdybWZtTFhZZkhmOWVOQzdvYlNaVm5qNmhlMGdpU3UxUEZRTnpiMl9odEFTdUNXR1ZSd09SbWxveVhp?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-09T13:32:22+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "ECB's Lagarde says digital euro accounts will be capped at €3,000",
+    "summary": "ECB chief stresses importance of digital currency for Eurozone ahead of expected deal between member states and European parliament",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZzJoVTBpdHZVcklNR3BkYlhZRktFX3UwNC1VY1pDSF9SVWdZV3hQMGFNeGVQVHBzMXFtVDdLeVBlY0xRMTFMYi02MlBQdjJ1RzdVdEI5OFNuY3dxSk5QeGx4SjhscEV2dkVsV0s2OUpMS1hickRoaFdLSWRuZFlub3NkQTRzYUhTMUhldU5WdzYtOWpJT25haE9kRnB4SmZienJQRWFTUTlLWDNFeXBQdmpR?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Financial Times"
+    ],
+    "published": "2026-12-09T09:35:28+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Awantura w Bundestagu po wyborze premiera z AfD. \"Wstydźcie się!\"",
+    "summary": "Nasz liberalny system jest stabilny - zapewniał w Bundestagu kanclerz Niemiec Friedrich Merz dzień po wyborze polityka AfD na premiera Saksonii-Anhaltu. Przemówienie szefa niemieckiego rządu zakłócali politycy lewicowej opozycji, którzy przyszli z transparentami. Przewodnicząca przywoływała deputowanych do porządku.",
+    "link": "https://tvn24.pl/swiat/niemcy-awantura-w-bundestagu-po-wyborze-premiera-z-afd-wstydzcie-sie-st9380076?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-politycy-die-linke-w-bundestagu-ph9380084/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-09T15:28:49+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Kolejny alert RCB odwołany. \"Zakończył się atak na Ukrainę\"",
+    "summary": "Drugi środowy alert RCB w związku z rosyjskim atakiem na Ukrainę został odwołany. Wojsko informowało o prewencyjnych działaniach swoich sił i Systemu Obrony Powietrznej RP.",
+    "link": "https://tvn24.pl/polska/kolejny-alert-rcb-dla-wojewodztwa-lubelskiego-w-zwiazku-z-atakiem-rosji-na-ukraine-st9380169?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-alert-rcb-ilustracyjne-ph9331079/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-09T15:14:57+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Zwolnienia i niewypłacalność Orlenu na Litwie? Prezes spółki ostrzega",
+    "summary": "Wprowadzenie na Litwie tzw. podatku od nadzwyczajnych zysków może doprowadzić do czasowej niewypłacalności rafinerii Orlen Lietuva w Możejkach i zwolnienia blisko 150 pracowników – ostrzegł prezes spółki Dariusz Zonenberg.",
+    "link": "https://www.money.pl/gospodarka/zwolnienia-i-niewyplacalnosc-orlenu-na-litwie-prezes-spolki-ostrzega-7359789190846944a.html",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/4c3d56df-d66b-4801-8ad5-4d3f590fc597",
+    "source": "money.pl",
+    "also": [
+     "Business Insider Polska"
+    ],
+    "published": "2026-12-09T13:57:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine",
+    "summary": "Ukraine’s president tells POLITICO he is “frustrated” the U.S. is not doing more to help defeat Russia, warning some American decisions have cost Ukrainian lives.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Politico Europe"
+    ],
+    "published": "2026-12-08T19:01:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "The Real Value of Princess Diana’s Revenge Dress",
+    "summary": "Sotheby’s is preparing to auction one of the most storied L.B.D.s in modern times, and it could make history once again.",
+    "link": "https://www.nytimes.com/2026/12/08/style/princess-diana-revenge-dress-auction.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/08DIANA-REVENGE-DRESS-01-kpjf/08DIANA-REVENGE-DRESS-01-kpjf-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "ARTnews"
+    ],
+    "published": "2026-12-08T16:56:28+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
+    "summary": "Here are some of the most prominent figures in the far-right party who’ll be running the German state Alternative für Deutschland’s Ulrich Siegmund, the first far-right politician to lead a German state since 1945 , has appointed an all-male, eight-member cabinet in Saxony-Anhalt.",
+    "link": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
+    "image": "https://i.guim.co.uk/img/media/5e1e4cc09af030c460818fdf68d3b530aa121b52/310_0_3177_2541/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=6d6bfca7ddd4e6249be220fe7ff6c661",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-09T18:14:41+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+    "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”.",
+    "link": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+    "image": "https://i.guim.co.uk/img/media/e110b6e41c2bc9f7a91d047c6dc40ad21ed83aa0/732_0_2025_1620/master/2025.jpg?width=140&quality=85&auto=format&fit=max&s=d1fb878a1b91b9126c5dc5c45c8416d2",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-09T17:07:20+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69",
+    "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
+    "source": "Associated Press",
+    "also": [
+     "ARTnews",
+     "BBC News",
+     "Euronews Culture",
+     "France 24"
+    ],
+    "published": "2026-12-09T05:54:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "UK-Iranian national in court charged with spying on UK Foreign Office staff",
+    "summary": "British-Iranian national Siavash Rastinifard accused of spying on staff at Foreign Office for Iran The Iranian ambassador to the UK has been summoned by the foreign secretary after a man was charged by police with spying for Iran.",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5",
+    "image": "https://i.guim.co.uk/img/media/d13387cb1ffe969da70a5af78cd4399039669e5a/242_62_3664_2931/master/3664.jpg?width=140&quality=85&auto=format&fit=max&s=948928b9a4e2c49c9833911da36e1d9a",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "Euronews",
+     "The Guardian"
+    ],
+    "published": "2026-12-09T16:55:04+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
+    "summary": "Damage could be seen on the facade of Kingdom Tower in Riyadh, Saudi Arabia, on Wednesday.",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+    "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "Financial Times",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-09T15:24:41+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Israel's Eisenkot seals coalition deal with Ultra-Orthodox party in major step toward ousting Netanyahu",
+    "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVm9TVDBabEdfYkpWMm1UdFptVm5F?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+    "source": "Reuters",
+    "also": [
+     "BBC News",
+     "Financial Times",
+     "The New York Times"
+    ],
+    "published": "2026-12-09T13:05:30+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Izrael: Partia Gadi'ego Ajzenkota zawarła porozumienie z UTJ, osiągając większość w Knesecie",
+    "summary": "Partia Gadiego Ajzenkota zawarła koalicję z ultraortodoksyjnym ugrupowaniem Zjednoczony Judaizm Tory, co daje jej większość w nowym parlamencie Izraela. Głosowanie nad rządem Ajzenkota zapowiedziane jest na czwartek.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-izrael-partia-gadiego-ajzenkota-zawarla-porozumienie-z-utj-o,nIdn,1029628",
+    "image": "https://rmf.rmffm.pl/news/attachments/7d/78/gadi-ajzenkot-fot-636x421-7d7841b4.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24",
+     "TVP Info"
+    ],
+    "published": "2026-12-09T13:29:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+    "summary": "The offices of Megaspeed in Singapore last month.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/dc-justice-fkwm/dc-justice-fkwm-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-08T21:56:00+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+    "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+    "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg",
+    "source": "BBC News",
+    "also": [
+     "Artnet News"
+    ],
+    "published": "2026-12-09T16:55:04+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+    "summary": "A demonstration blocking the main route to the Beirut airport on Wednesday.",
+    "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-09T17:42:06+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+    "summary": "Paramedics moving the body of a person killed days earlier in a separatist militant attack on the Reko Diq copper and gold mine in southwestern Pakistan on Tuesday.",
+    "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09pakistan-mine-retaliation-fzcl/09pakistan-mine-retaliation-fzcl-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-09T14:54:21+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "House panel says intelligence agencies interfered with medical findings about 'Havana syndrome'",
+    "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTZrcmVHMHliM2lDNEktY3UwVnlHUXhSZ21NS1k5ZnVhczBYcVBkUnR0c2N5M3VNOGlZSlRZRzM1YWFlS3BLNUYxWmxPZGxyU01jMVZUOHBiTjdhY2dVanVDOWxQUXBsa1hDaFU1ay1lTk9vYkthU3JkcWxmM1UwOUFIWnZZN3M4SVQ5S2w4TFFrZG1EMkxvdE5hRDluQVhLdGhHaHVIOUw4N1VJ?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "NPR"
+    ],
+    "published": "2026-12-09T02:56:00+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Amerykanie ocenili prezydenturę Donalda Trumpa. Wyniki sondażu",
+    "summary": "Zaledwie 35 procent Amerykanów pozytywnie ocenia działalność prezydenta Donalda Trumpa - wynika z najnowszego sondażu Economist/YouGov. Oznacza to, że akceptacja dla jego prezydentury wciąż utrzymuje się na niskim poziomie.",
+    "link": "https://tvn24.pl/swiat/poparcie-dla-prezydenta-usa-donalda-trumpa-wyniki-sondazu-st9378928?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-prezydent-usa-donald-trump-ph9348704/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-09T06:52:59+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+    "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4843/live/d2db9050-f3de-11f1-a11e-7d1d67700488.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-09T14:14:29+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Karol Nawrocki spotkał się z królem Karolem III na prywatnej audiencji w pałacu Buckingham",
+    "summary": "Prezydent Karol Nawrocki spotkał się z królem Karolem III w Pałacu Buckingham. W mediach społecznościowych podziękował brytyjskiemu monarsze za \"serdeczną rozmowę\".",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-karol-nawrocki-spotkal-sie-z-krolem-karolem-iii-na-prywatnej,nIdn,1029666",
+    "image": "https://rmf.rmffm.pl/news/attachments/06/74/aaron-chown-636x421-06742ccd.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia",
+     "Polsat News",
+     "TVN24",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-09T17:36:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Alert RCB: odwołano zagrożenie atakiem z powietrza",
+    "summary": "Zagrożenie atakiem z powietrza - ostrzega Rządowe Centrum Bezpieczeństwa. Alert najwyższego stopnia trafił do odbiorców na terenie części województwa lubelskiego. Komunikat o rozpoczęciu działań wydało także polskie wojsko. Po upływie kilkudziesięciu minut poinformowano o ustaniu zagrożenia.",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEhmVjBEaWs1UmtlWmtWZDB2WWdNSzNJcmxGV1NaNF9UMXh0Q0lZN2xhY2RjUXZ3a2MwMDd0d0tlRmZFVC02bmFXOUplMm4tNXJOQ1FSa0NJN1RrN2JBUXFuWF95bWpwcVRlTl85alNDQWNOR2F6OXRGWVp6NldnVC1leUVfSTZUaEhRTHVwRkFCSGhaX2Jwa1VCbU4ydw?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/8c/bc/zdjecie-pogladowe-636x421-8cbc0c96.jpg",
+    "source": "PAP",
+    "also": [
+     "Interia",
+     "Polsat News",
+     "RMF24"
+    ],
+    "published": "2026-12-09T10:57:50+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "W Krynicy Morskiej znaleziono szczątki drona",
+    "summary": "Szczątki dużego drona znaleziono w Krynicy Morskiej - potwierdziła Wojewódzka Straż Pożarna w rozmowie z Polsat News. Na miejscu trwa akcja służb. Jak ustalił Polsat News, fragmenty maszyny wypłynęły z wody. Rzecznik Żandarmerii Wojskowej potwierdził, że odnaleziony element to skrzydło drona.",
+    "link": "https://www.rmf24.pl/regiony/trojmiasto/news-w-krynicy-morskiej-znaleziono-szczatki-drona,nIdn,1029644",
+    "image": "https://rmf.rmffm.pl/news/attachments/62/f9/fot-636x421-62f9f145.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia",
+     "Polsat News",
+     "TVP Info"
+    ],
+    "published": "2026-12-09T14:41:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Christian Eriksen kończy piłkarską karierę",
+    "summary": "Grał w topowych klubach.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2NGeFNJY1BFQXlhTWZOOW9GZXlRSl9sS21DTHVJNFU4U2M4enFQUmJyVHRZSUs0cXZsSl9SWWdZUlV1aTV3cG53Y3ljWHZDVzZEWmdxMzFkeVpiMlJQVmdBaTlHV01walBoaGtzWGp1OUlGSDdZdjNaTzUzbGpxSTZrWllxT1I3YUNHNjVhNTlXLTRMb25kTmRGaW51aGc?oc=5",
+    "image": "http://s15.tvp.pl/images2/5/4/c/uid_54c792d326b74426bb3f50d5a812ecf2_width_1280_play_0_pos_0_gs_0_height_720.jpg",
+    "source": "PAP",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-09T14:44:31+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Minister zdrowia: będziemy wzmacniać krajową produkcję leków",
+    "summary": "Będziemy wzmacniać krajową produkcję leków i substancji czynnych, rozwijać rezerwy strategiczne i doskonalić monitorowanie rynku - zapowiedziała w środę minister zdrowia Jolanta Sobierańska-Grenda. W planach jest także rozszerzenie roli opieki farmaceutycznej.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTFU5dUtITEU1NHFxUE1teE9HT2FNQnQ0Q1RRdkJoMl9FMHpjRzNaWUxrakZ0RUpQRFEzVGppN0lwNG5OeEVrbndNcndiV3RNbDJPWnN0czlGLVNYMEI3YWJpeUZWeld4T1ZVWERhVWo4Y3RRMU9Gem1paFdoLWt5Um5sWW9JMWtRVW5JVnJqc2haMGNBS2dDQkM0b2RsVHhoM2JmREFOcERGNHJhaEl5ZkVMT1RmZw?oc=5",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN0/YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcyNjQxOS9maWxlcy9t/aW5pc3Rlci16ZHJvd2lhLXphcG93aWFkYS1iZWR6aWVteS13em1hY25pYWMt/a3Jham93YS1wcm9kdWtjamUtbGVrb3ctMzkzNDk4NzcuanBnIiwidyI6Mzg0MH0",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna"
+    ],
+    "published": "2026-12-09T10:30:16+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Najstarsze 100 spraw w Trybunale Konstytucyjnym. Nowe składy orzekające",
+    "summary": "Trybunał Konstytucyjny zamieścił na swojej stronie listę najstarszych spraw wraz z wyznaczonymi do nich nowymi składami orzekającymi. \"Zmiany w 100 najstarszych sprawach wprowadzono, biorąc pod uwagę kolejność wpływu, rodzaj sprawy oraz kolejność alfabetyczną sędziów\" - wskazano.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-najstarsze-100-spraw-w-trybunale-konstytucyjnym-nowe-sklady-,nIdn,1029659",
+    "image": "https://rmf.rmffm.pl/news/attachments/14/df/trzybunal-konstytucyjny-636x421-14dfcf74.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-09T17:14:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "W Rybniku rozbiła się awionetka. Nagranie",
+    "summary": "Wypadek z udziałem awionetki w Rybniku. Zaraz po starcie samolot, którym leciały dwie osoby, zaczął opadać. Uderzył w ogrodzenie posesji.",
+    "link": "https://tvn24.pl/katowice/rybnik-wypadek-awionetki-nagranie-z-momentu-wypadku-st9380174?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-awionetka-rozbila-sie-w-rybniku-ph9380223/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-09T15:27:54+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Zwolnienia grupowe w polskim mieście. Część zadań trafi do Malezji",
+    "summary": "Zwolnienia grupowe dotknęły pracowników w Szczecinie. Przeprowadziła je spółka Wilhelmsen Business Service Center. Znaczna część zadań wykonywanych dotąd w Szczecinie trafi teraz do pracowników w Malezji.",
+    "link": "https://businessinsider.com.pl/praca/zwolnienia-grupowe-w-polsce-redukcja-etatow-dotyka-pracownikow-w-szczecinie/jsrs58l",
+    "image": "https://cdn.businessinsider.com.pl/1/HeOk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80MzhjMTQ5NzU1MTcxZjk3NTRiNmI2Y2ZhMDQ5ZGFhOC5qcGeSlQMAAM0H0M0EZZMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-09T18:16:44+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Waldemar Żurek o uchwałach ławników Sądu Najwyższego: prawdy nie da się ukryć",
+    "summary": "Ministerstwo sprawiedliwości opublikowało w środę przyjęte przez Radę Ławniczą Sądu Najwyższego uchwały. Ławnicy potępili w nich między innymi działania I prezesa SN Zbigniewa Kapińskiego. Do uchwał odnieśli się minister sprawiedliwości Waldemar Żurek i jego zastępca Dariusz Mazur.",
+    "link": "https://tvn24.pl/polska/waldemar-zurek-o-uchwalach-lawnikow-sadu-najwyzszego-prawdy-nie-da-sie-ukryc-st9380303?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-waldemar-zurek-ph9380363/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-09T17:40:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "215,84 zł miesięcznie dla osób z chorobami wzroku. Bez względu na dochód, ale jest ważny warunek",
+    "summary": "Problemy ze wzrokiem mogą być podstawą do otrzymywania dodatkowych pieniędzy. Zasiłek pielęgnacyjny wynosi 2590,08 zł w skali roku, a przy jego przyznawaniu nie obowiązuje kryterium dochodowe. Samo rozpoznanie jaskry, zaćmy czy poważnej wady wzroku nie wystarczy jednak do uzyskania świadczenia.",
+    "link": "https://www.gazetaprawna.pl/twoje-prawo/swiadczenia/artykuly/11415149,zasilek-pielegnacyjny-na-choroby-i-wady-wzroku-2026-215-84-zl-miesiecznie.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN0YX/RpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcyNjY1Ni9maWxlcy9wcm9i/bGVteS16ZS13enJva2llbS1ibHlza2ktemFtZ2xvbnktb2JyYXotb2JqYXd5LW/9kd2Fyc3R3aWVuaWEtc2lhdGtvd2tpLTM5MzUwNzc5LmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-09T17:28:11+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Szczepionki, klimat i fałszywe promocje przed świętami. Służby i NASK ostrzegają Polaków",
+    "summary": "Rodzinne spotkania przy wigilijnym stole to czas bliskości, ale w dobie wszechobecnego internetu coraz częściej wkradają się do nich fałszywe narracje z sieci. Przedstawiciele rządu, służb specjalnych oraz organizacji pozarządowych biją na alarm: skala manipulacji rośnie z dnia na dzień, a nieostrożne kliknięcie w…",
+    "link": "https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11414567,dezinformacja-przy-swiatecznym-stole-ostrzezenia-nask-cbzc-ministerstwo-cyfryzacji.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2R/uLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMD/AwMDAwNzcyNTUzOS9maWxlcy9yb2R6aW5hLXByenktc3dpY/XRlY3pueW0tc3RvbGUtMzkzNDkyMjMuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-08T15:51:59+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Nie będzie żadnej likwidacji PIT, CIT i ZUS. I Braun to wie [OPINIA]",
+    "summary": "Choć Grzegorz Braun i skupiona wokół niego grupa mniej lub bardziej ekscentrycznych postaci nazywają się konserwatystami, to w rzeczywistości proponują wersję świata dla entuzjastów filmów z żółtymi napisami. Nie będzie żadnego \"wygaszania\" PIT-u, CIT-u, ZUS-u i VAT-u – pisze w opinii dla money.pl Kamil Fejfer.",
+    "link": "https://www.money.pl/gospodarka/nie-bedzie-zadnej-likwidacji-pit-cit-i-zus-i-braun-to-wie-opinia-7359788398041120a.html",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/db40ff71-8908-44e5-8760-89d0a0c18eea",
+    "source": "money.pl",
+    "also": [],
+    "published": "2026-12-09T17:13:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "\"Strzał ostrzegawczy\" dla gigantów. TikTok z pierwszą karą",
+    "summary": "TikTok został pierwszą firmą ukaraną w Australii w związku z obowiązującym tam zakazem korzystania z mediów społecznościowych przez osoby poniżej 16. roku życia - podał portal stacji BBC. Choć kwota oceniana jest jako symboliczna stanowi sygnał dla innych firm, że nowe prawo będzie egzekwowane.",
+    "link": "https://tvn24.pl/biznes/tech/australia-nalozyla-kare-na-tiktoka-chodzi-o-zakaz-mediow-spolecznosciowych-dla-osob-ponizej-16-lat-st9380264?source=rss",
+    "image": "https://tvn24.pl/biznes/najnowsze/cdn-zdjecie-social-media-ph9309961/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-09T17:07:12+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Którym politykom ufają Polacy? Zapytano o to dziewięć narzędzi AI. Odpowiedzi sztucznej inteligencji mogą zaskoczyć",
+    "summary": "Zapytano ChatGPT, Gemini i siedem innych narzędzi sztucznej inteligencji, którym politykom ufają Polacy. Wśród odpowiedzi dotyczących ogółu społeczeństwa dwa nazwiska pojawiały się za każdym razem, ale w przypadku młodych ludzi i seniorów wyniki znacząco się różniły.",
+    "link": "https://www.gazetaprawna.pl/nowe-technologie/ai/artykuly/11415095,ktorym-politykom-ufaja-polacy-chatgpt-gemini-ai-analiza-zaufania.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2/RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcyNjYy/MS9maWxlcy9ub3d5LXNvbmRhei1wb2thenVqZS1kd3VjeWZyb3dhLX/ByemV3YWdlLWtvLW5hZC1waXMtMzkzNDEyMTcuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-09T15:53:09+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Zmarł 22-latek, który podpalił się na Krakowskim Przedmieściu",
+    "summary": "Zmarł mężczyzna, który podpalił się na Krakowskim Przedmieściu. Pod koniec listopada 22-latek trafił do szpitala z ciężkimi oparzeniami. Jego stan od początku określany był jako krytyczny. Śledztwo w tej sprawie prowadzi śródmiejska prokuratura.",
+    "link": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-zmarl-mezczyzna-ktory-podpalil-sie-na-krakowskim-przedmiesciu-st9379345?source=rss",
+    "image": "https://tvn24.pl/tvnwarszawa/najnowsze/cdn-zdjecie-do-zdarzenia-doszlo-przed-palacem-prezydenckim-ph9357615/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Interia",
+     "Polsat News",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-09T15:29:31+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Zaginęła 15-letnia Amelia Tylka z Kościeliska",
+    "summary": "Amelia wyszła z domu we wtorek 8 grudnia. Od tamtej pory nie wróciła ani nie skontaktowała się z rodziną. O pomoc w jej odnalezieniu proszą policjanci z Zakopanego.",
+    "link": "https://radiokrakow.pl/wiadomosci/zakopane/zaginela-15-letnia-amelia-tylka-z-koscieliska/188767",
+    "image": "https://rmf.rmffm.pl/news/attachments/73/30/fot-636x421-73305e48.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24",
+     "TVP Info"
+    ],
+    "published": "2026-12-09T14:19:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Zakopane/ Ministra odmówiła wpisania Krupówek do rejestru zabytków; miasto nie wyklucza skargi",
+    "summary": "Ministra kultury i dziedzictwa narodowego Marta Cienkowska podtrzymała decyzję o odmowie wpisania Krupówek do rejestru zabytków. Małopolska konserwator zabytków argumentowała, że obszar ten nigdy nie tworzył spójnego historycznego układu urbanistycznego. Burmistrz nie wyklucza skargi.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWG1EOWFjeDFwOUhFT0pfTmVxdmJSbDlFTmhWZ2o4bUdIQ0w1RHFvNnZmX3loaXV5eHNSc3VFYUZwVENlLUhSM1hxZEpkVC14LXJtcHQyUUo3cHVHWDFneU14WGg4VXYzMDYycnp5YVE4eXk3LVdac1BPZGxKeUZZbl80bDRDUTJQaU5yMzhwaklWdzZlZllEdkRGbldVUHBkYnEyUlRxMTduSmd0Zm9SeWdZWnJ0NVZIYnVxSEVtclE?oc=5",
+    "image": null,
+    "source": "PAP",
+    "also": [
+     "Radio Kraków"
+    ],
+    "published": "2026-12-09T10:31:11+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "14 osób pozostało na placu boju w konkursie na dyrektora ZIS. Będzie ich oceniał m.in. mistrz świata i Europy",
+    "summary": "Dwóch kolejnych kandydatów wypadło z gry w konkursie na najważniejsze stanowisko w Zarządzie Infrastruktury Sportowej. Zatrudnienie nowego dyrektora jest planowane w grudniu lub styczniu, po rozstrzygnięciu konkursu.",
+    "link": "https://lovekrakow.pl/14-osob-pozostalo-na-placu-boju-w-konkursie-na-dyrektora-zis-bedzie-ich-ocenial-min-mistrz-swiata-i",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-04/44571de4ac448b6200325a9db162efb3.JPG.webp?h=41f55a5b&itok=ImSOpQ3h",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-09T16:55:01+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Krakowska firma pojechała z premierem do Chin. „Nowy wymiar”",
+    "summary": "W delegacji towarzyszącej premierowi Donaldowi Tuskowi podczas oficjalnej wizyty w Chinach znalazła się spółka Vasco Electronics, która ma główną siedzibę w Krakowie.",
+    "link": "https://lovekrakow.pl/krakowska-firma-pojechala-z-premierem-do-chin-nowy-wymiar",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/d70aeffbcf3d57c079f69ff79c14be25.jpg.webp?itok=XyboZuLM",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-09T15:40:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "W górach powstanie sieć minischronisk. Pierwszy obiekt ma kosztować 300 tys. zł",
+    "summary": "Bez obsługi, bufetu i konieczności schodzenia ze szlaku do najbliższej miejscowości. W Małopolsce powstaną nowoczesne szałasy, w których turyści będą mogli odpocząć, ogrzać się i przeczekać załamanie pogody. Pierwszy z nich ma stanąć w Beskidzie Sądeckim.",
+    "link": "https://lovekrakow.pl/podhale/w-gorach-powstanie-siec-minischronisk-pierwszy-obiekt-ma-kosztowac-300-tys-zl",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/2c30454ea3c3df7aade405e036304c4f.jpg.webp?itok=IvX3Z-Yx",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-09T13:50:01+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Pożar domu na Pardałówce w Zakopanem. Nie żyje mężczyzna",
+    "summary": "Nie żyje mężczyzna ewakuowany z płonącego domu na Pardałówce w Zakopanem - informuje Roman Wieczorek z tatrzańskiej policji.",
+    "link": "https://radiokrakow.pl/wiadomosci/zakopane/pozar-domu-na-pardalowce-w-zakopanem-nie-zyje-mezczyzna/188776",
+    "image": "https://radiokrakow.pl/media/article/188776/a9f02dd53d9f658a004d15413775a076.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-09T17:25:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Pożar na zabytkowym cmentarzu. Spłonął szpaler drzew",
+    "summary": "Na Cmentarzu Salwatorskim w Krakowie wybuchł pożar. Zapalił się szpaler drzew. Interweniowała straż pożarna, obyło się bez osób poszkodowanych.",
+    "link": "https://tvn24.pl/krakow/krakow-pozar-na-cmentarzu-salwatorskim-splonal-szpaler-drzew-st9380034?source=rss",
+    "image": "https://kontakt24.tvn24.pl/najnowsze/cdn-zdjecie-pozar-tuj-cmentarz-salwatorski-krakow-ph9379719/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-09T15:47:22+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Bez uniesień. Krakowskie wspomnienie Jana Frycza",
+    "summary": "Krystian Lupa, Anna Radwan, Krzysztof Globisz, Piotr Skiba i Jan Peszek, to m.in. osoby które wspominać w środę będą Jana Frycza w Teatrze Słowackiego. Chociaż aktor ostatnich kilkanaście lat życia spędził w Warszawie, pracując w Teatrze Narodowym, przez wiele lat był związany z Krakowem.",
+    "link": "https://radiokrakow.pl/audycje/kultura/przystanek-kultura/bez-uniesien-krakowskie-wspomnienie-jana-frycza/188773",
+    "image": "https://radiokrakow.pl/media/article/188773/6ce5e7f9bdb0fbc3c044948e685efc1f.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-09T16:14:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Przyznano StRuNy 2026 – koła naukowe z Krakowa i Wrocławia z nagrodami za całokształt i projekt roku",
+    "summary": "Przyznano StRuNy 2026 – koła naukowe z Krakowa i Wrocławia z nagrodami za całokształt i projekt roku tryton śr., 12/09/2026 - 12:59 2 minuty",
+    "link": "https://naukawpolsce.pl/aktualnosci/news%2C116333%2Cprzyznano-struny-2026-kola-naukowe-z-krakowa-i-wroclawia-z-nagrodami-za",
+    "image": "https://scienceinpoland.pap.pl/sites/default/files/styles/new_720_x_405/public/202612/WYKADROWANE%20-%20StRuNa_26_statuetki-35_0.jpg?h=6159aaed&itok=LOY5fRiA",
+    "source": "Nauka w Polsce",
+    "also": [],
+    "published": "2026-12-09T11:59:00+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Mark Leckey to represent Britain at the 2028 Venice Biennale",
+    "summary": "The UK artist, known for his video and installation work, hails from a working-class family in northwest England and won the Turner Prize in 2008",
+    "link": "https://www.theartnewspaper.com/2026/12/09/mark-leckey-to-represent-britain-at-2028-venice-biennale",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/aa293aff647245ce0b01613af24c19a1f06273d3-4800x3200.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [
+     "ARTnews",
+     "Artnet News",
+     "The Guardian"
+    ],
+    "published": "2026-12-09T11:55:23+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Polar gothic, Muriel Spark and an inspirational teacher: Guardian readers’ best books of 2026",
+    "summary": "From Elizabeth Strout’s everyday hero to a truly chilling Arctic adventure and an Irish asylum archive, readers share the books that gripped them this year Last week, Guardian critics picked their best books of 2026 , including Emma Cline’s Switzy, The Disappearers by Marlon James and London Falling by Patrick Radden…",
+    "link": "https://www.theguardian.com/books/2026/dec/09/polar-gothic-muriel-spark-and-an-inspirational-teacher-guardian-readers-best-books-of-2026",
+    "image": "https://i.guim.co.uk/img/media/0233b148e3a5461456968d5f863b94babaeaf27a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=2fdba7350fe0fc22abfe5c655a74d5d1",
+    "source": "The Guardian",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-09T16:30:12+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Philadelphia’s Penn Museum unveils radical overhaul of its ancient Egypt displays",
+    "summary": "As part of a part of broader, $62.3m project, University of Pennsylvania museum is transforming the galleries that show its 1,000-strong collection of Egyptian artefacts",
+    "link": "https://www.theartnewspaper.com/2026/12/09/philadelphias-penn-museum-unveils-radical-overhaul-of-its-ancient-egypt-displays",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/6d6e6272e5dd24f8aa76feeb9faa64a6354f0f3f-1800x1474.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-09T15:51:57+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "‘I could lie down in Dylan Thomas’s bedroom and look out his window’: why museums love recreating rooms",
+    "summary": "Sonia Solicari, director of London’s Museum of the Home, wanted to know why visitors resonated with their fake domestic spaces. Are we all just nosy? Or are there deeper reasons? An existential crisis prompted curator and academic Sonia Solicari to write her new book, Real Rooms.",
+    "link": "https://www.theguardian.com/books/2026/dec/09/human-impulse-being-nosey-sonia-solicari-real-rooms-london-musuem-of-the-home",
+    "image": "https://i.guim.co.uk/img/media/76d72e7e7837654c0ad4c28371ca91d2621328b4/296_0_6722_5378/master/6722.jpg?width=140&quality=85&auto=format&fit=max&s=01853adf337f2600fb4612d3edb1402f",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-09T12:48:03+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "‘That’s the woman who put our butts in Time magazine!’ Kendrick Brinson’s best photograph",
+    "summary": "‘The Aqua Suns were a synchronised swimming team in Sun City, the US’s first large-scale retirement town. Every December, they put on antlers and danced round a swimmer in a red nose playing Rudolph’ I found Sun City by accident, back in 2009.",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/09/butts-aqua-suns-sun-city-retirement-kendrick-brinson-best-photograph",
+    "image": "https://i.guim.co.uk/img/media/6db06d58f3e943596d16b8bc5dde192d77520612/614_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=fb76617ededf0990fb537307f2e4fa03",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-09T14:43:13+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Jamie Miller says he made up viral Babydoll dance 'in five minutes'",
+    "summary": "Babydoll singer Jamie Miller says he \"just wanted to show people that I could move\".",
+    "link": "https://www.bbc.co.uk/news/articles/c9gklp4ymp58o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/df27/live/4270d890-f3e8-11f1-bdba-ebb1423ae681.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-09T18:01:49+00:00",
+    "topic": "teatr"
+   },
+   {
+    "title": "'Please keep the secrets of Avengers: Doomsday', directors tell fans",
+    "summary": "The Russo brothers ask fans to not to spoil the latest film in the Marvel Cinematic Universe.",
+    "link": "https://www.bbc.co.uk/news/articles/c3x291kjrwqpo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c15d/live/2fb16110-f3da-11f1-8195-9b194497d3ab.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-09T14:13:06+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Uwaga i dobrostan psychiczny w epoce cyfrowego przebodźcowania: MNK w „Roczniku Kultury Polskiej”",
+    "summary": "Z przyjemnością informujemy, że w najnowszej, dziesiątej edycji Rocznika Kultury Polskiej – wydawanej przez Narodowe Centrum Kultury ukazał się artykuł Ocalić od rozproszenia: instytucje muzealne jako podmioty kształtujące uwagę i dobrostan psychiczny w epoce cyfrowego przebodźcowania, współautorstwa pracowniczek z…",
+    "link": "https://mnk.pl/mnk-w-roczniku-kultury-polskiej-2026/",
+    "image": "https://mnk.pl/wp-content/uploads/2026/12/fot.-Kacper-Trzmiel-008-806x1024.jpg",
+    "source": "Muzeum Narodowe w Krakowie",
+    "also": [],
+    "published": "2026-12-09T10:43:48+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Rafał Trzaskowski ogłosił. To stanie się z budynkiem po Empiku",
+    "summary": "Rafał Trzaskowski poinformował, że w centrum Warszawy powstanie Muzeum Odbudowy Warszawy. Będzie się ono znajdowało w budynku, w którym niegdyś mieścił się sklep Empik.",
+    "link": "https://kultura.onet.pl/wiadomosci/juz-wiedza-co-powstanie-w-budynku-dawnego-empiku-trzaskowski-oglosil/pghwltk",
+    "image": "https://cdn.kultura.onet.pl/1/P2Tk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NGY5ODViN2I3MjUyMmIzMDEyMDg4ZTdlZDA2MDFmNy5wbmeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-09T15:48:19+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "\"Avengersi\" i \"Batman\" w panteonie kina. Trafili do prestiżowego grona",
+    "summary": "Kolejne kultowe tytuły zostały oficjalnie uznane za część amerykańskiego dziedzictwa filmowego. Biblioteka Kongresu Stanów Zjednoczonych ogłosiła listę 25 produkcji, które w 2026 r. trafią do Narodowego Rejestru Filmowego. Wśród wyróżnionych znalazły się m.in.",
+    "link": "https://kultura.onet.pl/film/wiadomosci/biblioteka-kongresu-wyroznila-klasyki-na-liscie-produkcje-marvela-i-pixar/z0cxlcz",
+    "image": "https://cdn.kultura.onet.pl/1/w_-k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mOWRlMjBiMjVjNDk2ZjZlYjgyZjA4YTgyZmE1NWE0Ny5wbmeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-09T12:47:36+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Dokument o Jacku Kuroniu „Nie palcie komitetów” na Festiwalu Watch Docs",
+    "summary": "Nowy dokument o Jacku Kuroniu „Nie palcie komitetów” można obejrzeć w czwartek w warszawskim kinie Muranów w ramach 26. Festiwalu Watch Docs. Jak podkreśliła w rozmowie z PAP współreżyserka dokumentu Maria Zmarz-Koczanowicz, był to człowiek ideowy, który walczył o wartości i o ludzi.",
+    "link": "https://dzieje.pl/wiadomosci/dokument-o-jacku-kuroniu-nie-palcie-komitetow-na-festiwalu-watch-docs",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/Zrzut%20ekranu%202026-12-09%20172759.jpg?h=e287aa6e&itok=qn_CD72m",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-09T16:23:44+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Akcja IPN „Zapal Światło Wolności” w 45. rocznicę wprowadzenia stanu wojennego",
+    "summary": "Instytut Pamięci Narodowej rozpoczął społeczną kampanię „Zapal Światło Wolności”. Zapalenie w oknie świecy będzie wyrazem solidarności z ofiarami stanu wojennego. Główne uroczystości odbędą się w niedzielę.",
+    "link": "https://dzieje.pl/wiadomosci/akcja-ipn-zapal-swiatlo-wolnosci-w-45-rocznice-wprowadzenia-stanu-wojennego",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20241213_1YE.jpg?h=f30467fa&itok=nes4X4qI",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-09T15:27:45+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Wróciła z Chin i usłyszała, że zginęła. Jej matka nie zdążyła dowiedzieć się, że to kłamstwo",
+    "summary": "Zanim Irena Santor rozpoczęła solową karierę, należała do folkowego zespołu, z którym koncertowała nie tylko w Polsce, lecz także za granicą. To właśnie podczas jednego z takich wyjazdów w mediach pojawiła się fałszywa informacja na temat jej śmierci. O absurdzie tej sytuacji opowiedziała dopiero po latach.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114526,31516723,wrocila-z-chin-i-uslyszala-ze-zginela-jej-matka-nie-zdazyla.html",
+    "image": "https://bi.im-g.pl/im/4d/0e/1e/z31516749IHG,Irena-Santor--Fot--Slawomir-Kaminski---Agencja-Wyb.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-09T14:27:00+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Mariah Carey wygrała w sądzie. Autor pozwu zapłaci setki tysięcy dolarów",
+    "summary": "Świąteczny przebój \"All I Want for Christmas Is You\" po raz kolejny znalazł się w centrum głośnego sporu prawnego. Tym razem sprawa zakończyła się zdecydowanym zwycięstwem Mariah Carey.",
+    "link": "https://kultura.onet.pl/muzyka/wiadomosci/mariah-carey-z-wielkim-zwyciestwem-sad-przyznal-jej-racje/g817y8r",
+    "image": "https://cdn.kultura.onet.pl/1/jZUk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hOGU0NjY5YzlmZWEzZGZjZWFjMDkyMGIxMTUyMWFiYS5qcGeSlQPNAkrM_M0O9c0Ia5MFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-09T16:02:26+00:00",
+    "topic": "sztuka"
+   }
+  ]
+ }
+}
