@@ -1,0 +1,739 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T22:18+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+    "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "Financial Times"
+    ],
+    "published": "2026-12-11T19:13:21+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Tak ma wyglądać pomnik polskich ofiar II wojny światowej w Berlinie",
+    "summary": "Kilkunastometrowa szklana wieża - taką formę ma mieć berliński pomnik polskich ofiar II wojny światowej, który stanie w bezpośrednim sąsiedztwie Reichstagu i Urzędu Kanclerskiego. W konkursie zwyciężył projekt polskiej artystki Natalii Romik.",
+    "link": "https://tvn24.pl/swiat/powstanie-pomnik-polskich-ofiar-ii-wojny-swiatowej-w-berlinie-tak-ma-wygladac-wygral-projekt-natalii-romik-st9384047?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-wizualizacja-pomnika-polskich-ofiar-ii-wojny-swiatowej-ktory-ma-stanac-w-berlinie-projekt-natalii-romik-ph9384018/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Dziennik Gazeta Prawna",
+     "Polsat News"
+    ],
+    "published": "2026-12-11T17:34:44+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Dwa ataki na autobusy w Zaporożu. Zginęło 25 osób",
+    "summary": "25 osób zginęło w dwóch osobnych atakach na dwa autobusy w Zaporożu. Rosjanie uderzyli też między innymi w Kijów i Dniepr. Wołodymyr Zełenski wcześniej przekazał, że Rosja wysłała na Ukrainę \"ponad 150 dronów i 28 rakiet różnego typu\".",
+    "link": "https://tvn24.pl/swiat/rosja-zaatakowala-zaporoze-trafiony-autobus-miejski-sa-ofiary-smiertelne-st9383228?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-zaatakowany-autobus-w-zaporozu-11-grudnia-2026-roku-ph9383908/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Interia",
+     "Polsat News"
+    ],
+    "published": "2026-12-11T12:09:57+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Zamiast głazu, szklana wieża. Jest decyzja ws. pomnika polskich ofiar II WŚ w Berlinie",
+    "summary": "Zwycięski projekt Natalii Romik.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-zamiast-glazu-szklana-wieza-jest-decyzja-ws-pomnika-polskich,nIdn,1029971",
+    "image": "https://rmf.rmffm.pl/news/attachments/39/d3/tak-ma-wygladac-pomnik-fot-636x421-39d3badb.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-11T14:46:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Eksplozja samochodu w centrum Kijowa. Wśród ofiar ważny generał",
+    "summary": "Generał brygady Serhij Sirczenko, zastępca dowódcy ukraińskiego Dowództwa Operacyjnego \"Północ\", jest jedną z czterech ofiar śmiertelnych w piątkowym wybuchu samochodu w centrum Kijowa - podał ukraiński portal Hromadske. Serwis powołał się na trzy niezależne źródła z kręgów wojskowych i organów ścigania.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-eksplozja-samochodu-w-centrum-kijowa-wsrod-ofiar-wazny-gener,nIdn,1029909",
+    "image": "https://rmf.rmffm.pl/news/attachments/d0/bf/zdjecie-z-miejsca-zdarzenia-fot-636x421-d0bf113f.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-11T10:39:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "People killed by car explosion in Kyiv, mayor says",
+    "summary": "Four people were killed in a car explosion in central Kyiv on Friday 11 December 2026, according to police and Mayor Vitali Klitschko. The incident occurred during a Russian air attack, although investigators have yet to establish any connection between the two.",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbndnY3VLazZ5OElvclRPN3dSdjdZUE9KLUMyVVZBZE9UR3B0eFhEU19kTzJIVzgtWnEyQ1hxVjNGQy0zSmMxeHpMNE1KX01HR1pZRlZJRkdmWnpKOTZGY0ZidkNmWW93dUpoNlhUWWg1Ul9kR2sxYXpEUVpUVTgtMGRURTdEWUZ3dTc0RnczQ2NuZzhFRVlIT1hNMA?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-11T10:28:39+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+    "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/86c9/live/9b7fed60-f4e0-11f1-8195-9b194497d3ab.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-10T21:05:53+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "\"Świąteczne zawieszenie broni\". Trump rozmawiał z Putinem, jest decyzja",
+    "summary": "\"Odbyłem bardzo owocną rozmowę z przywódcą Rosji Władimirem Putinem, podczas której zgodził się on na świąteczne zawieszenie broni od 31 grudnia do 2 stycznia oraz od 6 do 8 stycznia, przy czym każde zawieszenie broni miałoby się rozpoczynać minutę po północy\" - napisał na platformie Truth Social prezydent USA Donald…",
+    "link": "https://wydarzenia.interia.pl/ukraina-rosja/news-swiateczne-zawieszenie-broni-trump-rozmawial-z-putinem-jest,nId,23587002",
+    "image": "https://i.iplsc.com/-/000NMOKNAJX1BKUL-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-11T17:09:42+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Turner Prize Goes to Simeon Barclay for Spoken-Word Performance",
+    "summary": "Simeon Barclay won the prestigious British art award for a performance that included narrating a journey across England to “nightclubs with names spouting exotic pretension.”",
+    "link": "https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/0004ac8765b467588a386ecad27e79cfa9a7aee5-2000x2887.jpg?w=140",
+    "source": "The New York Times",
+    "also": [
+     "The Art Newspaper"
+    ],
+    "published": "2026-12-10T23:02:57+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+    "summary": "European Commission President Ursula von der Leyen.",
+    "link": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Deutsche Welle"
+    ],
+    "published": "2026-12-10T22:42:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "A-level and GCSE exams could feature more multiple-choice questions",
+    "summary": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding A-level and GCSE exams could make greater use of multiple-choice and true-or-false questions in future after being given the thumbs up by England’s exams watchdog.",
+    "link": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+    "image": "https://i.guim.co.uk/img/media/9203db31a4ccab1ce8eba3fc860fa3c7a805b2ee/87_0_3539_2832/master/3539.jpg?width=140&quality=85&auto=format&fit=max&s=832367aa14c13b773d778af8e786d5ff",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-11T20:15:59+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+    "summary": "In Cork, city officials are planning for a population surge in the years ahead.",
+    "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-ireland-econ-01-hlfc/11biz-ireland-econ-01-hlfc-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-11T15:53:44+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Punch the snow monkey dies in Japan",
+    "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG5xcEZlS2l0Tmk3NmFtME8yTmhOTnN6ek5LOE16MlZwWi1aODZsZllnV0R0NzhENjdXZy0wVkE1U3FDM3FVOWlfREVFeWRmajU1dnpEaHY5ZmtzXzh6aS1SNWs4Z3NPWlZrNWFPdzVKZzBhNDVKQ21ydE96QjFaN3JiYVR6TVhqRS1NSA?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg",
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Associated Press",
+     "BBC News",
+     "The Guardian"
+    ],
+    "published": "2026-12-11T17:12:18+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News",
+     "Euronews",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-11T04:13:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Nowy rząd Izraela",
+    "summary": "— Uważam, że poradzi sobie znakomicie — odpowiedział \"Newsweekowi\" Donald Trump, gdy zapytaliśmy, czy Gadi Eisenkot sprawdzi się w roli premiera lepiej niż Benjamin Netanjahu. Nowy premier Izraela musi poradzić sobie z problemami, którym nie podołał jego poprzednik.",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOSGd3T1pHWlZXSkEtNFZfcE1sX0RBeXU4eDFITDVxQmdlX0dDV0xMdXR6ZlFJd3AwTUgtWXhCaDB3Ry1WY0NPejJhVVpoMUJiaVRIT2JPQ0VFcWdF?oc=5",
+    "image": "https://ocdn.eu/pulscms-transforms/1/XR4k9kpTURBXy83ODQwMjQ4ZDY4NjljNmQ2YjgzOWZlNmVlOGIxYjFiZi5qcGeRkwXMyMyF3gABoTAF",
+    "source": "PISM",
+    "also": [
+     "Newsweek Polska",
+     "Polsat News",
+     "TVN24"
+    ],
+    "published": "2026-12-11T14:44:29+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "US Senate advances stopgap bill to avert weekend government shutdown",
+    "summary": "The US government is close to another shutdown as lawmakers in Congress struggle to agree on a stopgap federal funding deal. Who is impacted when the government can't pay its bills?",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05lbHk4S2dtM0VoWVNKZ0dJYloxdW00c2dPV1BmQ3ZqWXZ0R01reGpEMDZHX2ZkWjBUN1B0aV9URXh4VUtLRUFoanlkaEdfdnd6VVZPSlBxTVpIM0FVd1Y3bkRGV0VKdjBBdVl4Z1p1SGhKdDg2MTYyalotenlJWnVYRU9SMzZUNHJGeVJsU1Y1LW9TaG56cWo2aDRxRmw4bzk5a1FGbWczSWs0cGpCLXlEWDRQLWwwMFE?oc=5",
+    "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0",
+    "source": "Reuters",
+    "also": [
+     "Deutsche Welle",
+     "The Guardian"
+    ],
+    "published": "2026-12-11T17:42:58+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+    "summary": "Milwaukee police said there was a large police presence at the center and described it as an active scene Police respond to shooting at the Milwaukee Islamic Da’wa Center Aerial footage shows a heavy police presence, where officers have put up crime scene tape and a number of evidence markers.",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+    "image": "https://i.guim.co.uk/img/media/aedca8ce0289177fe90606cba9a33f49c7f55eb9/234_0_1833_1467/master/1833.jpg?width=140&quality=85&auto=format&fit=max&s=a61a07b6da4817c08332302c65461a2a",
+    "source": "The Guardian",
+    "also": [
+     "Al Jazeera",
+     "Euronews"
+    ],
+    "published": "2026-12-11T21:04:42+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+    "summary": "Security personnel on Wednesday near the Rescue and Rehabilitation Center at Arignar Anna Zoological Park, in Chennai, India.",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-tiger-bhcp/10xp-tiger-bhcp-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-11T14:35:16+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Wysłannik USA ostro o Braunie i Berkowiczu. „Potępiam pełną nienawiści retorykę”",
+    "summary": "Yehuda Kaploun, specjalny wysłannik Departamentu Stanu USA ds. walki z antysemityzmem, potępił wypowiedzi Grzegorza Brauna i Konrada Berkowicza dotyczące Chanuki. W piątkowym oświadczeniu nazwał je \"pełną nienawiści retoryką\". Przypomniał, że Żydzi od wieków współtworzą polską historię i kulturę.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-wyslannik-usa-ostro-o-braunie-i-berkowiczu-potepiam-pelna-ni,nIdn,1030015",
+    "image": "https://rmf.rmffm.pl/news/attachments/08/ce/east-news-636x421-08ce9f93.jpg",
+    "source": "RMF24",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-11T20:26:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Netflix wins US broadcast rights to the 2030 and 2034 Men’s World Cups, AP sources say",
+    "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmlucmNSSXFpbllvLXlwdURiZmdWaXhocXdVamtZS2hDZjlVUFdOVm9NbTJnc3lQQWdteEliajNsTnA5ejNOYVJSYk85VFNLOE9HMUVBY0RCZjFQdnBMOWpYMTl2MThtMzlMSTR2ajkxa3hEdTd2WUcyanQ5Zkl6Szhoaw?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-11T20:39:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+    "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Financial Times"
+    ],
+    "published": "2026-12-11T20:14:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "World leaders welcome Eisenkot’s election – as it happened",
+    "summary": "This blog is now closed. See our full reports: Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu Explained: is this the end of Netanyahu’s political career? About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament.",
+    "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "image": "https://i.guim.co.uk/img/media/05ce7a33f317e04f34f84fb41dc403aa3b492931/381_0_4035_3228/master/4035.jpg?width=140&quality=85&auto=format&fit=max&s=a4c482458041f2da894f7047febf9730",
+    "source": "The Guardian",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-11T02:40:37+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-11T17:03:26+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+    "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-11T14:55:06+00:00",
+    "topic": "zdrowie"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Były adwokat od „trumny na kółkach” opuścił więzienie",
+    "summary": "Paweł K., który w 2021 r. spowodował śmiertelny wypadek, po czym określił samochód ofiar mianem \"trumny na kółkach\", opuścił więzienie. Po siedmiomiesięcznym pobycie w zakładzie karnym resztę wyroku spędzi w domu - w systemie dozoru elektronicznego.",
+    "link": "https://www.rmf24.pl/regiony/szczecin/news-byly-adwokat-od-trumny-na-kolkach-opuscil-wiezienie,nIdn,1029952",
+    "image": "https://rmf.rmffm.pl/news/attachments/3b/13/fot-636x421-3b13fb78.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia",
+     "Polsat News",
+     "TVP Info"
+    ],
+    "published": "2026-12-11T13:26:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "ZUS: od stycznia 2027 r. renta wdowia będzie wyższa",
+    "summary": "Od stycznia 2027 roku na konta wdów i wdowców trafią wyższe przelewy z ZUS – udział drugiego świadczenia wzrośnie z 15 do 25 procent. ZUS przypomina, że seniorzy nie muszą składać żadnych wniosków ani odwiedzać placówek, ponieważ podwyżka zostanie naliczona automatycznie.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbURjaUVwTUJzMEJSeVJrUFJrRmxtdGNtTzlIU3pMSHJWSG5iREhaNjBfOGc3WFNvRUItdGoyVU1heWtXQjJ4NkF3SlA0OGdpLVBsRXV1dVk0cEtXcDQxc3V2VllvekI2aVl0RVRwd1BBa2NTX3JWN0xsSGw4dFNObmhGQU5nVC10S00wZDg3c1p3aFRIVktRRXZOSFpGS2dHSTRDTkRCQ2M?oc=5",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBs/L2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcw/OTg1MS9maWxlcy9zZW5pb3JrYS16dXMtZG9rdW1lbnR5LWVtZXJ5/dHVyYS1yZW50YS13ZG93aWEtMzkzMjUzNDcuanBnIiwidyI6Mzg0MH0",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna",
+     "Radio Kraków"
+    ],
+    "published": "2026-12-11T10:30:02+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Bliski współpracownik żony Zbigniewa Ziobry zatrzymany przez CBA",
+    "summary": "Centralne Biuro Antykorupcyjne zatrzymało Miłosza H., bliskiego współpracownika żony Zbigniewa Ziobry, oraz dwie inne osoby w związku ze śledztwem dotyczącym Funduszu Sprawiedliwości.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-bliski-wspolpracownik-zony-zbigniewa-ziobry-zatrzymany-przez,nIdn,1029945",
+    "image": "https://rmf.rmffm.pl/news/attachments/06/42/zdj-636x421-0642a2f4.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia",
+     "Polsat News"
+    ],
+    "published": "2026-12-11T13:31:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Cienkowska o wecie prezydenta: zdradził pan zaufanie środowiska, którego sam był pan częścią",
+    "summary": "Zdradził pan zaufanie środowiska, którego sam był pan częścią - napisała ministra kultury Marta Cienkowska, odnosząc się do piątkowej decyzji prezydenta RP Karola Nawrockiego, który podjął decyzję o zawetowaniu ustawy o zabezpieczeniu społecznym dla osób, wykonujących zawód artystyczny.",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSWdlVGRlbFFkRUxCclRWTERZUTZNbTVuUUlHOHNqZjRPOE5MU2NMcXFMVXkyNUltVUViREZtLVJFenpaNklPa0QyaWt0ay1hSF9Jcl9QZm9sMTU3bWxGSDlET0NNelE0ZHlRbzdIeDF4RGFTQ3ROb0NsdkdHU05CV3BGVFFERmpqWnlEazBHeURhWE01SnVabC04UnF4WDVvT1VvOU1VdDdsLWZyZ29HTUo2dVJSYXBHVHJsbUl6c0pSWUU?oc=5",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/91/91xsg7tkz6xgon1vedu4271ac51kngf9.jpg",
+    "source": "PAP",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-11T14:45:13+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Prezydent Karol Nawrocki podpisał siedem ustaw, dwie zawetował",
+    "summary": "To był dzień przełomowych i budzących gorące spory decyzji w Pałacu Prezydenckim. W piątek, 11 grudnia 2026 roku, prezydent Karol Nawrocki zawetował dwie głośne ustawy – o zabezpieczeniu społecznym artystów, co wywołało natychmiastową, ostrą reakcję minister kultury, oraz nowelizację dotyczącą sędziów po 65.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-prezydent-karol-nawrocki-podpisal-siedem-ustaw-dwie-zawetowa,nIdn,1029955",
+    "image": "https://rmf.rmffm.pl/news/attachments/33/f3/karol-nawrocki-fot-636x421-33f3dc85.jpg",
+    "source": "RMF24",
+    "also": [
+     "Dziennik Gazeta Prawna"
+    ],
+    "published": "2026-12-11T13:28:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Nie żyje najstarsza osoba na świecie. Miała prosty sposób na długowieczność",
+    "summary": "Nie żyje Ethel Caterham, najstarsza osoba na świecie. Brytyjka zmarła w czwartek, mając 117 lat i 111 dni. Za jej życia na brytyjskim tronie zasiadało sześciu monarchów, przeżyła też dwie wojny światowe. - Nigdy się z nikim nie kłócę. Słucham, a potem robię to, co chcę - odpowiadała, zapytana o sekret długowieczności.",
+    "link": "https://www.polsatnews.pl/wiadomosc/2026-12-11/nie-zyje-najstarsza-osoba-na-swiecie-miala-prosty-sposob-na-dlugowiecznosc/",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/o4/o4agx7byrymwmqgzffpcsdc8wtcairn4.jpg",
+    "source": "Polsat News",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-11T20:32:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Prezydent zdecydował w sprawie głośnych ustaw. Większość podpisał",
+    "summary": "Karol Nawrocki zdecydował w poniedziałek w sprawie projektów dziewięciu ustaw. Prezydent podpisał ustawę o ograniczeniu reklamy i dostępności alkoholu, ustawę o najmie krótkoterminowym czy ustawę o wynagrodzeniach personelu medycznego. Zawetował natomiast m.in.",
+    "link": "https://wydarzenia.interia.pl/kraj/news-prezydent-zdecydowal-w-sprawie-glosnych-ustaw-wiekszosc-podp,nId,23586469",
+    "image": "https://i.iplsc.com/-/000NMMOL2WEBBQO9-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-11T13:18:45+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Donald Tusk gratuluje nowemu premierowi Izraela. \"Oznaka nadziei\"",
+    "summary": "Donald Tusk pogratulował nowemu premierowi Izraela i życzy mu \"wszystkiego najlepszego w misji\". Zdaniem szefa polskiego rządu wybór Gadiego Eisenkota jest \"oznaką nadziei na dobrą zmianę w Izraelu i regionie\". Wcześniej nowemu premierowi pogratulowało wielu przywódców państw i organizacji międzynarodowych.",
+    "link": "https://wydarzenia.interia.pl/zagranica/news-donald-tusk-gratuluje-nowemu-premierowi-izraela-oznaka-nadzi,nId,23586573",
+    "image": "https://i.iplsc.com/-/000NMM4672PCL1AF-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-11T10:55:11+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Wyciekły dane klientów Ryanair. Jest komunikat przewoźnika",
+    "summary": "Dane osobowe około pół miliona pasażerów wyciekły w wyniku ataku hakerskiego na systemy firmy Apexx, obsługującej płatności linii Ryanair - poinformował w piątek przewoźnik. Naruszenie nie objęło informacji dotyczących płatności i danych osobowych.",
+    "link": "https://tvn24.pl/biznes/tech/wyciek-danych-pasazerow-ryanair-wyciekly-dane-i-numery-rezerwacji-pasazerow-linii-lotniczych-st9384312?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-551772-ryanair-ph8265378/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-11T21:00:15+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "\"Powodował zagrożenie epidemiologiczne\". 38-latek usłyszał zarzuty",
+    "summary": "38-letni mężczyzna, który we Wrocławiu \"powodował zagrożenie epidemiologiczne\" i zagrażał innym, został zatrzymany. Sąd zdecydował o jego tymczasowym aresztowaniu.",
+    "link": "https://tvn24.pl/wroclaw/wroclaw-mezczyzna-powodowal-zagrozenie-epidemiologiczne-38-latek-uslyszal-zarzuty-st9384270?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-powodowal-zagrozenie-epidemiologiczne-38-latek-uslyszal-zarzuty-ph9384271/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-11T19:53:04+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Premia nawet do 50 tysięcy euro. Koncern zapłaci za odejścia",
+    "summary": "Volkswagen zaoferuje dodatkową premię pracownikom, którzy zdecydują się na dobrowolne odejście z firmy. Koncern chce w krótkim czasie zredukować około 7,5 tysiąca stanowisk, a kolejne 8 tysięcy osób objąć programami częściowego przejścia na emeryturę.",
+    "link": "https://tvn24.pl/biznes/moto/volkswagen-uruchamia-program-dobrowolnych-odejsc-do-50-tysiecy-euro-premii-dla-pracownikow-st9384031?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-shutterstock-2687188469-ph9222123/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-11T19:19:52+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "30 mln zł kary dla ALAB za wyciek z 2023 r. Spółka się odwoła",
+    "summary": "To rekordowa kara nałożona w Polsce za naruszenie ochrony danych osobowych. Zdaniem UODO była konieczna ze względu na “skalę zaniechań” administratora. Firma ALAB zapowiada odwołanie się do sądu i sugeruje, że jest ofiarą Rosji.",
+    "link": "https://niebezpiecznik.pl/post/niemal-30-mln-zl-kary-dla-alab-za-wyciek-sprzed-trzech-lat/",
+    "image": "https://niebezpiecznik.pl/wp-content/uploads/2023/11/alab-ra-world-leak-150x150.png",
+    "source": "Niebezpiecznik",
+    "also": [],
+    "published": "2026-12-11T10:58:35+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Znalazła 50 tys. euro pod śmietnikiem. Jest oskarżenie. Kiedy znalezione – nie kradzione?",
+    "summary": "42-letnia mieszkanka Warzymic w Zachodniopomorskiem znalazła w komodzie pod śmietnikiem ponad 50 tys. euro i kilkanaście tys. złotych (łącznie przeszło 250 tys. zł). Prokuratura oskarża ją o przywłaszczenie pieniędzy. Gdyby Emilia J. działała zgodnie z prawem, mogłaby liczyć nawet na 25 tys. zł znaleźnego.",
+    "link": "https://www.money.pl/finanse/znalazla-50-tys-euro-pod-smietnikiem-jest-oskarzenie-kiedy-znalezione-nie-kradzione-7360460437092384a.html",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/b2fb6293-3c40-46e5-9a49-41ee5f2fa60a",
+    "source": "money.pl",
+    "also": [],
+    "published": "2026-12-11T18:15:17+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "W planach najdłuższy podwodny tunel kolejowy na świecie. Połączyłby trasę do Polski",
+    "summary": "Pod Morzem Bałtyckim może powstać gigantyczny tunel kolejowy łączący Finlandię z Estonią. Przeprawa między Helsinkami a Tallinem miałaby liczyć nawet 100 km i stać się najdłuższym tego typu obiektem na świecie. Projekt mógłby mieć znaczenie również dla Polski.",
+    "link": "https://businessinsider.com.pl/gospodarka/finlandia-i-estonia-planuja-najdluzszy-tunel-swiata-polaczenie-takze-z-polska/drlbm3c",
+    "image": "https://cdn.businessinsider.com.pl/1/7mqk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mZDk2NDJiYjIxNjEwZmYyOWJjNTkwOWI0ZWUzOGIwMC5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-11T16:54:15+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "160 nietoperzy uratowanych w Krakowie. Leżały wychłodzone na balkonach nowego budynku",
+    "summary": "Nietypowa interwencja Animal Patrolu w Krakowie. Strażnicy miejscy uratowali 160 nietoperzy, które znaleziono na balkonach niezamieszkanych mieszkań przy ulicy Konopnickiej. Zwierzęta były wychłodzone i znajdowały się w śmiertelnym niebezpieczeństwie. Wszystkie trafiły pod opiekę specjalistów od dzikich zwierząt.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/160-nietoperzy-uratowanych-w-krakowie-lezaly-wychlodzone-na-balkonach-nowego-budynku/188841",
+    "image": "https://rmf.rmffm.pl/news/attachments/2d/27/nietoperze-sa-juz-pod-okiem-specjalistow-636x421-2d270413.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24",
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-11T13:27:21+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Jedni budują nielegalnie, inni czekają po 30 lat. Plan ogólny Zakopanego „jak Yeti”",
+    "summary": "Nikt nie wie, ile dokładnie samowoli budowlanych stoi w Zakopanem. Niektórzy właściciele budynków postawionych na terenach rolnych i zielonych już zabiegają o zmianę przeznaczenia swoich działek. Wszystko za sprawą planu ogólnego miasta, nad którym od miesięcy pracują urzędnicy.",
+    "link": "https://lovekrakow.pl/podhale/jedni-buduja-nielegalnie-inni-czekaja-po-30-lat-plan-ogolny-zakopanego-jak-yeti",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/b542900c52ca966e80efc92c01d57246.jpg.webp?itok=51-Mof8t",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-11T17:27:02+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Zima wystawia miejskie wodociągi na próbę. Kto czuwa nad siecią, gdy temperatura spada?",
+    "summary": "Ochłodzenie poniżej zera oznacza dla miejskich wodociągów jedno. Telefon alarmowy dzwoni częściej, a awarii jest więcej.",
+    "link": "https://lovekrakow.pl/zima-wystawia-miejskie-wodociagi-na-probe-kto-czuwa-nad-siecia-gdy-temperatura-spada",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/256eccc5313ed9fe97eda8711a487e27.jpg.webp?itok=a-OpHNyV",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-11T17:25:01+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Dzielnica nie zgadza się na plan dewelopera. Tam miała być zieleń",
+    "summary": "Między bursą a zespołem szkół przy ul. Ułanów inwestor chce postawić dwa bloki mieszkalne. Mocny sprzeciw wyraziła rada dzielnicy, opiniująca wniosek o wydanie decyzji o warunkach zabudowy.",
+    "link": "https://lovekrakow.pl/dzielnica-nie-zgadza-sie-na-plan-dewelopera-tam-miala-byc-zielen",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/3df7115cfba3f3ce3000f486388bfec6.png.webp?itok=VGNnVHYL",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-11T16:10:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Policjanci noszą kamizelki sprzed kilkunastu lat? Komenda Główna Policji odpowiada",
+    "summary": "Komenda Główna Policji stanowczo zaprzecza doniesieniom telewizji wPolsce24, według których kamizelki kuloodporne wydawane funkcjonariuszom nie zapewniają odpowiedniej ochrony. Policja zapewnia, że sprzęt przechodzi regularne badania, a jego przydatność nie zależy wyłącznie od daty produkcji.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/policjanci-nosza-kamizelki-sprzed-kilkunastu-lat-komenda-glowna-policji-odpowiada/188859",
+    "image": "https://radiokrakow.pl/media/article/188859/26d06f1a9fd0c900831b81adec6248b3.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-11T19:33:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Tragedia w Gorzowie koło Oświęcimia. Mężczyzna zginął pod kołami pociągu",
+    "summary": "Śmiertelny wypadek kolejowy w Gorzowie w powiecie oświęcimskim. W piątek, 11 grudnia, około godziny 17 pociąg towarowy jadący w kierunku Oświęcimia potrącił mężczyznę. Poszkodowany zginął na miejscu. Ruch kolejowy został wznowiony ok. godz. 20",
+    "link": "https://radiokrakow.pl/wiadomosci/oswiecim/tragedia-w-gorzowie-kolo-oswiecimia-mezczyzna-zginal-pod-kolami-pociagu/188858",
+    "image": "https://radiokrakow.pl/media/article/188858/e098dd696dc45267fd21aa46f262289e.png",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-11T18:32:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Jan Pilewski, Play: Łączność to fundament odporności państwa. Nasza infrastruktura ma już dziś podwójne zastosowanie",
+    "summary": "Koordynacja działań biznesu, samorządów i służb oraz myślenie o łączności już na etapie projektowania dróg, tuneli i torów – to główne tezy Jana Pilewskiego, dyrektora Departamentu Public Affairs w sieci Play, w rozmowie przeprowadzonej w studiu DGP na II Forum Samorządowym w Zakopanem.",
+    "link": "https://www.gazetaprawna.pl/nowe-technologie/uslugi-cyfrowe/artykuly/11416015,jan-pilewski-play-lacznosc-to-fundament-odpornosci-panstwa.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN/0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcyNzQxOC9maWxlcy/9iZXpwaWVjemVuc3R3by1kemlla2ktc2llY2ktd2l6dWFsaXphY2phLXBye/nlnb3Rvd2FuYS16YS1wb21vY2EtYWktMzkzNTM0MTMucG5nIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-11T15:06:48+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Grzegorz Biedroń: Małopolska stała się oknem wystawowym Polski na świat",
+    "summary": "Topowy standard hoteli i gastronomii, rosnący udział turystów zagranicznych, nowe kierunki – nie tylko do, ale i z Hiszpanii, Portugalii i Zatoki Perskiej oraz większe wydatki i krótsze, spontaniczne pobyty Polaków – tak zmienia się sektor turystyczny w Małopolsce.",
+    "link": "https://forumbiznesu.gazetaprawna.pl/samorzad/artykuly/11415927,grzegorz-biedron-malopolska-stala-sie-oknem-wystawowym-polski-na-swia.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuL/nBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMD/AwNzcyNzM1Mi9maWxlcy9wb2dvZGEtZGx1Z290ZXJtaW5vd2E/temFrb3BhbmUtMjAyNS0zOTM1MzIxOS5qcGciLCJ3IjozODQwfQ",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-11T13:19:44+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Masza Potocka zawarła ugodę z Krakowem w sprawie zwolnienia z MOCAK-u. Ministerstwo odmďż˝wiło jej odznaczenia",
+    "summary": "Maria Anna \"Masza\" Potocka wycofała roszczenia finansowe wobec Krakowa pod warunkiem, że miasto wystąpi o odznaczenie jej za zasługi dla kultury. Ogłosiła, że miasto przyznało się do błędu. Nie wspomniała jednak o decyzji ministerstwa, ktďż˝rą znała już od ponad miesiąca.",
+    "link": "https://krakow.wyborcza.pl/krakow/7,44425,33175371,masza-potocka.html",
+    "image": "https://bi.im-g.pl/im/8d/e4/1d/z31343245IHG,Masza-Potocka.jpg",
+    "source": "Wyborcza Kraków",
+    "also": [],
+    "published": "2026-12-11T18:10:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Jedno przeoczone słowo w przysiędze, zatruty nóż do chleba i walka o Kraków. Tak Wacław II przechytrzył polskich możnych",
+    "summary": "Koniec XIII wieku na ziemiach polskich przypominał bezwzględną grę o tron, w której skłóceni książęta padali ofiarą otruć, spisków i własnych ambicji. Chaos rozbicia dzielnicowego po mistrzowsku wykorzystał Wacław II, wprowadzając czeskie porządki w samym sercu Małopolski.",
+    "link": "https://www.national-geographic.pl/historia/jedno-przeoczone-slowo-w-przysiedze-zatruty-noz-do-chleba-i-walka-o-krakow-tak-waclaw-ii-przechytrzyl-polskich-moznych/",
+    "image": "https://cdn.burdamedia.pl/ng/default/0003/57/thumb_256959_reference.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-11T06:45:29+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Best Art of 2026",
+    "summary": "Major museum shows celebrated the 20th century’s most influential artist, yielded revelations about a brilliant career overshadowed by marriage and visited utopian architecture.",
+    "link": "https://www.nytimes.com/2026/12/11/arts/design/best-art-of-2026.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/arts/11cul-best-art-promo/11cul-best-art-promo-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-11T10:00:30+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "To już 50 lat od premiery serialu „Daleko od szosy”",
+    "summary": "Kiedy 11 grudnia 1976 r. widzowie po raz pierwszy zobaczyli \"Daleko od szosy\", trudno było przypuszczać, że losy wiejskiego marzyciela staną się jednym z najbardziej przejmujących portretów awansu społecznego w polskiej telewizji.",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWVVa0ZZcUVnWnFXNm5EcTJocDVFNzNOMmtySE5rMnJKRG9TbmFKQXVqSXFvUTRWeG1QNGRRcTlqYjlVdVFsZk5PU0Y1eGl1WmdhSU9IQ0pzZkdkOEFja0gwQ1Y1TWpUNHJXOFcxd01LNkk0d01EbU82bXhWM1hMMTVkUQ?oc=5",
+    "image": "https://cdn.kultura.onet.pl/1/zerk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zNzM3MDk4Y2VmNmFhZGU4YTA1MDE2MGUzNmY2OGY4ZS5qcGeSlQMAzQFPzQ3VzQfIkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "PAP",
+    "also": [
+     "Onet Kultura"
+    ],
+    "published": "2026-12-11T12:13:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates",
+    "summary": "The Guggenheim Abu Dhabi, a cluster of cone-shaped structures, was 20 years in the making.",
+    "link": "https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/11cul-guggenheim-abudhabi-06-wjmp/11cul-guggenheim-abudhabi-06-wjmp-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-11T15:03:51+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "A Daring New Home for M.I.T.’s Architecture School",
+    "summary": "The striking transformation of a 19th-century storage facility into glass-walled spaces hanging from roof beams is marvelous, our critic writes.",
+    "link": "https://www.nytimes.com/2026/12/10/arts/design/mit-architecture-school-diller-renfro.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10cul-kimmelman-MIT-PROMO/10cul-kimmelman-MIT-PROMO-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-11T20:12:29+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "President of Marseille’s Mucem dismissed amid harassment allegations",
+    "summary": "Pierre-Olivier Costa’s departure has been met with enthusiasm by one of France’s largest trade unions",
+    "link": "https://www.theartnewspaper.com/2026/12/11/president-mucem-marseille-pierre-olivier-costa-dismissed",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/7360e00585dd0a98a6bc0b2297e0751755c28b7f-4500x3000.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-11T18:13:04+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Depozytariusze Barbórki i tradycji górniczych odebrali certyfikaty UNESCO",
+    "summary": "Depozytariusze odebrali certyfikaty o wpisaniu Barbórki i",
+    "link": "https://dzieje.pl/wiadomosci/depozytariusze-barborki-i-tradycji-gorniczych-odebrali-certyfikaty-unesco",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20261211_1I0.jpg?itok=xFFFCFRr",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-11T17:19:36+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Cienkowska o zabezpieczeniu społecznym artystów: trzymam za słowo pana prezydenta",
+    "summary": "Prezydent Karol Nawrocki zawetował w piątek ustawę o zabezpieczeniu społecznym artystów. Miała ona ich włączać do systemu ubezpieczeń społecznych. — Nie kwestionuję potrzeby pomocy artystom, ale niesprawiedliwy, kosztowny i nadmiernie zbiurokratyzowany sposób jej udzielania — powiedział prezydent.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdmJmZ2JzTDlNSTRKaUVLX0lfbkxSMHBGUnpiTlV0ZFhoVGs3MVRlQ2dsN3JHalhabS1YNW8xZ1lEUF8yb0Q2SjdOeTNlNjVUVDNZNVg0Xy1HcnlhOFZjNVRjUjhsRHZidS1nYjFfWENvRWFZdEVSWnYwblJHeGNjVDhGRFhxWENFQ3NBaHN4RURvckJUY1ljNGJhNk5TSUFuOFRNTlFvc2tOcjExUzBVMw?oc=5",
+    "image": "https://cdn.kultura.onet.pl/1/hTMk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wNTc0MDNkNzk2MGU2NTYxOWE3M2Q2Mjk5MGYzNmViOS5qcGeSlQPNBZ7Mh80LD80GOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "PAP",
+    "also": [
+     "Onet Kultura"
+    ],
+    "published": "2026-12-10T12:04:00+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Edward Lucie‑Smith: a champion of poets, and a great wit, even if he undervalued Lowry | Letters",
+    "summary": "Letter writers share their reflections on the critic and his legacy It was surprising that your obituary for Edward Lucie‑Smith ( 6 November ) omitted any reference to his championing of the Mersey Sound poets (Adrian Henri, Roger McGough and Brian Patten).",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/11/edward-luciesmith-a-champion-of-poets-and-a-great-wit-even-if-he-undervalued-lowry",
+    "image": "https://i.guim.co.uk/img/media/827bace34f604d073773ee6eb5fe5492d2b80c80/13_0_7908_6327/master/7908.jpg?width=140&quality=85&auto=format&fit=max&s=e4fb26374abfba3a680dc584c704d5fe",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-11T17:22:10+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Unpublished John le Carré Smiley novel discovered",
+    "summary": "The End of the Line was uncovered at the University of Oxford's Bodleian Libraries by an academic.",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b685/live/e1991c60-f551-11f1-a3b0-edb0cfb0b68a.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-11T11:38:48+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Clash over Beast Games filming new series in Rome's Colosseum",
+    "summary": "YouTuber MrBeast's latest game show will see participants compete in the ancient Roman amphitheatre.",
+    "link": "https://www.bbc.co.uk/news/articles/cqn0d7njnw0jo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3ef9/live/49899b50-f580-11f1-9aeb-93c1e64a38f2.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-11T11:14:21+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Open'er zaskoczył ogłoszeniem. Fani wściekli: \"Coś wam się pomyliło?\"",
+    "summary": "Open'er Festival ogłosił kolejnego artystę, który w przyszłym roku zagra na festiwalu. Fani imprezy nie kryją radości, jednak mają do koncertu pewne zastrzeżenia.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114526,33175980,open-er-zaskoczyl-ogloszeniem-fani-wsciekli-cos-wam-sie-pomylilo.html",
+    "image": "https://bi.im-g.pl/im/b6/a3/1f/z33175990IHG,Open-er-Festival---Zdjecie-pogladowe.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-11T11:16:00+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "27. Dni Zamenhofa w Białymstoku od piątku do niedzieli",
+    "summary": "Koncerty i wykłady w języku esperanto, msza św. w tym języku, a także warsztaty, spotkania i tort urodzinowy - złożą się na rozpoczynające się w piątek w Białymstoku Dni Zamenhofa, organizowane w rocznicę urodzin twórcy języka esperanto.",
+    "link": "https://dzieje.pl/wiadomosci/27-dni-zamenhofa-w-bialymstoku-od-piatku-do-niedzieli",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/938285699_1730509408489529_235760235787446087_n.jpg?h=869fcf68&itok=1spxFeU4",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-11T16:41:48+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "W Belwederze uhonorowano niezależny ruch wydawniczy w PRL",
+    "summary": "Niech opowieść o ludziach, którzy siłą słowa przeciwstawili się imperium zła dociera do kolejnych pokoleń Polaków - napisał prezydent Karol Nawrocki w liście, skierowanym do uczestników spotkania z okazji 50. rocznicy powstania niezależnego ruchu wydawniczego w PRL.",
+    "link": "https://dzieje.pl/wiadomosci/w-belwederze-uhonorowano-niezalezny-ruch-wydawniczy-w-prl",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/niezalezny.jpg?itok=3wmaJKqa",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-11T16:25:15+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Widzowie wybrali najlepszy polski film. Pokonał nawet \"Dzień świra\" i \"Popiół i diament\"",
+    "summary": "Polskie kino ma na swoim koncie wiele produkcji, które zyskały uznanie międzynarodowej publiczności. Na platformie Letterboxd powstał ranking 100 najlepszych rodzimych filmów. Na jego szczycie znalazło się dzieło z 1979 roku, w którym główną rolę zagrał Jerzy Stuhr.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,33174308,widzowie-wybrali-najlepszy-polski-film-pokonal-nawet-dzien.html",
+    "image": "https://bi.im-g.pl/im/96/a3/1f/z33174422IHG,Amator---Caly-film--1979-.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-11T16:11:00+00:00",
+    "topic": "film"
+   }
+  ]
+ }
+}
