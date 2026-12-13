@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T20:26+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "What we know about the deadly Serbia factory blast",
+    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4be6/live/8d606cd0-f6e0-11f1-8195-9b194497d3ab.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "France 24",
+     "Politico Europe",
+     "The Guardian"
+    ],
+    "published": "2026-12-13T06:34:05+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+    "summary": "This aerial photo, taken on Sunday, shows a destroyed explosives factory and damaged houses in Baric, Serbia, after explosions there that killed at least 13 people.",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-serbia-explosions-cqpt/13int-serbia-explosions-cqpt-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Al Jazeera",
+     "Euronews",
+     "France 24"
+    ],
+    "published": "2026-12-13T15:50:21+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Strzały w Berlinie. Nie żyje mężczyzna, drugi ciężko ranny",
+    "summary": "Nieznany sprawca strzelał w niedzielę rano do ludzi w Berlinie. Jeden mężczyzna zginął, a drugi został ciężko ranny. Policja szuka sprawcy.",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1hPUXFXUGRSeGd1ZVA0TXdOc1A4ckhzNk5hbklhRzhZTUFwY1FHekVHbDdwVmZxUC1GbmdQNi1JMXpEdk1Zb2NrSjlqa21PdWFZX2dXSEwxTnpoU2VRN19fdW5OS2NvdGJWNElyM3ZHRkhId0FwaUlDaUdiRFBlcGpqN2RibEtNeDVEM2s1NW4?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/ff/7f/zdj-636x421-ff7f63e9.jpg",
+    "source": "PAP",
+    "also": [
+     "Polsat News",
+     "RMF24",
+     "TVN24"
+    ],
+    "published": "2026-12-13T07:47:00+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+    "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "Reuters",
+     "The Guardian"
+    ],
+    "published": "2026-12-13T02:09:38+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Prezydent Nawrocki ostro o Komisji Europejskiej. „Przeraża mnie kierunek, w którym prowadzi Europę”",
+    "summary": "- Przeraża mnie kierunek, w którym Komisja Europejska prowadzi Europę - stwierdził Karol Nawrocki w rozmowie z dziennikiem \"Sunday Times\". Zdaniem prezydenta w ostatnich dekadach UE \"zabiera wolność decydowania\" między innymi o prawie. W wywiadzie wybrzmiała również obrona Donalda Trumpa.",
+    "link": "https://www.rmf24.pl/fakty/polityka/news-prezydent-nawrocki-ostro-o-komisji-europejskiej-przeraza-mni,nIdn,1030123",
+    "image": "https://rmf.rmffm.pl/news/attachments/1b/08/karol-nawrocki-udzielil-wywiadu-the-sunday-times-636x421-1b0865c4.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-13T17:00:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Trump: Putin weźmie udział w obradach grupy G20 za pośrednictwem aplikacji Zoom",
+    "summary": "Władimir Putin weźmie udział w dyskusjach na forum G20 w Miami, łącząc się zdalnie za pośrednictwem aplikacji Zoom - poinformował prezydent USA Donald Trump. Na szczycie, który rozpoczyna się w poniedziałek, Rosję ma reprezentować szef rosyjskiej dyplomacji Siergiej Ławrow.",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSGQwRkloTXhIaHU0NE1iZXB6b1k1TTJIU1BPeXRmYS1fdHlkbkVGbUo4MEhFUzhodGdldFJzV0Fwa19RRWtGakRJcWIyZWRKeWxWekU1Y2xrSEZCNHkzTThKYjlfRU8ydmhsb0xubEUwRHFUeTlYbHNJTTJJV1plR09rclV5Y0RxWTFQV2ZyUXFPTlVfOTBKWG4xN0c2bVZxU0ZjTDgzTTFYMlZiRXR4NVFTTUxya3NmUTNwck9ESEFNUQ?oc=5",
+    "image": "https://i.iplsc.com/-/000NMQSHNBNDV9QY-C321.webp",
+    "source": "PAP",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-13T06:44:12+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "France’s Greens back Mélenchon in coalition deal for next presidential election",
+    "summary": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3ZDc2s2NldyZkRVYndZc0VMZ3hnb0hMR01FNFVEZ1hETHl3MmZab2h2QXl4V1k3VXhGeDR3VmRWOXpFd29lU3B5ZjdoMk4wUG51Ym1UT1pnS0xXbUpqdEhXNTFDalJwdlg1ZkdGXy1MLVBYRjV3dGdHYnV2YjVnVzJrYjVlOFNrT0ljSFFFbzc4NU5RN01XckVCUkJYcnc?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-13T11:24:50+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "NATO najtańszą gwarancją bezpieczeństwa dla Ukrainy. Europejczycy przedstawili wyliczenia",
+    "summary": "Przystąpienie Ukrainy do NATO byłoby najbardziej opłacalnym sposobem zapewnienia jej długoterminowego bezpieczeństwa po zakończeniu wojny z Rosją. Tak wynika z analizy przygotowanej przez europejskich sojuszników Kijowa, do której ustaleń dotarł Bloomberg.",
+    "link": "https://businessinsider.com.pl/polityka/czlonkostwo-ukrainy-w-nato-najtanszym-sposobem-na-bezpieczenstwo-po-wojnie/sdbenwq",
+    "image": "https://cdn.businessinsider.com.pl/1/rsEk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yZmJmM2U2M2YyMjhkYmE3MzI2MDAwMWVlOGE5ZTkxMC5qcGeSlQMAzJ_NFALNC0GTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Business Insider Polska",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-13T12:57:04+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Trump confident Putin will 'stop' escalating Ukraine war",
+    "summary": "Trump also announced that Putin would be joining the upcoming G20 leaders’ summit in Miami via Zoom.",
+    "link": "https://www.euronews.com/2026/12/13/trump-confident-putin-will-stop-escalating-ukraine-war",
+    "image": "https://s.france24.com/media/display/6755f4ec-f587-11f1-a9d2-f7e012e49acf/w:1024/p:16x9/AFP-20261210-E24Q6ZX-v1-HighRes-776604130.jpg",
+    "source": "Euronews",
+    "also": [
+     "France 24"
+    ],
+    "published": "2026-12-13T09:04:24+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+    "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen.",
+    "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+    "image": "https://i.guim.co.uk/img/media/86b5bb83dfbdc0fdbb3d146a926ae710d93172e0/366_0_3663_2930/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=fa160e5a7907f7a45ed16b0b9aee1d94",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-13T18:21:36+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Healey indicates UK may seek to redefine defence spending to meet Nato target",
+    "summary": "Chancellor says Britain in discussions with alliance as he prepares pathway to 3.5% of GDP on defence by 2035 John Healey has indicated that the UK could seek to redefine spending on defence as it prepares to set a pathway to meeting the Nato target of 3.5% of gross domestic product by 2035.",
+    "link": "https://www.theguardian.com/politics/2026/dec/13/healey-indicates-uk-may-seek-to-redefine-defence-spending-to-meet-nato-target",
+    "image": "https://i.guim.co.uk/img/media/0c73d65e2b5467e66b931883c93349636cbabba5/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=d688033ae97c052e22ea035796892f1e",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-13T18:00:10+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+    "summary": "An image taken from a video shot in 2022 of Professor Molchanov in Arkhangelsk, Russia.",
+    "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+    "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13arctic-ship-01-lcjq/13arctic-ship-01-lcjq-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-13T12:24:11+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Protest against Israel’s new government leads to arrests, and more Mideast news",
+    "summary": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera",
+     "NPR"
+    ],
+    "published": "2026-12-13T07:02:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Xi Jinping",
+    "summary": "Podczas szczytu G20 w Miami Donald Trump przyjmie przywódcę Chin Xi Jinpinga na małej kolacji - zapowiedział w sobotę Biały Dom. Prezydent USA ma w planach także spotkanie z prezydentem Turcji oraz podpisanie umów handlowych z Wietnamem i Indiami.",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9DS0lFMF84d0hDeko4UVVkbndGQVhTT1RaX3V3TkNYX0ZtZzg2MlVwV2FNQ1ktdTcxekhERXM2ZHF2RUZMU0lWbg?oc=5",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/2c/2coe67icfiecfhy2e1imbdso4kiqen57.jpg",
+    "source": "Associated Press",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-13T17:05:32+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+    "summary": "Prime ministers Mark Carney of Canada and Narendra Modi of India announced a broad trade deal in Ottawa on Saturday.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-13T14:57:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
+    "image": "https://s.france24.com/media/display/f1ca0dec-f6f0-11f1-8c92-2733bb4eb9ba/w:1024/p:16x9/AP26347415943758.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "France 24"
+    ],
+    "published": "2026-12-13T17:05:44+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+    "summary": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "NPR"
+    ],
+    "published": "2026-12-13T08:07:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Trump podpisał prowizorium budżetowe, USA uniknęły shutdownu",
+    "summary": "Donald Trump podpisał ustawę zapewniającą rządowi federalnemu finansowanie do 19 marca. Dzięki temu udało się uniknąć tak zwanego shutdownu, czyli częściowego paraliżu administracji federalnej. Wcześniej Trump groził, że w przypadku shutdownu wycofa amerykańskie wojska między innymi z Europy.",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOURMdDY3ZW5lc0hUTExrY3FhelQxY2FkSHM0dG41dDBzU1h5blZ1eFlXamNQZEFhMWNsU3BNaE1pTXp4MGx2ZzNrbWdRdmN4T1dhS1BPYlpDeXFZdWt5ZE4teHV6QnM2dFNJZWFkZFJLMXNVMDR1eGhMLXgxaVhZaG5KOVppWWZucTBzbW9uRlVBR05P?oc=5",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-donald-trump-ph9385480/alternates/LANDSCAPE_1280",
+    "source": "PAP",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-12T21:09:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "TV actor Lee Majors dies aged 87",
+    "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ba5e/live/33929c60-f71b-11f1-8809-836296c609cb.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-13T16:43:12+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Israeli PM Eisenkot moves to establish state commission of inquiry into 7 October attacks",
+    "summary": "Eisenkot, who has vowed to \"write a new chapter for Israel,\" has said the public \"deserves to know what happened before, during and after\" the Hamas-led attacks.",
+    "link": "https://www.euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
+    "image": "https://images.euronews.com/articles/stories/10/03/23/82/1200x675_cmsv2_a5e7e043-2738-55b0-a478-d46f34fa0c53-10032382.jpg",
+    "source": "Euronews",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-13T12:10:03+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
+    "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-13T11:33:40+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Bondi anniversary latest updates: Surf lifesaving club president says ‘no one died alone that night’ as flags lowered around Bondi",
+    "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Flags lowered around Bondi Flags were lowered this morning at the Bondi Pavilion, the Bondi RSL and Bondi Icebergs. Our community was ambushed from the sand dunes behind our club.",
+    "link": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+    "image": "https://i.guim.co.uk/img/media/b03f9750515e402a55ad320d2410d4c979db92cf/613_0_6110_4891/master/6110.jpg?width=140&quality=85&auto=format&fit=max&s=d6ae2943da5bc07e57a77320549b509e",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-13T19:08:33+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Up, up and away: house floats over California in recreation of Pixar film",
+    "summary": "Riverside county stunt, aimed at nabbing two world records, lasted for eight hours thanks to 609 helium-filled balloons A real-life recreation of the beloved Pixar film Up sent a house soaring above southern California on Friday morning, with 609 helium-filled balloons carrying the structure into the sky over…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/13/up-movie-house-balloons-floats-california",
+    "image": "https://i.guim.co.uk/img/media/e55409b555743d7df1795dab300950fc0a6ea569/0_7_1293_1034/master/1293.jpg?width=140&quality=85&auto=format&fit=max&s=d31ba42966bffbd76b484a3641a18f50",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-13T18:41:30+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+    "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territory Advocates say the decision by the Trump administration ’s Federal Communications Commission (FCC) to approve the permit request for SpaceX ’s Starmind network of a million orbital datacenters is “stunning” because, they…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+    "image": "https://i.guim.co.uk/img/media/c73e8082de267e924dff4cc25ce35251dec32145/394_0_3035_2429/master/3035.jpg?width=140&quality=85&auto=format&fit=max&s=afe937060dd7cddeb84a2f144acfb455",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-13T15:54:09+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "polska": [
+   {
+    "title": "MEN chce zakazać przedszkolom publikowania zdjęć dzieci",
+    "summary": "Ministerstwo Edukacji Narodowej proponuje zakaz publicznego udostępniania zdjęć i nagrań, na których można rozpoznać dzieci w przedszkolach. Zmiany mają także ograniczyć publikowanie wizerunku uczniów przez szkoły. Projekt nowelizacji Prawa oświatowego trafił w piątek do konsultacji społecznych.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZHhFZXJpalo0cGI4eGhzbDl1ckdwT2IyaTkwTWRRQkNMQ3dTcTVLRkxxRVZhTUdQUEU1T3lXNWNodVZTcFVhcW1qajNsNkhNS0xOb3Uzb0w5X0VocGhiOEJRRm1nYzBNODNCeTdiUGdhTFdfcWpkYUpJWlFaRXRhaEo4NWJXZDItNHMyeXZWT0RQOGt1R3BkVVY1N091VVFKTEVzNFJIQlVyU1d4R3VRZg?oc=5",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/944830da-f77d-4237-822d-a914b99fa1b4",
+    "source": "PAP",
+    "also": [
+     "PISM",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-13T14:42:25+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Zdrowie",
+    "summary": "Przed wynalezieniem elektryczności kolacja przy świecach była tylko zwykłym, codziennym rytuałem. Dlatego też w zamkach i pałacach kandelabry, lichtarze czy kinkiety były powszechnie używanymi przedmiotami.",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0xhZTJHQXJ3NlF0SWpxQTgzRkREZ0t1azU2V0N3Qi1leURBNnYyQXUxLXQ1LXoybFpaT3NwazBRYlJvaV9mV3VadkNLTWh0c01NOEVudlRzMkgyUFBnU0pzdDJUZDJMMl9sYlYxSVo2VUtVNXJ0bUV6cDlDS0V6OUhvZ0w5QmR3VHpxRzBGM1BRWEhaYVI2RlI5dGVNQnVBLVh6cWoxUUJXNXUtUVdHYzgwRVdaSFRJMlRUSUxHLWlLUQ?oc=5",
+    "image": "https://ocdn.eu/pulscms-transforms/1/s-jk9kpTURBXy8zYTc0NmEwZjRhNGNmNWFmNTQzNDhiMjk1Zjk5YTE5MS5qcGeRkwXMyMyF3gABoTAF",
+    "source": "PAP",
+    "also": [
+     "Newsweek Polska",
+     "Radio Kraków"
+    ],
+    "published": "2026-12-13T08:56:54+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Ciało polskiego turysty odnalezione w Tatrach",
+    "summary": "Słowackie służby górskie odnalazły ciało 36-letniego turysty z Polski, który zaginął podczas wędrówki w rejonie Rysów. Ratownicy prowadzili poszukiwania od sobotniego poranka, jednak ze względu na pogodę musieli przerwać akcję.",
+    "link": "https://www.rmf24.pl/regiony/zakopane/news-cialo-polskiego-turysty-odnalezione-w-tatrach,nIdn,1030120",
+    "image": "https://rmf.rmffm.pl/news/attachments/bb/8a/zdjecie-ilustracyjne-636x421-bb8addfb.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-13T16:22:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Przewodniczący KEP: módlmy się za ofiary stanu wojennego, 13 grudnia wieczorem zapalmy świece",
+    "summary": "Przewodniczący Konferencji Episkopatu Polski abp Tadeusz Wojda zaapelował, by 13 grudnia o godz. 19:30 zapalić w oknach świece. Gest ten w 45. rocznicę wprowadzenia stanu wojennego ma być symbolem pamięci o ofiarach tamtych wydarzeń.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU0tad01GbUtMcHN0b3NhcDJVNnhMRGVjbnQyMzJ2R0JmNDAtcm9oQXcxN0E5RDFZeGh6cmRBbHJfSnU5OWVmYnhvUERTQkhLeVA3TDc3OVJmU0VWRGx4dEg1UnNzYzBTUTc5UVpaNWFBUVk0UkN1UVBoSnREYldUNEZYYVNWZ1otdzNIaGFSS2NJVHNYa3FtSVhzT3Fkay1ueWZER2Z1V1A4bjVydEd1WV9QMTNmRnVr?oc=5",
+    "image": "https://i.iplsc.com/-/000JX73XBRW8GMT8-C321.webp",
+    "source": "PAP",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-13T06:43:44+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Nie żyje Lee Majors. Aktor miał 87 lat",
+    "summary": "Nie żyje Lee Majors, amerykański aktor znany z serialu \"Człowiek za sześć milionów dolarów\". Informację o jego śmierci przekazała jego żona.",
+    "link": "https://tvn24.pl/swiat/lee-majors-nie-zyje-aktor-mial-87-lat-st9386370?source=rss",
+    "image": "https://tvn24.pl/swiat/cdn-zdjecie-lee-majors-ph9386380/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Onet Kultura"
+    ],
+    "published": "2026-12-13T18:57:23+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Polacy oszczędzają przed świętami. Z tych wydatków rezygnują",
+    "summary": "Przygotowania do świąt Bożego Narodzenia wymuszają na wielu Polakach oszczędności. Co piąty ograniczy wydatki na ubrania czy rozrywkę, a 26 procent nie kupi w tym roku nowych dekoracji. Tak wynika z badania Santander Consumer Banku.",
+    "link": "https://tvn24.pl/biznes/pieniadze/polacy-ograniczaja-wydatki-przed-bozym-narodzeniem-nowe-badanie-st9386219?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-swieta-wigilia-adobestock-1743502083-ph9383991/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Business Insider Polska"
+    ],
+    "published": "2026-12-13T14:40:10+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Buffett doceniał osiągnięcia Muska. Inwestycja nigdy nie doszła jednak do skutku",
+    "summary": "Elonowi Muskowi nigdy nie udało się przekonać Warrena Buffetta do zainwestowania w swoje firmy. Musk sugerował Buffettowi, by zainwestował w jego firmy, i mówił, że ten stracił okazję, nie robiąc tego. Buffett, który zmarł w ubiegłym tygodniu, wolał bardziej stabilne i przewidywalne biznesy niż Tesla czy SpaceX.",
+    "link": "https://businessinsider.com.pl/biznes/warren-buffett-nie-zainwestowal-w-firmy-elona-muska-tak-tlumaczyl-swoja-decyzje/h7gcxc7",
+    "image": "https://cdn.businessinsider.com.pl/1/Q4Lk9lCaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82YWQyODBmMWJiZWNhMDZhNWMyOTFjYjUwM2NhZTczNy53ZWJwkpUDAAnNBRTNAtuTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-13T18:03:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Radosław Sikorski skomentował słowa liderki AfD. \"Jej dziadek z SS był pewnie dumny\"",
+    "summary": "Alice Weidel, współprzewodnicząca prawicowo-populistycznej AfD, potępiła alianckie bombardowania niemieckich miast podczas II wojny światowej. Szef polskiej dyplomacji Radosław Sikroski przypomniał w odpowiedzi, jak naziści bombardowali polskie miasta. \"Jej dziadek z SS był pewnie dumny.",
+    "link": "https://tvn24.pl/polska/radoslaw-sikorski-skomentowal-slowa-wspolliderki-afd-alice-weidel-przypomnial-o-zbombardowaniu-wielunia-st9386354?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-alice-weidel-po-glosowaniu-nad-wyborem-premiera-saksonii-anhaltu-ph9378332/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-13T17:50:38+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Nie tylko zasiłek pogrzebowy. Ta duża suma pieniędzy po śmierci bliskiego też się rodzinie zmarłego należy. To może być nawet 36 tysięcy złotych",
+    "summary": "Śmierć pracownika nie oznacza, że wszystkie związane z jego zatrudnieniem pieniądze przepadają. Przeciwnie – w określonych sytuacjach pracodawca musi wypłacić rodzinie zmarłego dodatkowe świadczenie, które może wynieść równowartość nawet sześciu miesięcznych wynagrodzeń. Przy pensji 6000 zł oznacza to 36 tys. zł.",
+    "link": "https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11416207,nie-tylko-zasilek-pogrzebowy-ta-duza-suma-pieniedzy-po-smierci-bliskiego-tez-sie-rodzinie-zmarlego-nalezy-to-moze-byc-nawet-36-tysiecy-zlotych.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN/0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcxMzg1MC9maWxlcy/93eXpzemUtbmFncm9keS1qdWJpbGV1c3pvd2UtaS1vZHByYXd5LW5vd2Utc/HJ6ZXBpc3ktanV6LW9ib3dpYXp1amEtMzkzMjcwMjQuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-13T17:31:22+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Formularze zgody na badania kliniczne pomijają istotne informacje dla chorych na raka",
+    "summary": "Formularze zgody na badania kliniczne pomijają istotne informacje dla chorych na raka tryton ndz., 12/13/2026 - 17:32 2 minuty",
+    "link": "https://naukawpolsce.pl/aktualnosci/news%2C116409%2Cformularze-zgody-na-badania-kliniczne-pomijaja-istotne-informacje-dla",
+    "image": "https://naukawpolsce.pl/sites/default/files/styles/new_720_x_405/public/202612/AdobeStock_2122059277.jpeg?itok=YxxEqBtE",
+    "source": "Nauka w Polsce",
+    "also": [],
+    "published": "2026-12-13T16:32:01+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Oznaczanie komentarzy tworzonych przez AI nie chroni przed manipulacją",
+    "summary": "Oznaczanie komentarzy tworzonych przez AI nie chroni przed manipulacją tryton ndz., 12/13/2026 - 16:10 4 minuty",
+    "link": "https://naukawpolsce.pl/aktualnosci/news%2C116400%2Coznaczanie-komentarzy-tworzonych-przez-ai-nie-chroni-przed-manipulacja.html",
+    "image": "https://naukawpolsce.pl/sites/default/files/styles/new_720_x_405/public/202612/AdobeStock_236629968_0.jpg?itok=cGax7sEa",
+    "source": "Nauka w Polsce",
+    "also": [],
+    "published": "2026-12-13T15:10:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Zimą pojawiają się przy polskich drogach. Niepozorne płotki wykorzystują sprytne prawa fizyki",
+    "summary": "Półtorametrowy płotek przeciwśnieżny może stać nawet 18 metrów od drogi i choć z pozoru wygląda na ustawiony zbyt daleko, właśnie taka odległość pozwala kontrolować miejsce, w którym wiatr usypie zaspę. O tym, gdzie ostatecznie trafi śnieg, decyduje kilka metrów różnicy.",
+    "link": "https://www.national-geographic.pl/technologia/stoja-daleko-od-drogi-choc-maja-ja-chronic-jak-plotki-przeciwsniezne-zapobiegaja-powstawaniu-zasp/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/stoja-daleko-od-drogi-choc-maja-chronic-wlasnie-ja-plotki-przeciwsniezne-steruja-powstawaniem-zasp.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-13T12:42:09+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Tajne akta cenzury. Tak w Polsce zareagowano na stan wojenny. \"Okropne przekleństwa\"",
+    "summary": "Prywatną korespondencję Polaków kontrolowano aż do połowy 1989 r. Listy służyły zarówno do namierzania opozycji, jak i analizy nastrojów społecznych. Dzięki pracowitości cenzorów, którzy czytali miliony listów wysyłanych w stanie wojennym, możemy się dowiedzieć, co naprawdę myśleli ludzie.",
+    "link": "https://www.newsweek.pl/historia/tajne-akta-cenzury-tak-polacy-zareagowali-na-stan-wojenny/tk24vg1",
+    "image": "https://ocdn.eu/pulscms-transforms/1/RGFk9kpTURBXy84YjBhMGI3YzgwNmMyMTI2YzlmODRhYTcwN2UyMGNmZC5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-13T12:15:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Polska będzie uczestniczyć w G20. Również w roku 2027",
+    "summary": "Polska weźmie udział w pracach grupy G20 również w 2027 roku. Wicepremier i minister finansów Andrzej Domański poinformował w TVN24, że otrzymał oficjalne potwierdzenie zaproszenia od strony brytyjskiej. To kolejny krok w staraniach o stałe członkostwo.",
+    "link": "https://wiadomosci.wp.pl/polska-bedzie-uczestniczyc-w-g20-rowniez-w-roku-2027-7361288060241952a",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/f9008772-e0bb-4c5d-b77e-9f8eeca36481",
+    "source": "Wirtualna Polska",
+    "also": [],
+    "published": "2026-12-13T19:24:50+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Tragiczny wypadek w Małopolsce. Samochód zderzył się z pociągiem, kierowca nie żyje",
+    "summary": "Tragiczny wypadek w Przeciszowie w powiecie oświęcimskim. Samochód osobowy zderzył się z pociągiem relacji Kraków – Graz. Życia około 35-letniego kierowcy nie udało się uratować.",
+    "link": "https://lovekrakow.pl/tragiczny-wypadek-w-malopolsce-samochod-zderzyl-sie-z-pociagiem-kierowca-nie-zyje",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/aad12b9b8d593e41d08be15a3e9509b1.jpeg.webp?itok=8aTN5p7t",
+    "source": "LoveKraków",
+    "also": [
+     "RMF24",
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-13T13:28:29+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "GKS rozsmarowywał Wisłę, ale zbyt szybko zaczął świętować. Słowa bramkarza hitem w sieci",
+    "summary": "Od 5:0 do 5:3. Hokejowy wynik w ostatnim meczu Białej Gwiazdy przed przerwą zimową. Krakowianie przegrali w Katowicach z GKS-em i w tym roku ani razu nie cieszyli się z trzech punktów na boiskach rywali.",
+    "link": "https://lovekrakow.pl/gks-rozsmarowywal-wisle-ale-zbyt-szybko-zaczal-swietowac-slowa-bramkarza-hitem-w-sieci",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/89268ee4f630eb0a76c21f1fbbded414.jpg.webp?itok=Ok8p1dSC",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-13T19:12:13+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Rusza projektowanie wyczekiwanego ośrodka. ZIM: To nie jest obligatoryjne",
+    "summary": "To oficjalny początek prac nad projektem Ośrodka Rehabilitacji Dzikich Zwierząt w Nowej Hucie. Zarząd Inwestycji Miejskich tłumaczy, z jakich dodatkowych opcji może jeszcze skorzystać.",
+    "link": "https://lovekrakow.pl/rusza-projektowanie-wyczekiwanego-osrodka-zim-to-nie-jest-obligatoryjne",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/372735a67e6e4ef2c45595a9d64f2158.jpg.webp?itok=9n8zmMzG",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-13T15:00:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Ogromne zapadlisko w centrum małopolskiej miejscowości. Ma sześć metrów głębokości",
+    "summary": "Około sześciu metrów głębokości i trzech metrów średnicy ma zapadlisko, które powstało w centrum Bolesławia koło Olkusza. Ziemia osunęła się naprzeciwko budynku urzędu gminy. Wcześniej w tym miejscu zaobserwowano już niepokojące zmiany terenu.",
+    "link": "https://radiokrakow.pl/wiadomosci/olkusz/ogromne-zapadlisko-w-centrum-malopolskiej-miejscowosci-ma-szesc-metrow-glebokosci/188916",
+    "image": "https://radiokrakow.pl/media/article/188916/afde4321d241998354761267a15b3551.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-13T18:54:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Babia Góra z drugim stopniem zagrożenia lawinowego. Spadło 30 cm śniegu",
+    "summary": "Do drugiego – po raz pierwszy tej zimy – podnieśli w niedzielny wieczór stopień zagrożenia lawinowego na Babiej Górze ratownicy Grupy Beskidzkiej GOPR. To wynik obfitych opadów śniegu i silnego wiatru. Jak ocenili goprowcy, zagrożenie jest obecnie umiarkowane.",
+    "link": "https://radiokrakow.pl/wiadomosci/sucha-beskidzka/babia-gora-z-drugim-stopniem-zagrozenia-lawinowego-spadlo-30-cm-sniegu/188914",
+    "image": "https://radiokrakow.pl/media/article/188914/50979e5dd07ba5295b5b3c131b361e97.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-13T17:43:00+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Jak narodził się David Bowie? Jubileuszowa premiera w Teatrze Nowym Proxima",
+    "summary": "Marzenie o nieśmiertelności, destrukcyjna siła sławy i pochwała młodości. Na 20-lecie krakowskiego Teatru Nowego Proxima Piotr Sieklucki wyreżyserował „Tożsamość Davida”. Spektakl recenzuje Georgina Gryboś.",
+    "link": "https://radiokrakow.pl/kultura/jak-narodzil-sie-david-bowie-jubileuszowa-premiera-w-teatrze-nowym-proxima/188913",
+    "image": "https://radiokrakow.pl/media/article/188913/135dea44d44c717b311eb73cc62b0de0.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-13T17:23:40+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Zachowuje się jak kukułka. Po raz pierwszy zaobserwowano ją w Polsce",
+    "summary": "Badacze po raz pierwszy zaobserwowali w Polsce ciekawą pszczołę. Zachowuje się ona jak kukułka, składając jaja w gniazdach innych gatunków. Owad został dostrzeżony na cennym przyrodniczo obszarze Krakowa.",
+    "link": "https://tvn24.pl/tvnmeteo/polska/zakrzowek-krakow-zachowuje-sie-jak-kukulka-po-raz-pierwszy-zaobserwowano-ja-w-polsce-st9386029?source=rss",
+    "image": "https://tvn24.pl/tvnmeteo/najnowsze/cdn-zdjecie-samica-dioxys-cinctus-krakow-30-vi-2026-na-obu-zdjeciach-ten-sam-osobnik-ph9386028/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-13T14:17:33+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Zimy stulecia w PRL. Obecny powrót zimy przy nich to pestka. Najgorzej było w 1979 roku",
+    "summary": "Zimy w PRL-u to były prawdziwe zimy, a wiele z nich zasługiwało na miano \"zimy stulecia\". Nad województwo śląskie co prawda przyszła zima, która przyniosła ze sobą ochłodzenie i opady śniegu. Końcówce 2026 roku daleko jednak do największych załamań pogody w Polsce.",
+    "link": "https://gazetakrakowska.pl/zimy-stulecia-w-prl-obecny-powrot-zimy-przy-nich-to-pestka-najgorzej-bylo-w-1979-roku/ar/c1-17118359",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/df/c6/6395b93fcf0a9_o,size,640x400,q,71,h,1d3718.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-13T08:27:42+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Najpierw szerszenie, teraz pszczoły kukułki. Niezwykłe odkrycie w Krakowie",
+    "summary": "Na krakowskim Zakrzówku po raz pierwszy w Polsce zaobserwowano Dioxys cinctus - tzw. pszczoły kukułki. Badanie opisano w czasopiśmie naukowym Wiadomości Entomologiczne. Niezwykła nazwa owada nawiązuje do stylu życia obu zwierząt.",
+    "link": "https://www.polsatnews.pl/wiadomosc/2026-12-13/najpierw-szerszenie-teraz-pszczoly-kukulki-niezwykle-odkrycie-w-krakowie/",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/k2/k2nwj41jv6qjkqcz4i1b7iy2aje1jcoi.jpg",
+    "source": "Polsat News",
+    "also": [],
+    "published": "2026-12-13T14:07:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Przestrzeń dla koncertďż˝w i NGO-sďż˝w. Jaka będzie nowa siedziba Filharmonii Krakowskiej",
+    "summary": "Projekt wybudowania nowej siedziby Filharmonii jest projektem racjonalnym. Już teraz wiemy, jak powinno to funkcjonować finansowo - mďż˝wi dyrektor Filharmonii Krakowskiej, Mateusz Prendota.",
+    "link": "https://krakow.wyborcza.pl/krakow/7,44425,33176329,przestrzen-dla-rozwoju-ngo-sow-i-ponad-2200-wydarzen-rocznie.html",
+    "image": "https://bi.im-g.pl/im/85/2a/1f/z32680581IHG,Wizualizacja-nowej-Filharmonii-Krakowskiej.jpg",
+    "source": "Wyborcza Kraków",
+    "also": [],
+    "published": "2026-12-13T09:00:00+00:00",
+    "topic": "kultura"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "W Gdańsku uczczono pamięć Antoniego Browarczyka i ofiar stanu wojennego",
+    "summary": "W niedzielę przy pomniku na Targu Rakowym w Gdańsku odbyły się obchody",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGJaSC1nRTF4N2pkd1dFdTkzRnpWYVZYMU56cXZCTFRhWEdWWUw1Vkx3am10UWRxck4wejQzR1VlTl93ZXo5NG1TV1R4Qkt0cEg3aEh4V0puSkx6MnViVnFISFdsTy1hQ3NxN28wZVB0ZTlneUdLTURlQlNZM2ZpR2hqLWdjLUpzTmhtcUZRbmQ1S3UxMGQ5emg5SnpacFVaQVMtMA?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20261213_1DI.jpg?itok=7_2C-ApD",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-13T17:56:00+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Śląskie/ W Zabrzu odsłonięto tablicę upamiętniającą internowanych w stanie wojennym",
+    "summary": "W przypadającą w niedzielę 45. rocznicę wprowadzenia stanu wojennego w Zabrzu-Zaborzu",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3ZnSlhCNUlXWFQtNHNyemlaS1JiWlRHN2pvTTdldTkzam95bExMSWlLVjBPTWc0Yms5U0ZSS1Rrdk9INUNoS1lXQUw5eEVjWFRONEJlakppeXhXcUlYMUw2UGMxWE1fUmlfVkdYTy1Tb0tBckFTTFhtUFVNaVB3S3BsVVJyTFFRdi1IcXdkbl9idmx2R1Y2V3AzbHpfb2RuekZsc0t3b2VHaDFTU1UxQm1NU2gxdU43cndQeUxhcWU0dw?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/961465053_1175799874848749_4216273408801331248_n.jpg?itok=Sr4fH-Ev",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-13T13:13:11+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Współpracownicy Jana Pawła II: wprowadzenie stanu wojennego było wstrząsem dla papieża",
+    "summary": "Wprowadzenie stanu wojennego w Polsce 45 lat temu wywołało szok w Watykanie i było wstrząsem dla Jana Pawła II, który w poczuciu bezradności zastanawiał się nawet nad podróżą do kraju, lecz natychmiast zrozumiał, że jest to niemożliwe - wspominali w kolejnych latach jego ówcześni",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1hkeHRxVjhFeWU0VjdHMWFNQzQ5d25YdHB4NDRGcGI3UUxFekQxUXFobzhfN2pPVERqb0VFX254VHl4TWtmMjdyNXhXb3hiMW1MZWhtSy00T3NYMnlScWw2YUVWdUxzLVNieU9Vd2VuY0VfdmJPMEl0MUxsQ0hCMUlOZDJRSFpqalU1eGo3dkVOS2dXelBEbkt1X3dseEtoa3lCUUp4WUp2UWVyOGZwRHZWZ0lQZjhaalRXZEVDcGRJZw?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20040605_0NJ.jpg?h=a605de36&itok=fWrIiQRr",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-13T13:12:23+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Browser tabs, old folders, stray icons: computer desktops have become art | Dave Schilling",
+    "summary": "An exhibit at the Whitney explores the history of internet art. Its truest form is right on your laptop Is my computer art? If you ask the curators of New York’s Whitney Museum, they might say yes.",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/13/desktop-art-whitney-exhibit",
+    "image": "https://i.guim.co.uk/img/media/04514d1f1a27d7cf674a76a5485397996a352c2e/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=55eba5022aa3359d9b4ca24fb3df17ea",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-13T12:00:03+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home",
+    "summary": "The Guggenheim Abu Dhabi, designed by Frank Gehry.",
+    "link": "https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11cul-new-guggenheim-finances-04-tlvw/11cul-new-guggenheim-finances-04-tlvw-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-13T15:13:05+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+    "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+    "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-13T17:44:26+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Et si on leur offrait un moment plutôt qu’un objet ? Huit cadeaux immatériels pour enfants et ados",
+    "summary": "Fabriquer des mochis dans un écovillage, rêver dans les vestiaires de Clairefontaine, partir sur les traces de Jules Vernes ou d’Harry Potter : voici des expériences uniques à offrir aux plus jeunes, qu’ils aient une âme d’artiste, de sportif ou de gourmand.",
+    "link": "https://www.lemonde.fr/intimites/article/2026/12/13/et-si-on-leur-offrait-un-moment-plutot-qu-un-objet-huit-cadeaux-immateriels-pour-enfants-et-ados_6821392_6190330.html",
+    "image": "https://img.lemde.fr/2026/12/04/0/0/1594/797/644/322/60/0/f6976b0_upload-1-dvzar9xa9bys-potted-potter-in-french-6711.jpg",
+    "source": "Le Monde",
+    "also": [],
+    "published": "2026-12-13T15:00:08+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Ocean Colour Scene pull out just hours before gig",
+    "summary": "The band apologise to fans and say they hope to reschedule the show for early 2027.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy0z41x5v0o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/53ec/live/bf1cbf10-f6e2-11f1-8410-0dd10441ac1a.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-13T11:29:59+00:00",
+    "topic": "teatr"
+   },
+   {
+    "title": "My Life as an NYT Critic: A Tour Through the Culture Archives",
+    "summary": "A tour through the culture archives of The New York Times reveals dogged attempts to explain the experience of experiencing art.",
+    "link": "https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html",
+    "image": "https://static01.nyt.com/images/2026/12/10/books/10critics-175-scott-illo/10critics-175-scott-illo-mediumSquareAt3X-v2.png",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-13T18:58:24+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
+    "summary": "The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has \"family stuff on\".",
+    "link": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/25bb/live/828a9e60-79a6-11f0-a7e9-1ba858cfd910.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-13T08:38:41+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Kapusta z olejem, czyli święta w domu Królowej Zimowych Opowieści",
+    "summary": "— Pamiętam, jak Kuba otulił mnie kocem, jak się starał nie hałasować w kuchni, jak potem siedzieliśmy wspólnie w naszym maleńkim mieszkanku, koło maleńkiej choinki, a ja miałam poczucie, że jestem najszczęśliwszym i najbogatszym człowiekiem.",
+    "link": "https://kultura.onet.pl/fragmenty-ksiazek/kapusta-z-olejem-czyli-swieta-w-domu-krolowej-zimowych-opowiesci/d48q4vq",
+    "image": "https://cdn.kultura.onet.pl/1/Maok9lGaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wZmRjZDg5Mi1mOGQ2LTQwMDAtOTVmYS1lMzIxNGZiMjZhYTUuanBlZ5KVAwBNzQGPzOCTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-13T18:52:45+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "\"Dziedzictwo\", odcinek 1091. Co wydarzy się w serialu?",
+    "summary": "Poyraz i Nana demaskują Pelin, a ta w akcie desperacji bierze Nanę jako zakładniczkę i przyznaje się do intryg. Poyrazowi udaje się ją obezwładnić, po czym kieruje ją na leczenie psychiatryczne. Co jeszcze wydarzy się w serialu \"Dziedzictwo\"? Emisja 1091. odcinka już w 14 grudnia 2026 na antenie TVP1.",
+    "link": "https://kultura.onet.pl/telewizja/seriale-zagraniczne/dziedzictwo-odcinek-1091-co-wydarzy-sie-w-serialu/v2c5cd8",
+    "image": "https://cdn.kultura.onet.pl/1/oM6k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82MTA1NWMzODc3ZmQ5NGM3YWY5MzJmNTJhZTg4NDMxMS5qcGeRkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-13T06:02:42+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Niewiele osób pamięta, że Katarzyna Żak była pierwszą wokalistką w \"Jaka to melodia?\"",
+    "summary": "Rola Aliny Krawczyk w kultowym serialu \"Miodowe lata\" przyniosła Katarzynie Żak ogromną popularność i sympatię widzów. Dzisiaj można ją oglądać w TVP w nowych odcinkach \"Rancza\". Niewielu wie, że aktorka ma również olbrzymie umiejętności wokalne.",
+    "link": "https://kultura.gazeta.pl/kultura/7,127222,30470742,niewiele-osob-pamieta-ze-katarzyna-zak-byla-pierwsza.html",
+    "image": "https://bi.im-g.pl/im/c5/0f/1d/z30470853IHG,Katarzyna-Zak.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-13T07:02:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Kruczyńska: Poszłam do teatru i dostałam ziemniak. Na szczęście tylko dosłownie [KOMENTARZ]",
+    "summary": "\"Każdy wie, że Polska głupi kraj, biedny i brzydki\" — mówi po chińsku do wypełnionej po brzegi sali w Małopolskim Ogrodzie Sztuki Wei Jia, aktorka i reżyserka. Słowa jednak nie pochodzą od niej samej, a z dramatu \"Między nami dobrze jest\" Doroty Masłowskiej (odpowiedzialnej choćby za głośną \"Wojnę polsko-ruską\" czy…",
+    "link": "https://kultura.onet.pl/teatr/poszlam-do-teatru-i-dostalam-ziemniak-to-niejedyne-zaskoczenie/q5qgscb",
+    "image": "https://cdn.kultura.onet.pl/1/2Qlk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mNTNhYjkxODFlZTY3ZjY2NzVmZmI5NmQ4ZjkwZGQ2ZS5qcGeSlQMAPM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-13T09:39:54+00:00",
+    "topic": "teatr"
+   }
+  ]
+ }
+}
