@@ -1,0 +1,709 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T16:35+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+    "source": "BBC News",
+    "also": [
+     "Politico Europe",
+     "Reuters",
+     "The New York Times"
+    ],
+    "published": "2026-12-16T14:22:58+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war",
+    "summary": "Ukraine's president accused the Russian leader of questioning his legitimacy to avoid peace talks.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Politico Europe"
+    ],
+    "published": "2026-12-16T12:15:23+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+    "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press"
+    ],
+    "published": "2026-12-16T14:21:56+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Far-right British activist known as Tommy Robinson avoids jail term for harassing journalists",
+    "summary": "Tommy Robinson leaving Southwark Crown Court in London on Wednesday. He was found guilty in October of harassing journalists.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUtQV3FKbWdEdzZ3Mm4zbFZnMVRucnRjc2xTOUx3RVZzQmhIS1hjM1VqOUlPSVlKOWZ0dF9mV1pSWlVmTlF6QkR5R1V1QTZ1MmxXVnVDVU1BazBuV25YTmtNMUJEWmlrUzNaUjFNWHBRaHc3cnpVZkF0S1d6Y3YzMktfVUNJbWppOFY4VzViU3ItOEljdkZtckZBUWk?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-uk-tommy-robinson-02-plvf/16int-uk-tommy-robinson-02-plvf-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-16T12:09:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+    "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+    "link": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9831/live/634ec630-f8fc-11f1-8195-9b194497d3ab.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-16T04:54:22+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
+    "summary": "Turkish President says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUVJQlFMX0E4MGZudnB5UV9WRXY5Yk5YSEF4UFVNOE9CaFVJS3RxU0NOOEVBcGFLbnNuenRlTXNsUFJOMGF1elpXaDc1NjJBRjY4eWVZXzVfSk5RMzAzVmo1b3IwTkhGdndPYjhkU2tYdGtfdDBrU2N6Q3dYZVVGb0NvaHFpSEN1ODZ3ZzJkU0ZaVTVBWHpfQ0RjQmdVd3dTMzJnNWQ4ME1VX256ckZSRERNQ05hUDFaWlk3UE5PUTZxSk1NeW1BdTJoNHdPZlFLTVVkMA?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-16T14:07:15+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+    "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "NPR"
+    ],
+    "published": "2026-12-16T06:33:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+    "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City…",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+    "image": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=140&quality=85&auto=format&fit=max&s=a5eebfca24da0ff50b52a538c68df280",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T15:27:07+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+    "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Marie.",
+    "link": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+    "image": "https://i.guim.co.uk/img/media/2e6cebbdc93edfcd04f7445de550e1e428c6cb16/511_0_4893_3913/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=b79a17d02b2b9823e489a8a73b85d203",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T15:25:41+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+    "summary": "Broadcasting House, the BBC’s headquarters in London, last year. The government said on Wednesday that the broadcaster’s headquarters would move out of the capital as part of the plan.",
+    "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-UK-BBC-gtfj/16int-UK-BBC-gtfj-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-16T14:44:02+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Anger after French far-right party says it will attend tribute to Holocaust survivor",
+    "summary": "Family of Ginette Kolinka threaten to boycott state event in her memory if Marine Le Pen’s National Rally takes part A bitter row has erupted in France after Marine Le Pen’s far-right National Rally (RN) insisted it would send representatives to a state tribute for a survivor of the Auschwitz-Birkenau Nazi death camp…",
+    "link": "https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka",
+    "image": "https://i.guim.co.uk/img/media/0022b0e9c3e7c1c9c801a4ae0b15750b20fa9fe1/311_0_6627_5304/master/6627.jpg?width=140&quality=85&auto=format&fit=max&s=7f4f169cce678206cb3931ea416eb9d3",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T12:14:12+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Mariusz Kamiński stracił immunitet. Jest decyzja Parlamentu Europejskiego",
+    "summary": "We wtorek w Strasburgu Parlament Europejski zdecydował o uchyleniu immunitetu Mariuszowi Kamińskiemu, europosłowi PiS, byłemu ministrowi spraw wewnętrznych i administracji oraz koordynatorowi służb specjalnych.",
+    "link": "https://www.gazetaprawna.pl/prawnik/artykuly/11417674,parlament-europejski-uchylil-immunitet-mariusza-kaminskiego.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2Ru/LnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAw/MDAwNzcyODk0MC9maWxlcy9wYXJsYW1lbnQtZXVyb3BlanNr/aS1ldXJvcG9zbG93aWUtMzkzMzMzMDAuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-15T18:13:41+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+    "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk1qZi0xd3VWWHNPVktVOXBVdEdjSUNJc3FKVFF5a25YT1pXVG53ZzJpTGhVYUNHZC1PWjlGRnoxS3EtRDlmZHZ0cXRaMWs5RlZVU3ZaYk81NzhlVEREZEtPOFdqalVjY1RmczFEbzA4RlNJaUdBZThKRGVRUWtfTmpjaTVkeS1rZlFuaHFVc2cxc1o4eVdjZll3?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News",
+     "The Guardian"
+    ],
+    "published": "2026-12-16T14:57:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+    "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/044f/live/6ed0cf40-f90f-11f1-aa03-45dfc36afd8b.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News",
+     "Euronews"
+    ],
+    "published": "2026-12-16T13:21:00+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Takeaways from the G20 summit: Putin by video, the AI divide and Trump’s bromance with Xi",
+    "summary": "President Trump, center, with the attendees at the Group of 20 summit at his resort property in Doral, Fla., on Monday.",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRUlpeGJkdU9QOTlaRVIzMG84YnJqZmk5ZWtrOU85R0l6dllFWkJtS3ZtMWNpT0ZKUExaVVlRempyUVJkWE95eVhPUVozcHZ5S0NyNDcyZ3VFRFp6SGRoVnJzZGVqcTRPTUluY0xJaWFrVlE3ZGFmOEdZUUJfSjdORkNPWDJDV3NTQW9LUXU2cUo?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-takeaways-kpbz/15dc-g20-takeaways-kpbz-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "NPR",
+     "The New York Times"
+    ],
+    "published": "2026-12-16T11:41:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+    "summary": "Prime Minister Gadi Eisenkot said the violence on Tuesday was the result of “deep polarization” in Israel.",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "Euronews",
+     "The New York Times"
+    ],
+    "published": "2026-12-16T10:46:09+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
+    "summary": "The disaster has renewed concerns over safety in India's mining industry, where accidents are frequently blamed on poor enforcement of regulations.",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "Euronews"
+    ],
+    "published": "2026-12-16T10:13:50+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+    "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons…",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+    "image": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
+    "source": "Reuters",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-16T13:44:49+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Florida couple charged after pet raccoon kills baby at nursery",
+    "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+    "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f744/live/f8322e00-f964-11f1-a11e-7d1d67700488.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-16T14:08:06+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
+    "summary": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board A Welsh health board, one of the most troubled in the UK, has been criticised for “serious failings” that contributed to two recent patient deaths.",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
+    "image": "https://i.guim.co.uk/img/media/34d8d37fdb32e4283b85e9c4337c34706d35681a/13_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=28e1c8de17a3d4fe99f7c304910ffb8f",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T15:10:02+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
+    "summary": "Rapper says label was ‘solely responsible’ for payments to musician after her hit Anxiety sampled Somebody That I Used to Know The musician Gotye has sued Doechii and her record label over the sampling of his hit Somebody That I Used to Know in her track Anxiety, claiming in a lawsuit that he never approved use of the…",
+    "link": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+    "image": "https://i.guim.co.uk/img/media/414bdbcd943f6fc9998f6ca0c854046f4803a28a/0_0_3655_2924/master/3655.jpg?width=140&quality=85&auto=format&fit=max&s=a32a09dd07267e61fe7035987104b078",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T15:06:23+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
+    "summary": "Staff members are claimed to have categorised parcels incorrectly so drivers would be paid less for their delivery Senior staff at the courier firm Evri have been accused of ripping off hundreds of delivery drivers to boost the company’s revenues, as a fraud investigation was launched and two staff arrested.",
+    "link": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
+    "image": "https://i.guim.co.uk/img/media/11e26f981b747287151a112e37784d3295102f23/795_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=af230eaf796dbebf4510083519a9ed33",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T15:05:14+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+    "summary": "A closed cinema in Tehran this month. Last week, the Iranian government ordered a two-day national shutdown to conserve fuel supplies and help deal with a major flu outbreak.",
+    "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15iran-energy-01-cklf/15iran-energy-01-cklf-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-16T14:54:06+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+    "summary": "An apartment building in Havana that rarely has electricity amid the pressure campaign by the Trump administration to starve Cuba of fuel.",
+    "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-16T14:13:20+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "Miał biegać po ulicy w \"stroju militarnym\" z \"pałką teleskopową i przedmiotem przypominającym broń za paskiem\". Gdy policjanci dojechali na miejsce, już go nie było. 38-latka znaleźli w mieszkaniu, strażacy musieli wyważyć drzwi.",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://tvn24.pl/tvnwarszawa/najnowsze/cdn-zdjecie-brutalny-atak-na-mokotowie-zdjecie-ilustracyjne-ph9378358/alternates/LANDSCAPE_1280",
+    "source": "PAP",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-16T12:34:37+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Prawie 60 proc. konsumentów planuje zrobić świąteczne zakupy spożywcze krótko przed Wigilią",
+    "summary": "Niemal 60 proc. klientów ruszy do sklepów zrobić zakupy spożywcze na święta w tygodniu przed Wigilią - wynika z badania UCE Research i Grupy Blix. Eksperci wskazują, że przewagę konkurencyjną zyskają sklepy, które zapewnią nie tylko dostępność produktów, ale i sprawną obsługę.",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXdUNXJYZmRZTWRkZkVCV0VzRzE5a0ZUSmRLbTJfYmRtT28ycEp1SUxKTk16SWV3RUZEV0RzalRvNUNIejU3WllmMEZfdV9fa21oT2ctcWV3Q052MHhWXzd1TVpmM2JlRTF6aXg4UE1JeVFNMHpQR1dxTHppbUtLdm9VVVRTMUhqVWFXeVhka3dMS19jTXVMLWtmZmpTQlhUNV81OEdJX0RqcFlGeHRVUnVoblMtcGQzV2cwQQ?oc=5",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL/2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcyOD/Y4MC9maWxlcy9za2xlcC1zd2lldGEtemFrdXB5LW5pZWR6aWVsYS1/oYW5kbG93YS13aWdpbGlhLTM5MzUyMzU0LmpwZyIsInciOjM4NDB9",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna"
+    ],
+    "published": "2026-12-16T06:43:54+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Kozienice: Jarmark Bożonarodzeniowy -",
+    "summary": "Wraz ze zbliżającym się Bożym Narodzeniem rośnie zainteresowanie krótkimi wyjazdami do europejskich miast słynących z organizacji jarmarków świątecznych. W poszukiwaniu tych najbardziej wyjątkowych nie trzeba jednak podróżować daleko.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVEhONHlWUWM0TF9wYjlRUVpZX2N6U2wzTTMtM3JydGRoNUxDVGp4eVFld2V4ZkxFYTN6bWpiOFBwZDVLZE9Sc2JqWWs4U240NnozdG4wVGFqNEQ1Y1pISUZTWmltWUIzb0ZMZFZoZGJrY2xsYnYtdWd4NlFhcjIxcHhvYUJJYTVEYlk3UXk5TUZFS0s4cWpYM2QzN0hNeWJPLWs4djRpOHBtM3c?oc=5",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/jarmark-bozonarodzeniowy-drezno-niemcy.jpg",
+    "source": "PAP",
+    "also": [
+     "National Geographic Polska"
+    ],
+    "published": "2026-12-15T16:15:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Parzy latte, a nawet Cold Brew. Ekspres z 22 napojami przeceniony o 300 zł",
+    "summary": "Automatyczny ekspres ciśnieniowy, który parzy nie tylko klasyczne espresso czy latte, ale też Cold Brew w około trzy minuty, rzadko kosztuje poniżej 2 tys. zł. Sencor Enzo SES 9470BK w promocji Media Expert potaniał o 300 zł i spełnia ten wymóg.",
+    "link": "https://businessinsider.com.pl/parzy-latte-a-nawet-cold-brew-ekspres-z-22-napojami-przeceniony-o-300-zl/vpxv1xf",
+    "image": "https://cdn.businessinsider.com.pl/1/6P-k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82ZmU2MzhkODdmMTc4OTQxNmU0ZGE0ZDVmOTNkMjU3ZS5qcGeSlQPMnADNA0zNAduTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-16T15:31:45+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Przelew na rachunek oszusta. Co zmieni weryfikacja odbiorcy i kiedy firma będzie mogła z niej zrezygnować?",
+    "summary": "Wykonanie przelewu na niewłaściwy rachunek może narazić przedsiębiorcę na poważne straty. Przyczyną bywa zwykła pomyłka, ale również oszustwo polegające na podmianie numeru rachunku. W tym drugim przypadku odzyskanie pieniędzy może być szczególnie trudne.",
+    "link": "https://www.gazetaprawna.pl/prawnik/artykuly/11418224,przelew-na-rachunek-oszusta-co-zmieni-weryfikacja-odbiorcy.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLn/BsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAw/NzcyOTc5Ni9maWxlcy9kYXJvd2l6bmEtcGllbmlhZHplLWthbG/t1bGF0b3ItcHJ6ZWxldy0zOTM1OTkwMy5qcGciLCJ3IjozODQwfQ",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-16T15:24:27+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Prezydent odwołany w referendum traci kolejną funkcję",
+    "summary": "Krzysztof Matyjaszczyk, odwołany w referendum prezydent Częstochowy, nie będzie już wiceprezesem Związku Miast Polskich. Jego stanowisko w organizacji pozostanie nieobsadzone aż do wyborów w maju przyszłego roku.",
+    "link": "https://tvn24.pl/katowice/czestochowa-krzysztof-matyjaszczyk-odwolany-z-funkcji-wiceprezesa-zwiazku-miast-polskich-st9391667?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-5671620-krzysztof-matyjaszczyk-ph9019529/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-16T15:20:02+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "\"Szykuje się wojna? Straszą nagraniem z Warszawy",
+    "summary": "\"Żadnego wciągania Polski do wojny!\" - tak internauci komentują krążące w sieci nagranie, rzekomo pokazujące przygotowania do konfliktu zbrojnego. Widzimy na nim poruszającą się po ulicy kolumnę wojskowych pojazdów. Jednak powód tego przejazdu jest zupełnie inny.",
+    "link": "https://konkret24.tvn24.pl/polska/szykuje-sie-wojna-strasza-nagraniem-z-wislostrady-st9388559?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-szykuje-sie-wojna-co-to-za-nagranie-ph9389145/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-16T15:05:21+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "130 milionów długu, zajęte konta szpitala. Dyrektor rezygnuje",
+    "summary": "Ponad 130 milionów złotych długu, zajęte konta i wstrzymane planowe przyjęcia pacjentów. Dyrektor Szpitala Powiatowego w Lesku Mirosław Leśniewski złożył wypowiedzenie, bo nie widzi możliwości dalszego kierowania placówką. Tymczasem pracownicy placówki i okoliczni mieszkańcy przygotowują pikietę w obronie szpitala.",
+    "link": "https://tvn24.pl/rzeszow/lesko-dyrektor-szpitala-odchodzi-nie-widze-mozliwosci-dalszego-kierowania-placowka-st9390945?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-szpital-powiatowy-w-lesku-ma-130-milionow-dlugu-ph9035174/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-16T15:04:17+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Zmiany przy przejściu na emeryturę z ZUS? Chodzi o 60-latków i 65-latków. Jest petycja w Senacie",
+    "summary": "W piątek kończysz pracę, w poniedziałek wracasz do tej samej firmy na nowej umowie. Obowiązki mogą zostać te same, ale dla ZUS rozwiązanie starej umowy jest kluczowe. Bez tego pracownik, który chce zostać u dotychczasowego pracodawcy, może mieć przyznaną emeryturę i wciąż czekać na pierwszy przelew — a ponowne…",
+    "link": "https://www.gazetaprawna.pl/praca/emerytury-i-renty/artykuly/11417721,emerytura-z-zus-bez-rozwiazywania-umowy-o-prace-co-zmienilaby-petycja.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnB/sL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNz/cwMTcwMS9maWxlcy9rb211LXp1cy1kb3BsYWNpLWRvLWVtZXJ5d/HVyeS1taW5pbWFsbmVqLTM5MjMyMzM2LmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-16T15:03:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Dodatek emerytalny dla krwiodawców? Jest petycja, a od 2027 roku rośnie ulga",
+    "summary": "Do Ministerstwa Zdrowia wpłynęła kolejna petycja o wprowadzenie stałego dodatku emerytalnego dla wieloletnich honorowych dawców krwi, którzy po osiągnięciu wieku emerytalnego (60 lat dla kobiet i 65 lat dla mężczyzn) lub ze względu na przekroczenie limitu wieku donacji nie mogą już oddawać krwi.",
+    "link": "https://www.gazetaprawna.pl/praca/emerytury-i-renty/artykuly/11418151,dodatek-emerytalny-dla-krwiodawcow-jest-petycja-a-od-2027-roku-rosnie-ulga.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN/0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcyOTczNi9maWxlcy/9ub3d5LWRvZGF0ZWstZG8tZW1lcnl0dXJ5LWRsYS16YXNsdXpvbnljaC1ob/25vcm93eWNoLWRhd2Nvdy1rcndpLTM5MjQwNTU3LmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-16T15:00:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Nie interesowała ich treść dokumentu, lecz skład atramentu. Starożytny papirus ujawnił naukowcom swoje tajemnice",
+    "summary": "Naukowcy przyjrzeli się dokumentowi sporządzonemu w starożytnym Egipcie za czasów panowania dynastii Ptolemeuszy. Badaczy interesowało jednak nie to, co zostało zapisane w pochodzących z III w. p.n.e. papierach, lecz to, czym dawni urzędnicy zapisali strony papirusu.",
+    "link": "https://www.national-geographic.pl/historia/nie-interesowala-ich-tresc-dokumentu-lecz-sklad-atramentu-starozytny-papirus-ujawnil-naukowcom-swoje-tajemnice/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/nie-interesowala-ich-tresc-dokumentu-lecz-sklad-atramentu-starozytny-papirus-ujawnil-naukowcom-swoje-tajemnice.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-16T14:45:37+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Wojna każe nam inaczej spojrzeć na bezpieczeństwo. Jego fundamenty powstają z dala od frontu",
+    "summary": "Europa wydaje gigantyczne pieniądze na odbudowę swojego potencjału militarnego. Równolegle, przy nieco mniejszym zainteresowaniu opinii publicznej, odbywa się technologiczna transformacja zaplecza armii. Jej efekty będą wpływać również na życie ludzi, którzy nigdy nie założą wojskowego munduru.",
+    "link": "https://www.newsweek.pl/biznes/wojna-kaze-nam-inaczej-spojrzec-na-bezpieczenstwo-jego-fundamenty-powstaja-z-dala-od/1mqqm96",
+    "image": "https://ocdn.eu/pulscms-transforms/1/XBAk9kpTURBXy8xMzRjNGE3NDRkY2YwZTViMGMwZDgwYWM2YTViMjUxMy5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-16T14:30:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Psy i koty dostały zadanie bez rozwiązania. Szukały pomocy człowieka, ale zupełnie inaczej",
+    "summary": "Włoscy naukowcy postawili 133 psy i koty przed zagadką, której nie dało się rozwiązać i uważnie obserwowali, jak zareagują. Okazało się, że oba gatunki inaczej radzą sobie z frustracją. Klucz do zrozumienia tej różnicy tkwi w historii ich udomowienia.",
+    "link": "https://www.national-geographic.pl/przyroda/psy-i-koty-dostaly-zadanie-bez-rozwiazania-szukaly-pomocy-czlowieka-ale-zupelnie-inaczej/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/psy-i-koty.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-16T13:59:07+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Skąd się biorą aminokwasy? Odkrycie w atmosferze Tytana może podpowiadać, jak mogły powstawać",
+    "summary": "W gęstej atmosferze Tytana, największego księżyca Saturna, występują pokaźne ilości związków organicznych, w tym wykryta niedawno metanimina, będąca jednym z półproduktów fotochemii metanu i azotu. Związek ten uważa się za potencjalny prekursor aminokwasów.",
+    "link": "https://www.national-geographic.pl/kosmos/skad-sie-biora-aminokwasy-odkrycie-w-atmosferze-tytana-moze-podpowiadac-jak-mogly-powstawac/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/metanimina-na-tytanie.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-16T13:21:50+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Miał biegać z pałką teleskopową i przedmiotem przypominającym broń. Zatrzymanie w Oświęcimiu",
+    "summary": "Oświęcimscy policjanci zatrzymali 38-latka, który według relacji świadków biegał w rejonie osiedla Chemików z pałką teleskopową i przedmiotem przypominającym broń. Nikt nie ucierpiał.",
+    "link": "https://radiokrakow.pl/wiadomosci/oswiecim/mial-biegac-z-palka-teleskopowa-i-przedmiotem-przypominajacym-bron-zatrzymanie-w-oswiecimiu/189044",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/e265d67a-b25e-4344-b072-a8cb81a6d17e",
+    "source": "Radio Kraków",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-16T15:03:11+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Oddaj krew, odbierz świąteczne drzewko. Akcja „Choinka dla Życia” w Krakowie",
+    "summary": "Około 150 żywych choinek czeka przed krakowskim Centrum Krwiodawstwa przy ulicy Rzeźniczej na tych, którzy zdecydują się dziś oddać krew. Trwa szósta edycja akcji „Choinka dla Życia”. Na wizytę w punktach poboru zostały ostatnie godziny.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/oddaj-krew-odbierz-swiateczne-drzewko-akcja-choinka-dla-zycia-w-krakowie/189023",
+    "image": "https://rmf.rmffm.pl/news/attachments/15/ce/polska-pres-636x421-15ce490b.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24"
+    ],
+    "published": "2026-12-16T10:25:30+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Katastrofa awionetki na Podkarpaciu. Nie żyje 23-latek z Małopolski",
+    "summary": "23-letni mieszkaniec powiatu suskiego w Małopolsce zginął w katastrofie awionetki w Złotnikach na Podkarpaciu. Do zdarzenia doszło we wtorek około godziny 16:30. Awionetka odbywająca lot szkoleniowy spadła na teren użytków rolnych, a następnie stanęła w płomieniach.",
+    "link": "https://radiokrakow.pl/wiadomosci/sucha-beskidzka/katastrofa-awionetki-na-podkarpaciu-nie-zyje-23-latek-z-malopolski/189022",
+    "image": "http://s14.tvp.pl/images2/d/3/d/uid_d3d8502a25c44d5798aa90115cf6d83f_width_1280_play_0_pos_0_gs_0_height_720.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-16T09:55:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Biegał w stroju taktycznym po Oświęcimiu, potem zabarykadował się w domu",
+    "summary": "Mężczyzna w stroju taktycznym biegał po ulicach Oświęcimia i miał mieć przy sobie przedmioty przypominające pałkę teleskopową oraz nóż - dowiedziała się Interia. - Mężczyzna zabarykadował się w domu.",
+    "link": "https://wydarzenia.interia.pl/malopolskie/news-biegal-w-stroju-taktycznym-po-oswiecimiu-potem-zabarykadowal,nId,23589165",
+    "image": "https://i.iplsc.com/-/000NN92FCGB71KUI-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-16T14:24:11+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Chcieli przeznaczyć pieniądze z alkoholu na szpitale. Władze miasta: to niemożliwe",
+    "summary": "Radni zaproponowali, by pieniądze z opłat za sprzedaż alkoholu przeznaczyć na wsparcie krakowskich szpitali. Władze miasta studzą jednak te plany.",
+    "link": "https://lovekrakow.pl/chcieli-przeznaczyc-pieniadze-z-alkoholu-na-szpitale-wladze-miasta-to-niemozliwe",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/d9e3e41d0e9525b7ec727dd646c096f7.JPG.webp?itok=VXfCV-6q",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-16T14:14:01+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "„To wy próbowaliście rozmontować KBF”. Radni przerzucali się oskarżeniami",
+    "summary": "Pracownicy Krakowskiego Biura Festiwalowego nie powinni obawiać się utraty pracy, nawet jeśli radni zgodzą się na przesunięcie 10 mln zł z budżetu instytucji na wynagrodzenia urzędników. Taką deklarację złożyła dyrektorka magistratu Justyna Habrajska.",
+    "link": "https://lovekrakow.pl/to-wy-probowaliscie-rozmontowac-kbf-radni-przerzucali-sie-oskarzeniami",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/04f5da4131cc5127162bb42391822807.JPG.webp?itok=DPVuwdpp",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-16T13:00:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Łukasz Gibała do radnych KO: nie psujcie budżetu, odpuśćcie",
+    "summary": "Prezydent Krakowa apelował do radnych Koalicji Obywatelskiej o wycofanie poprawek do budżetu na 2027 rok. Przekonywał, że zwiększą deficyt i utrudnią starania o pieniądze z rządu.",
+    "link": "https://lovekrakow.pl/lukasz-gibala-do-radnych-ko-nie-psujcie-budzetu-odpusccie",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/32a5e8cfaedecec37a1db2a1997ea1cd.JPG.webp?itok=cAsco36U",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-16T11:34:52+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Pod mężczyzną załamał się lód, wpadł do lodowatej rzeki",
+    "summary": "W stanie hipotermii trafił do szpitala 64-latek, pod którym w Zbylitowskiej Górze (Małopolskie) załamał się lód. Mężczyzna wpadł do rzeki Dunajec. Według służb prawdopodobnie przyszedł tam łowić ryby. Z wody wyciągnęli go strażacy.",
+    "link": "https://tvn24.pl/krakow/zbylitowska-gora-pod-mezczyzna-zalamal-sie-lod-wpadl-do-rzeki-dunajec-st9391674?source=rss",
+    "image": "https://tvn24.pl/najnowsze/cdn-zdjecie-do-zdarzenia-doszlo-do-dunajcu-w-zbylitowskiej-gorze-ph9391628/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-16T14:51:02+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Witold Olech: Samorządy boją się rachunków za energię. Wspieramy transformację energetyczną",
+    "summary": "Pożyczki z możliwością częściowego umorzenia, doradztwo i szkolenia – tak Małopolska Agencja Rozwoju Regionalnego wspiera samorządy w obliczu rosnących kosztów energii. Witold Olech, wiceprezes zarządu MARR, opowiadał nam o działaniach i planach agencji w studio DGP na II Forum Samorządowym w Zakopanem.",
+    "link": "https://www.gazetaprawna.pl/wiadomosci/wydarzenia/artykuly/11418217,witold-olech-samorzady-boja-sie-rachunkow-za-energie-wspieramy-trans.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljL/mluY2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk/9CMDAwMDAwMDAwMDAwNzcyOTc4OS9maWxlcy93aXR/vbGQtb2xlY2gtMzkzNTk4ODcucG5nIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-16T14:46:27+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Łukasz Filipowicz: Polskie obiekty turystyczne mają najlepszy stosunek jakości do ceny w Europie",
+    "summary": "Rekordowo dużo turystów oraz zmiana profilu i kierunków pochodzenia gości, a jednocześnie inwestycje w jakość życia mieszkańców i rozsądne gospodarowanie publicznym groszem – o tym wszystkim rozmawialiśmy w studio DGP podczas II Forum Samorządowego w Zakopanem z Łukaszem Filipowiczem, burmistrzem stolicy polskich Tatr.",
+    "link": "https://www.gazetaprawna.pl/wiadomosci/wydarzenia/artykuly/11418211,lukasz-filipowicz-polskie-obiekty-turystyczne-maja-najlepszy-stosunek.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLml/uY2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMD/AwMDAwMDAwMDAwNzcyOTc4Mi9maWxlcy9sdWthc3otZ/mlsaXBvd2ljei0zOTM1OTg3MS5wbmciLCJ3IjozODQwfQ",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-16T14:34:07+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
+    "summary": "The latest five-star record in an incredible run expands the Irish band’s sound with synths and eerie atmospherics that flesh out their haunting dystopian world • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of 2026 ‘Fuck them little…",
+    "link": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
+    "image": "https://i.guim.co.uk/img/media/293ca5321a55d5202c4b2aec216b1862604af16b/0_7_8670_6937/master/8670.jpg?width=140&quality=85&auto=format&fit=max&s=2f35deebcdda4860444c92278dcda631",
+    "source": "The Guardian",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-16T14:00:42+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Cost of seeing Leonardo’s The Last Supper rises, drawing criticism",
+    "summary": "However the museum housing the work is also increasing the number of visitors per time slot from 40 to 45",
+    "link": "https://www.theartnewspaper.com/2026/12/16/cost-of-seeing-leonardos-the-last-supper-rises-drawing-criticism",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/73acb01c746a75c447a5a67878d761f7ac6eacf7-1512x2016.jpg?rect=0,127,1512,1503&w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-16T13:34:32+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "El Anatsui’s printmaking practice gets the spotlight in Philadelphia museum show",
+    "summary": "The exhibition at the Philadelphia Museum of Art will explore how the Ghanaian artist, famous for his bottle cap sculptures, has transformed printmaking through scale, materials and experimental techniques",
+    "link": "https://www.theartnewspaper.com/2026/12/16/el-anatsui-printmaking-practice-philadelphia-museum-exhibition",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/17991ce85cf1af2dedf3b1272466f59988fa89eb-614x614.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-16T13:20:54+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "British Museum to loan Lewis Chessmen, Sutton Hoo treasures and Renaissance drawings to Normandy in Bayeux Tapestry exchange",
+    "summary": "The details of next year's exhibitions have been announced, as well as a show of Renaissance drawings from the British Museum's collection in Rouen",
+    "link": "https://www.theartnewspaper.com/2026/12/16/lewis-chessmen-sutton-hoo-treasures-renaissance-drawings-to-be-loaned-to-normandy-museums-in-bayeux-tapestry-exchange",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/a83a29f932ba2a4c87a757d8cec5d4f1fa7a1715-5712x4284.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-16T13:04:18+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "‘Ease her anger, God’: the hermit nun whose epic mosaic honours survivors of abuse within the Catholic church",
+    "summary": "After going public with allegations of sexual misconduct against her former art mentor, Sister Samuelle has turned trauma into a mosaic that aims to heal wounds For years, Father Marko Rupnik was known as a superstar of the Catholic art world.",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/16/nun-mosaic-abuse-survivors-catholic-church",
+    "image": "https://i.guim.co.uk/img/media/6f20adb2e3bf1aa6202606fd589ad8ead311ac47/373_0_1033_827/master/1033.jpg?width=140&quality=85&auto=format&fit=max&s=6580033285a34ed3cee812aba1306a49",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T14:19:51+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Rising costs, shrinking budgets: Australian architects turn to smaller housing projects",
+    "summary": "Lavish materials and single-use rooms are no longer freely requested by clients, while retaining and adapting existing structures can help stretch budgets further When ceramicist Jane Sawyer bought her home in Melbourne, she thought it could be easily renovated. The reaction from her architect was a rude shock.",
+    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/17/rising-costs-shrinking-budgets-australian-architects-turn-to-smaller-projects",
+    "image": "https://i.guim.co.uk/img/media/5be5216d2e3ac34417a83c53b0174025b73db501/64_0_2953_2362/master/2953.jpg?width=140&quality=85&auto=format&fit=max&s=da96d67c28f621412c975810556c7282",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-16T14:00:42+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Romowie chcą włączenia wystawy o zagładzie ich narodu do standardowej trasy zwiedzania Auschwitz",
+    "summary": "Stowarzyszenie Romów zaapelowało, by Muzeum Auschwitz włączyło do standardowego programu zwiedzania Miejsca Pamięci ekspozycję poświęconą zagładzie ich narodu. Rzecznik placówki Bartosz Bartyzel odparł: wystawa była, jest i będzie dostępna, ale na takich zasadach jak wszystkie inne.",
+    "link": "https://dzieje.pl/wiadomosci/romowie-chca-wlaczenia-wystawy-o-zagladzie-ich-narodu-do-standardowej-trasy-zwiedzania",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20010802_04F.jpg?itok=ic8j1bsL",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-16T10:37:47+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Epitafia w krużgankach kościoła św. Antoniego odzyskały blask",
+    "summary": "Zakończyły się prace konserwatorskie przy epitafiach w krużgankach kościoła św. Antoniego z Padwy przy ulicy Senatorskiej - poinformował mazowiecki konserwator zabytków Marcin Dawidowicz.",
+    "link": "https://dzieje.pl/wiadomosci/epitafia-w-kruzgankach-kosciola-sw-antoniego-odzyskaly-blask",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/%C5%9Bw.antoni.jpg?itok=jKwRv237",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-16T07:01:26+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Roseblud Wanted Actors for a Music Video. He Got a Real Marching Band.",
+    "summary": "The artist Roseblud put out a call for extras to be in a fake marching band. He ended up leading a real, volunteer music ensemble across the Brooklyn Bridge.",
+    "link": "https://www.nytimes.com/2026/12/16/nyregion/marching-band-roseblud-brooklyn-bridge.html",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00xp-marchingband-promo-ljtm/00xp-marchingband-promo-ljtm-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-16T15:33:04+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Irena Karel rzadko pokazuje się publicznie. Gwiazda PRL pojawiła się w Skolimowie",
+    "summary": "Irena Karel jest jedną z najbardziej rozpoznawalnych aktorek polskiego kina lat 60. i 70. Nazywano ją \"polską Brigitte Bardot\", a jej role w \"Panu Wołodyjowskim\", \"Rzeczpospolitej babskiej\" czy \"Akademii pana Kleksa\" do dziś są wspominane przez widzów.",
+    "link": "https://kultura.onet.pl/film/wiadomosci/irena-karel-rzadko-pokazuje-sie-publicznie-gwiazda-prl-pojawila-sie-w-skolimowie/8s9lnj0",
+    "image": "https://cdn.kultura.onet.pl/1/Fmdk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NDRmMmQ3ZWRiOTg3NjVmZDU4MzNlMDk1Yzk3ZjcxNS5qcGeSlQPNBRrNAW3NDrDNCEOTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-16T15:23:38+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Gdańskie obchody 56. rocznicy Grudnia '70 i 45. rocznicy stanu wojennego",
+    "summary": "Przed Pomnikiem Poległych Stoczniowców 1970 w Gdańsku w środę odbyły się obchody upamiętniające ofiary Grudnia '70 oraz stanu wojennego. Uroczystość rozpoczęto od oddania hołdu stoczniowcom i wszystkim pomordowanym w",
+    "link": "https://dzieje.pl/wiadomosci/gdanskie-obchody-56-rocznicy-grudnia-70-i-45-rocznicy-stanu-wojennego",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20261216_07Q.jpg?h=cf975a0e&itok=3UlVLv_T",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-16T13:01:28+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Film Song Festival Bydgoszcz 2027 już w styczniu. Na scenie m.in. Dąbrowska, Kulig i Kot",
+    "summary": "Nowy rok w Bydgoszczy rozpocznie się już tradycyjnie wielkim świętem piosenki filmowej. W dniach 6-10 stycznia 2027 roku odbędzie się trzecia edycja Film Song Festival Bydgoszcz.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114526,33182983,film-song-festival-bydgoszcz-2027-juz-w-styczniu-na-scenie.html",
+    "image": "https://bi.im-g.pl/im/f3/a5/1f/z33183475IHG,Anna-Dabrowska-wystapi-na-Film-Song-Festival-Bydgo.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-16T12:42:00+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Fani serii załamani po zwiastunie. \"Nie myślałem, że będzie aż tak źle\"",
+    "summary": "Słynna seria wkrótce wróci na ekrany kin w nowej odsłonie. Zapowiedź najnowszego filmu Grety Gerwig rozczarowała fanów.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,33182471,fani-serii-zalamani-po-zwiastunie-nie-myslalem-ze-bedzie.html",
+    "image": "https://bi.im-g.pl/im/3f/a5/1f/z33182527IHG,-Narnia--Siostrzeniec-czarodzieja----kadr-z-filmu.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-16T08:33:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Podsłuchał rozmowę żony. Teraz czeka go prawdziwe piekło [FRAGMENT KSIĄŻKI]",
+    "summary": "Spadek po ciotce miał odmienić jej życie. Przyniósł jednak nie tylko fortunę i dostęp do pilnie strzeżonych tajemnic, lecz także śmiertelne niebezpieczeństwo. Jagoda Koteł szybko odkrywa, że na liście osób, które mogą chcieć jej śmierci, jest całkiem sporo nazwisk. Nie wykluczając najbliższych.",
+    "link": "https://kultura.onet.pl/fragmenty-ksiazek/podsluchal-rozmowe-zony-teraz-czeka-go-prawdziwe-pieklo-fragment-ksiazki/4hv3298",
+    "image": "https://cdn.kultura.onet.pl/1/5MEk9lGaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hYTk2YjMyZS1kYzhkLTQ0NDEtOTVmNi00NDBjZjY3OGZiYzcuanBlZ5KVAwDMlM0SkM0KcZMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-16T15:00:40+00:00",
+    "topic": "literatura"
+   }
+  ]
+ }
+}
