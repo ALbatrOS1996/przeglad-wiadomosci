@@ -1,0 +1,730 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T12:12+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "Reuters",
+     "The New York Times"
+    ],
+    "published": "2026-12-16T14:22:58+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain",
+    "summary": "Prime Minister Andy Burnham speaking at Downing Street in London on Wednesday. The release of the policy document is seen as a critical moment for him.",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-UK-BURNHAM-PLAN-kfbz/17int-UK-BURNHAM-PLAN-kfbz-mediumSquareAt3X-v2.jpg",
+    "source": "Reuters",
+    "also": [
+     "Politico Europe",
+     "The New York Times"
+    ],
+    "published": "2026-12-17T08:22:32+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+    "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "National Geographic"
+    ],
+    "published": "2026-12-16T14:21:56+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Hiszpan Pablo Hernandez de Cos obejmie stanowisko prezesa EBC",
+    "summary": "Przywódcy Unii Europejskiej wybrali Hiszpana Pablo Hernandeza de Cosa - postać z dużym doświadczeniem w bankowości centralnej - na stanowisko prezesa Europejskiego Banku Centralnego. Decyzja ta zapowiada kontynuację dotychczasowej polityki w najważniejszej instytucji finansowej Europy.",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRi05RU1HaXo4NHdPVldmT3JVSHlQUFVhSmxtM0FSOGNoc3FMU3Q3dmthSmlsTHRlN05tTVlrTkxEZ2NBekNTaWEwZW00Qm1MdVlWbjVjczFUYm1lSmg5bG4zbUVBUVJJQWpwTTVwTmNKN1Q3WE4wOE9COVVibVpXVkhDekpYdURuTkowb0VEdTQzYVA1RVpHalR6YWhMQU96SVlQWi1HNUQ5QVJ0RHpzd3U5aEsxMDA?oc=5",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-pablo-hernandez-de-cos-ph9392257/alternates/LANDSCAPE_1280",
+    "source": "PAP",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-16T21:53:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Europejska Agencja Kosmiczna otworzy ośrodek w Polsce",
+    "summary": "W środę wicepremier Andrzej Domański przekazał, że Rada Europejskiej Agencji Kosmicznej (ESA) jednogłośnie poparła utworzenie w Polsce ośrodka odpowiedzialnego za realizację zadań istotnych dla bezpieczeństwa.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnhad3psakZSUWpyOFhMa29YaDNYS0QtamgyMmtGRWZFcWlqQ0RwNm54YkN0N0Y4UE5WYjY1SnJfYS1MMVdnaXNYNzBFQ0VQcXZYZlNVOEVLRDZybHFpV2JaOEVvV01HZXhRel8wYUxGSVRwN3NCcUhiQ2tkb2JYZVljMjhZTE1EQmhSNTdRUHRscjNQamR2b01zbEJYakFkRzZYZ3ZKeEstUTlVcnNFU2Q2UEdjUQ?oc=5",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY/2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMD/AwMDAwMDAwNzcyOTgyNi9maWxlcy9hbmRyemVqLWRvbWF/uc2tpLWNoaW55LTM5MzQ4OTY0LmpwZyIsInciOjM4NDB9",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna"
+    ],
+    "published": "2026-12-16T18:34:42+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Far-right British activist known as Tommy Robinson avoids jail term for harassing journalists",
+    "summary": "Tommy Robinson leaving Southwark Crown Court in London on Wednesday. He was found guilty in October of harassing journalists.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUtQV3FKbWdEdzZ3Mm4zbFZnMVRucnRjc2xTOUx3RVZzQmhIS1hjM1VqOUlPSVlKOWZ0dF9mV1pSWlVmTlF6QkR5R1V1QTZ1MmxXVnVDVU1BazBuV25YTmtNMUJEWmlrUzNaUjFNWHBRaHc3cnpVZkF0S1d6Y3YzMktfVUNJbWppOFY4VzViU3ItOEljdkZtckZBUWk?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-uk-tommy-robinson-02-plvf/16int-uk-tommy-robinson-02-plvf-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-16T15:56:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c6a3/live/1353bc60-f9f3-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-17T10:58:14+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Zelenskyy says peace is his wish for 2027 as he meets EU leaders in Brussels – Europe live",
+    "summary": "Ukrainian president to sign memo on ‘strategic industrial partnership’ as he looks for support as relationship with US falters Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning.",
+    "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+    "image": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=140&quality=85&auto=format&fit=max&s=1e430c14e0b351a98d1fce7a3241fed6",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-17T11:02:15+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
+    "summary": "Salim Patel, who co-founded Adhan property group, buys budget chain’s 600 stores in UK and Ireland Poundland has been sold to a little-known Blackburn-based businessman in a last-ditch rescue deal that is set to save more than 10,000 jobs just before Christmas.",
+    "link": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
+    "image": "https://i.guim.co.uk/img/media/307f428501394950f1710859c6222e62843c7bb2/279_0_4650_3722/master/4650.jpg?width=140&quality=85&auto=format&fit=max&s=c31329c26a9d7c74c53693930f0d6ec4",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-17T10:51:49+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
+    "summary": "“I’m afraid that the dominance of gentlemen in the governing council is not going away,” said Christine Lagarde, right, who has broken gender barriers time and again in her career.",
+    "link": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16Biz-ECB-Gender-12-vfml/16Biz-ECB-Gender-12-vfml-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-17T10:02:20+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+    "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE.",
+    "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+    "image": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-17T05:00:05+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "What you need to know about Burnham’s 10-year plan — so far",
+    "summary": "The 40,000-word document is a blueprint for how the British prime minister wants to govern the country.",
+    "link": "https://www.politico.eu/article/what-you-need-know-about-uk-andy-burnhams-10-year-plan/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/17/GettyImages-2309547501.jpg",
+    "source": "Politico Europe",
+    "also": [],
+    "published": "2026-12-17T10:07:52+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Trump vetoes Epstein bill requiring release of more files",
+    "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Associated Press",
+     "BBC News",
+     "Euronews"
+    ],
+    "published": "2026-12-17T08:09:06+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+    "summary": "An Israeli armored military vehicle drives near the border with Syria in the Israeli-controlled Golan Heights.",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Israel-Golan-jthl/16int-Israel-Golan-jthl-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "Euronews",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-17T08:36:12+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+    "summary": "Vice President Sara Duterte of the Philippines during her impeachment trial at the Senate in Manila in December.",
+    "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Al Jazeera",
+     "Financial Times",
+     "The Guardian"
+    ],
+    "published": "2026-12-17T09:59:35+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "Reuters"
+    ],
+    "published": "2026-12-17T06:22:05+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+    "summary": "Anthrax, which spreads through bacteria in soil, commonly infects grazing livestock and wild animals but can kill humans with symptoms including skin lesions, blisters and swollen lymph nodes.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Deutsche Welle",
+     "Euronews"
+    ],
+    "published": "2026-12-16T21:04:00+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+    "summary": "NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans US lawmakers are scrambling to find a way to pass a $1.15tn defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of Representatives.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUhxUVB0Snd2S2FWYk9wYTBnS1BrTWhRQkNhbW94OUN2NGJDWkwwWGdHRm9NV3U2YkhSeWg4ZWlleTMyRHJOOV9WclVZN1RNZkx0Ym9zakNJOEthY3d1Mng5U2V1NUE2QlRSZktXNzBwQ2o5LTg2ZFkwaUtOSUZISktVR3NkV0NGQWNjWmxZX0VHZ2hybFBWTUMwUzJhSGhwQ0NsRmpoWTJUQjgxczBPQ3ROSXU?oc=5",
+    "image": "https://i.guim.co.uk/img/media/abfa7463200dcb6a433342ce9a71d52941bd3f11/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=23aed0016b5473b13118254d9a6a63bd",
+    "source": "Reuters",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-17T10:52:55+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Tobacco group Imperial Brands rejects £28.8bn offer from US and Japanese rivals",
+    "summary": "FTSE 100 firm tells investors that bid from Altria and Japan Tobacco ‘significantly undervalues’ company Imperial Brands has rejected a £28.8bn cash takeover offer from its rivals Altria and Japan Tobacco , telling its investors that the bid “significantly undervalues” the cigarette maker.",
+    "link": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+    "image": "https://i.guim.co.uk/img/media/f2be95fd2a9225524bf5490a3d90ea70d774ce60/333_0_3334_2668/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=7ad73db5e41e7cefa5242e94f1ab3101",
+    "source": "The Guardian",
+    "also": [
+     "Financial Times"
+    ],
+    "published": "2026-12-17T09:21:13+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
+    "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "NPR"
+    ],
+    "published": "2026-12-17T09:19:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+    "summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-17T05:02:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Nigeria hit by nationwide blackout after power grid collapse",
+    "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-17T09:33:39+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+    "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/179e/live/20762ba0-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-17T07:58:48+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+    "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for a tranquil holiday retreat.",
+    "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+    "image": "https://i.guim.co.uk/img/media/b88e2831b2f292773e136fbee85a4675dd921a1b/1362_0_6829_5463/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=1367cd5050ca7535ee484ae12875d44d",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-17T11:00:40+00:00",
+    "topic": "bezpieczeństwo"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "Banki mogą zostać pozbawione odsetek i innych kosztów kredytu, jeżeli nie dopełniły określonych obowiązków informacyjnych wobec klientów. Sądy powinny badać też nieprawidłowości w umowach, których nie wskazali konsumenci. Rozstrzygnięcie może mieć znaczenie dla tysięcy postępowań dotyczących sankcji kredytu darmowego.",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/3d/23/polak-mieczyslaw-nycz-p-na-swoich-100-urodzinach-w-soedertaelje-pod-sztokholmem-fot-636x421-3d232037.jpg",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna",
+     "Interia",
+     "RMF24",
+     "TVN24"
+    ],
+    "published": "2026-12-17T09:46:26+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Prezydent podpisał ustawę, która ma zwiększyć możliwości produkcji półprzewodników w Polsce",
+    "summary": "Prezydent podpisał ustawę, która ma zwiększyć możliwości produkcji półprzewodników w Polsce tryton czw., 12/17/2026 - 10:56 2 minuty",
+    "link": "https://naukawpolsce.pl/aktualnosci/news%2C116476%2Cprezydent-podpisal-ustawe-ktora-ma-zwiekszyc-mozliwosci-produkcji",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/38afce83-6c8f-4d17-af46-6ce804cddd50",
+    "source": "Nauka w Polsce",
+    "also": [
+     "money.pl"
+    ],
+    "published": "2026-12-17T09:56:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Będą zmiany w statusie doktoranta - prezydent podpisał ustawę",
+    "summary": "Będą zmiany w statusie doktoranta - prezydent podpisał ustawę tryton czw., 12/17/2026 - 10:53 2 minuty",
+    "link": "https://naukawpolsce.pl/aktualnosci/news%2C116475%2Cbeda-zmiany-w-statusie-doktoranta-prezydent-podpisal-ustawe.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN/0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzY5NzE4Mi9maWxlcy/93eW5hZ3JvZHplbmlhLW5hdWN6eWNpZWxpLXd5bmFncm9kemVuaWUtbmF1Y/3p5Y2llbGEtMjAyNi1wb2R3eXprYS0zOTMwNzg0OS5qcGciLCJ3IjozODQwfQ",
+    "source": "Nauka w Polsce",
+    "also": [
+     "Dziennik Gazeta Prawna"
+    ],
+    "published": "2026-12-17T09:53:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Zderzenie oznakowanych radiowozów w Warszawie. Ranni policjanci",
+    "summary": "Troje funkcjonariuszy trafiło do szpitala.",
+    "link": "https://www.rmf24.pl/regiony/warszawa/news-zderzenie-oznakowanych-radiowozow-w-warszawie-ranni-policjan,nIdn,1030694",
+    "image": "https://rmf.rmffm.pl/news/attachments/7d/b6/w-warszawie-doszlo-do-zderzenia-radiowozow-zdj-636x421-7db6f0c0.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-17T07:13:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Sędzia Anna Korwin-Piotrowska w kontekście TK: Nie boję się więzienia, mam dużo książek do przeczytania",
+    "summary": "Nie boję się więzienia, mam dużo książek do przeczytania - stwierdziła Anna Korwin-Piotrowska w rozmowie z RMF FM. Stwierdziła również, że w przypadku dojścia prawicy do władzy i dokonania przez nią zmian w TK, dojdzie do \"absolutnego zamachu na ustrój państwa\".",
+    "link": "https://www.rmf24.pl/rozmowy/poranna-rozmowa/news-sedzia-anna-korwin-piotrowska-w-kontekscie-tk-nie-boje-sie-w,nIdn,1030588",
+    "image": "https://rmf.rmffm.pl/news/attachments/11/19/rmf-fm-636x421-1119050a.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-17T07:02:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "VOTUM SA (56/2026) Akcjonariusze posiadający co najmniej 5% głosów na Nadzwyczajnym Walnym Zgromadzeniu w dniu 16 grudnia 2026 roku | Biznes PAP",
+    "summary": "Jeśli wybierasz się do Japonii lub prowadzisz wymianę handlową z tym krajem, warto poznać aktualne notowania kursu jena. W tym artykule pokazujemy, jak zmienia się kurs japońskiej waluty (JPY) w ujęciu dziennym oraz tygodniowym. Na tej podstawie na pewno łatwiej będzie podjąć decyzję o właściwym czasie wymiany waluty.",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmZ0YVlJakFVY1YwRGUteVdQbVpMZlZ0amdIZHBMSjNocHRETjZ1QzRKb0RNZmlxcHd0eUZOMThDbXZqWm1GQjB4LXZDUEMzOVR6ajFmX0NpbjZvbWd0Z3Q3V2ZtY2lZX1l6blFRY3pyWmF0UERzdFoxMlBPR0JWSTE2TjdBc05BVWxHSUNsTGFjVEgxT1cxUHBqUG9zbkVMNE9lSjZaby1pQ3NybXNIenRLNC1NY0hJeFE?oc=5",
+    "image": "https://cdn.businessinsider.com.pl/1/Lyck9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy81NmY2OGRiMTBiNjdhM2ZhOWNiNDU0ZjNhY2EzM2ViYy5qcGeRkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "PAP",
+    "also": [
+     "Business Insider Polska"
+    ],
+    "published": "2026-12-16T16:08:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Oto ceny paliw na czwartek. Resort energii ogłosił niższe stawki",
+    "summary": "Minister energii zdecydował, jakie będą nowe ceny maksymalne paliw na polskich stacjach. W piątek, 18 grudnia benzyna i olej napędowy będą droższe niż w czwartek.",
+    "link": "https://www.rmf24.pl/fakty/ekonomia/news-oto-ceny-paliw-na-czwartek-resort-energii-oglosil-nizsze-sta,nIdn,1030601",
+    "image": "https://rmf.rmffm.pl/news/attachments/ed/e4/zdjecie-pogladowe-636x421-ede469a7.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-16T12:20:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Nastroje finansowe Polaków na święta. Pesymistów więcej niż przed rokiem",
+    "summary": "Z najnowszego badania GUS wynika, że tegoroczne święta Bożego Narodzenia Polacy spędzą z większą troską o swoje finanse i stan gospodarki niż rok wcześniej. Prawie co czwarty z nas twierdzi, że jego sytuacja finansowa pogorszyła się w ciągu 12 miesięcy. Prognozy na kolejny rok też są dużo gorsze niż rok temu.",
+    "link": "https://businessinsider.com.pl/gospodarka/boze-narodzenie-pod-znakiem-oszczedzania-polacy-coraz-ostrozniej-wydaja-pieniadze/4xsnwnt",
+    "image": "https://cdn.businessinsider.com.pl/1/jnfk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84NDc5YTNiMDdjY2RiMDIxYWQwZTY0NzQ4OTA5MDY5YS5qcGeSlQMAzOHND6DNCMqTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-17T10:56:05+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Ludzkość zbudowała miasta i wsie, które ważą 436 mld ton. Połowa tej masy przypada na zaledwie 6 krajów",
+    "summary": "Naukowcy z Lejdy zważyli materiał budowlany 1,8 miliona osad świata i stworzyli otwartą bazę MaterialCities. Okazało się, że sześć krajów skupia połowę tej masy, a same Chiny odpowiadają za jej jedną czwartą, choć mieszka tam zaledwie 17 procent ludności planety.",
+    "link": "https://www.national-geographic.pl/technologia/ludzkosc-zbudowala-miasta-i-wsie-ktore-waza-436-mld-ton-polowa-tej-masy-przypada-na-zaledwie-6-krajow/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/ludzkosc-zbudowala-miasta-i-wsie-ktore-waza-436-mld-ton.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-17T10:39:59+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Ułaskawienie za wpłaty na fundację pierwszej damy? Jarosław Kaczyński i inni politycy komentują",
+    "summary": "Jarosław Kaczyński wiąże publikację w sprawie domniemanych wpłat na fundację Marty Nawrockiej za ułaskawienie z \"wielkim sukcesem\", jakim według niego była wizyta prezydenta w USA. - Widać, że ktoś tu kręci - komentuje postawę otoczenia głowy państwa Krzysztof Gawkowski z Lewicy.",
+    "link": "https://tvn24.pl/polska/doniesienia-o-mechanizmie-ulaskawien-za-wplaty-na-fundacje-marty-nawrockiej-jaroslaw-kaczynski-i-inni-politycy-komentuja-st9392539",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-jaroslaw-kaczynski-ph9392652/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-17T10:26:28+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Serial o Harrym Potterze oczarował? \"Okrzyki zachwytu\" i \"salwy śmiechu\"",
+    "summary": "W środę w Londynie odbyła się oficjalna premiera serialu HBO \"Harry Potter i Kamień Filozoficzny\". Jakie są reakcje pierwszych widzów? W sieci pojawiło się kilka krótkich recenzji, które nie zdradzają wiele, ale dają wyobrażenie o tym, czego możemy się spodziewać.",
+    "link": "https://tvn24.pl/kultura-i-styl/serial-harry-potter-i-kamien-filozoficzny-gdzie-i-kiedy-ogladac-pierwsze-opinie-st9392502",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-harry-potter-i-kamien-filozoficzny-nowy-serial-na-hbo-max-ph9218407/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-17T10:24:50+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Ronaldo oskarżony. \"Nie spodziewałem się po nim takiego zachowania\"",
+    "summary": "Cristiano Ronaldo pod ostrzałem krytyki. Powodem zachowanie Portugalczyka przed meczem saudyjskiej ekstraklasy, w którym Al-Nassr pokonało na wyjeździe zespół Al-Fayha 4:2. Poszkodowanym młody steward, który miał zostać nieprzyzwoicie nazwany przez zawodnika.",
+    "link": "https://eurosport.tvn24.pl/pilka-nozna/saudyjska-premier-league/2026-2027/cristiano-ronaldo-oskarzony-o-obrazenie-mlodego-stewarda-przed-meczem-al-fayha-z-al-nassr-w-lidze-saudyjskiej_sto23365424/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9392747.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-17T10:10:18+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Czy sędziowie powołani w czasach PiS wezmą udział w orzekaniu w TK? Stanowisko Anny Korwin-Piotrowskiej",
+    "summary": "Pierwsze rozprawy dotyczące najstarszych zaległych spraw w Trybunale Konstytucyjnym odbędą się pod koniec stycznia – zapowiedziała kierująca pracami TK sędzia Anna Korwin-Piotrowska.",
+    "link": "https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11418481,trybunal-konstytucyjny-pierwsze-rozprawy-koniec-stycznia-korwin-piotrowska-nieopublikowane-wyroki.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY/2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMD/AwMDAwMDAwNzY5NzIzNy9maWxlcy90cnlidW5hbC1rb25/zdHl0dWN5am55LTM5MzA3MTM1LmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-17T09:56:19+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Powszechny Program Szczepień przeciw HPV dzieci i młodzieży, raport Polskiego Towarzystwa Medycyny Rodzinnej i Fundacji My Pacjenci",
+    "summary": "Po ponad trzech latach programu zaszczepionych jest jedynie 16,9% uprawnionych dzieci i młodzieży, gdzie cel Narodowej Strategii Onkologicznej na 2028 r. to 60%. Udział szkół w szczepieniach spadł z 18% do 4% (w pierwszym półroczu 2026r.) więc dziś program w praktyce realizują przychodnie POZ.",
+    "link": "https://www.gazetaprawna.pl/biznes/zdrowie/artykuly/11418480,powszechny-program-szczepien-przeciw-hpv-dzieci-i-mlodziezy-raport.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGlj/LmluY2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMv/Rk9CMDAwMDAwMDAwMDAwNzczMDAzNy9maWxlcy9n/cmFmaWthLTM5MzYwOTA4LnBuZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-17T09:43:38+00:00",
+    "topic": "zdrowie"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Budżet, bilety MPK i strefa czystego transportu. Kluczowa sesja Rady Miasta Krakowa",
+    "summary": "Dopiero po blisko dziesięciu godzinach obrad krakowscy radni rozpoczęli dyskusję o zamrożeniu opłat za wjazd do Strefy Czystego Transportu. Prezydent Łukasz Gibała chce utrzymać obecne stawki do końca 2028 roku. PiS popiera tę propozycję.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/budzet-bilety-mpk-i-strefa-czystego-transportu-kluczowa-sesja-rady-miasta-krakowa/189031",
+    "image": "https://rmf.rmffm.pl/news/attachments/b1/d1/polskapress-636x421-b1d1bb44.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24",
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-16T12:20:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Tramwaje znów dojeżdżają do Bieżanowa, ale jest awaria w innym miejscu",
+    "summary": "Dobre i złe wiadomości dla pasażerów tramwajów. Przywrócono ruch tramwajów do Bieżanowa, ale... doszło do kolejnej awarii torowiska, tym razem w okolicach Dworca Towarowego, w kierunku Górki Narodowej.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/powazna-awaria-torowiska-w-krakowie-tramwaje-nie-dojezdzaja-do-biezanowa/189062",
+    "image": "https://tvn24.pl/_e/i/tvnwarszawa/najnowsze/cdn-zdjecie-awaria-trakcji-w-ciagu-ul-broniewskiego-ph9392512/alternates/LANDSCAPE_1280",
+    "source": "Radio Kraków",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-17T08:30:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Pogryzienie na Woli Duchackiej. Właściciel psa spędzi 3 miesiące w areszcie",
+    "summary": "Do zdarzenia doszło w listopadzie na Woli Duchackiej. 40-letni właściciel doga argentyńskiego usłyszał zarzuty. Mężczyzna znęcał się również nad zwierzęciem.",
+    "link": "https://lovekrakow.pl/pogryzienie-na-woli-duchackiej-wlasciciel-psa-spedzi-3-miesiace-w-areszcie",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/e4d604d23b15136b1dddeb166bcc2b24.jpg.webp?h=6825d1a1&itok=lXKExDyN",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-17T10:20:01+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Małopolska nagrodziła ludzi o wielkich sercach. MARR S.A. fundatorem nagrody Grand Prix",
+    "summary": "Blisko 700 przedstawicieli organizacji pozarządowych wzięło udział w uroczystej gali wręczenia nagród Amicus Hominum i Kryształy Soli 2026. Podczas wydarzenia uhonorowano osoby i organizacje, które swoją codzienną działalnością zmieniają życie mieszkańców Małopolski.",
+    "link": "https://lovekrakow.pl/malopolska-nagrodzila-ludzi-o-wielkich-sercach-marr-sa-fundatorem-nagrody-grand-prix",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/1a2ce6f158ecb8431078503a13d0d192.JPG.webp?itok=jYijqW8c",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-17T09:25:01+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Bezpłatne szkolenia czekają na Ciebie! Małopolska Agencja Rozwoju Regionalnego S.A. zachęca",
+    "summary": "Koniec roku, a budżet na szkolenia w Waszej firmie już zapewne dawno wyczerpany? To nie problem, bo MARR S.A. ma dla Was ofertę bezpłatnych szkoleń, realizowanych w ramach projektu „Rozwój kompetencji przyszłości dopasowanych do oczekiwań rynku pracy i pracodawców”.",
+    "link": "https://lovekrakow.pl/bezplatne-szkolenia-czekaja-na-ciebie-malopolska-agencja-rozwoju-regionalnego-sa-zacheca",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/2c372fe191c21d9bf71799a5da21cae5.jpg.webp?itok=16zEhkdb",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-17T08:38:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Skradziony dzwon z Polski odzyskany po latach. Odnalazł się w Niemczech",
+    "summary": "Skradziony w nieznanych okolicznościach dzwon z kościoła w Dalewicach (woj. małopolskie) został odnaleziony w Niemczech i po prawie trzech dekadach wróci na swoje miejsce. Jego właściciel — po tym, jak dowiedział się o pochodzeniu zabytkowego przedmiotu — postanowił go zwrócić.",
+    "link": "https://businessinsider.com.pl/lifestyle/skradziony-dzwon-odnaleziony-w-niemczech-teraz-wroci-do-polskiego-kosciola/w0s469r",
+    "image": "https://cdn.businessinsider.com.pl/1/Xydk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83ODhhYTMwZGI4MDE3Njk1NDc2M2MzM2IzNDNhMTY5Ny5qcGeSlQMAzQGYzQ_tzQj4kwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-17T09:59:52+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Krakowska SCT. Można już składać wnioski o przedłużenie zwolnienia na 2027 rok",
+    "summary": "Kierowcy korzystający ze zwolnienia z wymogów krakowskiej strefy czystego transportu mogą już ubiegać się o jego przedłużenie na 2027 rok. Wnioski można składać przez internet lub osobiście, najwcześniej 90 dni przed wygaśnięciem dotychczasowego uprawnienia.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/krakowska-sct-mozna-juz-skladac-wnioski-o-przedluzenie-zwolnienia-na-2027-rok/189066",
+    "image": "https://radiokrakow.pl/media/article/189066/a4bca41a89e3b71187fe4109ca371d89.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-17T09:47:22+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Szał 33-latka we Wrocławiu. Straty przekroczyły 100 tys. zł",
+    "summary": "Wrocławska policja zatrzymała mężczyznę, który niszczył wiaty przystankowe, miejskie oświetlenie czy jeden z samochodów. 33-latek trafił do aresztu. MPK we Wrocławiu oszacowało spowodowane przez niego straty na ponad 120 tysięcy złotych.",
+    "link": "https://wydarzenia.interia.pl/dolnoslaskie/news-szal-33-latka-we-wroclawiu-straty-przekroczyly-100-tys-zl,nId,23589406",
+    "image": "https://i.iplsc.com/-/000NNDA7TDDQLUFL-C321.webp",
+    "source": "Interia",
+    "also": [],
+    "published": "2026-12-17T10:21:54+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Załamał się pod nim lód na Dunajcu. Dramatyczna akcja w Zbylitowskiej Górze",
+    "summary": "64-letni wędkarz wpadł do lodowatej wody Dunajca w Zbylitowskiej Górze niedaleko Tarnowa, gdy załamał się pod nim lód. Zanurzony po szyję mężczyzna wołał o pomoc, a o jego życiu decydowały minuty. Reakcji świadka i sprawnej akcji służb ratunkowych mężczyzna najprawdopodobniej zawdzięcza życie.",
+    "link": "https://wydarzenia.interia.pl/malopolskie/news-zalamal-sie-pod-nim-lod-na-dunajcu-dramatyczna-akcja-w-zbyli,nId,23589474",
+    "image": "https://i.iplsc.com/-/000NNE0KMOKVORSR-C321.webp",
+    "source": "Interia",
+    "also": [],
+    "published": "2026-12-17T10:15:09+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "\"Literacka mapa świata\" Michała Nogasia. Spotkanie w Domu Utopii",
+    "summary": "Czy literatura może nas ocalić? Co pisarki i pisarze dostrzegają w świecie, czego inni nie zauważają? Dom Utopii - Międzynarodowe Centrum Empatii zaprasza 18 grudnia na spotkanie z Michałem Nogasiem.",
+    "link": "https://krakow.wyborcza.pl/krakow/7,44425,33184427,literacka-mapa-swiata-michala-nogasia-spotkanie-w-domu-utopii.html",
+    "image": "https://bi.im-g.pl/im/5b/8e/1f/z33088859IHG,Michal-Nogas.jpg",
+    "source": "Wyborcza Kraków",
+    "also": [],
+    "published": "2026-12-17T08:44:00+00:00",
+    "topic": "kultura"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Gdynia: uroczystości w 56. rocznicę Grudnia '70 [WIDEO]",
+    "summary": "W czwartek rano przy Pomniku Ofiar Grudnia 1970 roku nieopodal przystanku SKM Gdynia Stocznia-Uniwersytet Morski odbyły się uroczystości upamiętniające 56. rocznicę tzw. czarnego czwartku. Przedstawiciele władz, związkowcy i mieszkańcy złożyli kwiaty, oddając hołd poległym stoczniowcom.",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdlFJd2lxVDY1MFY1THBlNWlSaG9NTjN4QzJPRWE1cTBMQUFJWkpZa2xXUzV2ZXBtYjNtUW1qSHQyWW1ESzFoUm1DZHEweWdrNlhPVVFhMmJVdlhYS2tBLXJjRTlab2RwSktrSUNQQjlnLTBVTmRzZXlhNFRnYkUzOA?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20261217_064.jpg?itok=ykGnA2NG",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-17T07:17:00+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Banksy confirms new mural on Newport vape shop is his work",
+    "summary": "Artwork depicting a yellow hot air balloon crashing into two electricity pylons was first spotted in November The street artist Banksy has confirmed that a mural depicting a yellow hot air balloon with a large smiley face crashing into two electricity pylons is his work.",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work",
+    "image": "https://i.guim.co.uk/img/media/10cfe3230f39dd103daa3cfbac386dffb9816cb8/576_0_5639_4510/master/5639.jpg?width=140&quality=85&auto=format&fit=max&s=3afa502ba71483745f4080d664d619fb",
+    "source": "The Guardian",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-16T22:49:24+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
+    "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3544/live/adf83ed0-f985-11f1-8ec8-a5714a53bc30.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-17T02:36:51+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+    "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
+    "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d9d2/live/ddd16cc0-c9b1-11f1-a04a-83cd2533e4f9.jpg",
+    "source": "BBC News",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-16T18:10:29+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "A German Museum Confronts the Toll, and Its Role, in Nazi-Looted Art",
+    "summary": "Toni Halberstam’s portrait by Max Liebermann on the wall of the Museum of Fine Arts in Leipzig, Germany. Its return to the museum, where it hung in 1931, is emblematic of the museum’s reckoning with its treatment of Jewish benefactors during the Nazi era.",
+    "link": "https://www.nytimes.com/2026/12/17/arts/design/leipzig-museum-stolen-nazi-art.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17cul-Stolen-Art-10-vmcb/17cul-Stolen-Art-10-vmcb-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-17T10:02:53+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "7 NYC Art Museum Shows to Catch This Holiday Season Before They Close",
+    "summary": "Fashions from Dolce & Gabbana’s 2019-20 clothing line alongside urns from the Metropolitan Museum of Art’s collection, on view in “Costume Art.”",
+    "link": "https://www.nytimes.com/2026/12/17/arts/last-chance-art-shows.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17cul-last-chance-qwmb/17cul-last-chance-qwmb-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-17T10:01:39+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "An Artful Portrait of the Bowery, Worth Every Dime",
+    "summary": "At the New Museum, an entertaining exhibition shows that contemporary artists were just one of many creative generations drawn to the neighborhood.",
+    "link": "https://www.nytimes.com/2026/12/17/arts/design/an-artful-portrait-of-the-bowery-worth-every-dime.html",
+    "image": null,
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-17T10:00:45+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "The man who took a walk through every American state – in pictures",
+    "summary": "Mark Power’s new book Good Morning, America (Volume V) completes an epic travelogue that takes in shapeshifting cities, rural poverty … and the odd angry truck",
+    "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/17/the-man-who-took-a-walk-through-every-american-state-in-pictures",
+    "image": "https://i.guim.co.uk/img/media/b0e9074e930c6135476d54adf4f61f03b037bd9b/1184_1102_4525_3622/master/4525.jpg?width=140&quality=85&auto=format&fit=max&s=e4c320e061400d3b6bdc231b67419337",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-17T07:00:06+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Senat upamiętnił 100. rocznicę urodzin Marii Janion",
+    "summary": "Senat podjął w czwartek przez aklamację uchwałę w sprawie 100. rocznicy urodzin Marii Janion. Podkreślono w niej „szczególne znaczenie dorobku naukowego, dydaktycznego i społecznego profesor Janion, wskazując na jej wkład w",
+    "link": "https://dzieje.pl/wiadomosci/senat-upamietnil-100-rocznice-urodzin-marii-janion",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_19911205_00K.jpg?h=0ddd14a9&itok=TRC3yyc0",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-17T10:48:12+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Gdy miała 14 lat, założyła Evanescence z kolegą zchrześcijańskiej wspólnoty. Wcześniej grała Mozarta",
+    "summary": "Od klasyki do gotyckiego rocka - droga wokalistki Evanescence była pełna zwrotów akcji. Dziś zachwyca nie tylko głosem, ale też autentycznością.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114526,30503331,gdy-miala-14-lat-zalozyla-evanescence-z-kolega.html",
+    "image": "https://bi.im-g.pl/im/6e/a5/1f/z33184622IHG,Ann-Lee.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-17T10:40:00+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Polskie seriale z lat 90. za darmo. Dzisiejsze gwiazdy trudno rozpoznać",
+    "summary": "Telewizyjne hity sprzed lat wracają do widzów. Aż 20 polskich seriali archiwalnych trafia po raz pierwszy do biblioteki TVP VOD.",
+    "link": "https://kultura.gazeta.pl/kultura/7,127222,33184546,polskie-seriale-z-lat-90-za-darmo-dzisiejsze-gwiazdy-trudno.html",
+    "image": "https://bi.im-g.pl/im/67/a5/1f/z33184871IHG,-Pokoj-107----kadr-z-serialu.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-17T09:40:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "„Przejściowe spotkania” Nicolása Lamasa w Rodriguez Foundation",
+    "summary": "; ; a:2:{i:0;s:1:\"4\";i:1;s:5:\"25641\";}; Nicolás Lamas, „Przejściowe spotkania”, widok wystawy, fot. dzięki uprzejmości Rodriguez Foundation; ; 0; ; ; ; ; Nicolás Lamas; ; ; ; Przejściowe spotkania; Rodriguez Foundation, Poznań; 27.11.2026 - 9.01.2027; ; Joanna Czarnota, Julia Schmelzer, Nicolás Lamas ; ; …",
+    "link": "https://magazynszum.pl/przejsciowe-spotkania-nicolasa-lamasa-w-rodriguez-foundation/",
+    "image": "https://magazynszum.pl/wp-content/uploads/2026/12/te061low-1440x960.jpg",
+    "source": "Magazyn Szum",
+    "also": [],
+    "published": "2026-12-17T05:00:59+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Nie tylko pod choinkę. Książki non fiction, które warto podarować",
+    "summary": "Szukacie prezentu dla kogoś, kto zamiast kolejnego gadżetu woli dostać dobrą historię? Wybraliśmy książki non fiction, które pozwalają zajrzeć za kulisy wielkich wydarzeń, poznać niezwykłe biografie i odkryć nieznane oblicza świat",
+    "link": "https://kultura.gazeta.pl/kultura/7,114528,33181252,nie-tylko-pod-choinke-ksiazki-non-fiction-ktore-warto-podarowac.html",
+    "image": "https://bi.im-g.pl/im/70/a4/1f/z33181296IHG,Andrzej-Wajda-i-Stefania-Grodzienska.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-17T07:07:00+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "\"The office party\". Banksy komentuje świąteczne imprezy firmowe w swoim stylu",
+    "summary": "Banksy, najbardziej tajemniczy artysta uliczny świata, powraca z nową pracą. Tym razem jego mural pojawił się na ścianie sklepu z telefonami komórkowymi w Newport, w południowej Walii. Dzieło, które od kilku tygodni intrygowało mieszkańców, zostało oficjalnie potwierdzone przez artystę na Instagramie.",
+    "link": "https://kultura.onet.pl/sztuka/impreza-firmowa-banksy-stworzyl-nowe-wymowne-dzielo/jjw13tf",
+    "image": "https://cdn.kultura.onet.pl/1/Y4mk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lYjMzZDFiZjVmZjA4MTg5ZTRjMjQyNzI5NzUxZDQ2ZC5qcGeSlQMAzQFYzQ9fzQimkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-17T05:51:52+00:00",
+    "topic": "sztuka"
+   }
+  ]
+ }
+}
