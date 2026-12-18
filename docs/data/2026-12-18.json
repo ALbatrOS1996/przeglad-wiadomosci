@@ -1,0 +1,726 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T11:44+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "source": "BBC News",
+    "also": [
+     "Al Jazeera",
+     "Associated Press",
+     "Politico Europe",
+     "Reuters"
+    ],
+    "published": "2026-12-18T09:30:56+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "France",
+    "summary": "A protest against the far right’s participation in a memorial service for Ginette Kolinka, a French Holocaust survivor.",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1maV9hRzNRN0RzbW9WbktjSGZ0YTRoSVBBU09xSmZMMDBtZTYwYlZUTV95elNJcGc5WnQwOVJpQXRpYXM?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17france-memorial-tmbf/17france-memorial-tmbf-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "Euronews",
+     "Financial Times",
+     "The New York Times"
+    ],
+    "published": "2026-12-18T00:52:47+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
+    "summary": "The European Union on Thursday fined TikTok €1.91 billion for its \"addictive\" design and ordered the social media platform to disable \"harmful\" features such as endless scrolling.",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5",
+    "image": "https://s.france24.com/media/display/bc1bf94e-fa0b-11f1-9fc6-93f4f5b28d02/w:1024/p:16x9/e5427bb19ab228decc8de40eef11483150e90dac.jpg",
+    "source": "Reuters",
+    "also": [
+     "France 24",
+     "NPR"
+    ],
+    "published": "2026-12-17T19:21:43+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+    "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Business live – latest updates Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in food sales from the government’s Be Ready campaign.",
+    "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+    "image": "https://i.guim.co.uk/img/media/fdf1433105c683b553aae21ca9689ce2e06376f8/514_0_4729_3783/master/4729.jpg?width=140&quality=85&auto=format&fit=max&s=941d01f90daf7082fb29ad0adfe11093",
+    "source": "The Guardian",
+    "also": [
+     "Financial Times"
+    ],
+    "published": "2026-12-18T09:41:21+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+    "summary": "President Volodymyr Zelensky of Ukraine at the European Union headquarters in Brussels on Thursday.",
+    "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17ukraine-zelensky-01-chqb/17ukraine-zelensky-01-chqb-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "France 24"
+    ],
+    "published": "2026-12-17T17:33:46+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "5,000 Years of London History in 12 Objects",
+    "summary": "A dozen highlights at the newly reopened London Museum trace the city’s evolution from a Roman river crossing to a global metropolis.",
+    "link": "https://www.nytimes.com/2026/12/18/arts/design/london-museum-highlights.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-london-museum-kiosk-bkzh/18cul-london-museum-kiosk-bkzh-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-18T10:02:26+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Insults hurled by Boris Johnson at Andy Burham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
+    "summary": "The former prime minister has launched a broadside after Burnham’s G20 comments about Russia. But grandstanding gets us nowhere Back-seat driving is rarely a good idea, least of all when done by a former prime minister. It reminds us of their own crash.",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia",
+    "image": "https://i.guim.co.uk/img/media/3b7b0101558bcd80a669eac08ffc83defbdf4acc/183_0_5448_4361/master/5448.jpg?width=140&quality=85&auto=format&fit=max&s=f64f1d82d8513eaf74953c1060beccab",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-18T10:00:05+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+    "summary": "The headquarters of Russia’s Federal Security Service, or F.S.B., in Moscow in 2023. Center 16, a unit of the F.S.B., has launched cyberattacks in Poland and Britain over the past year.",
+    "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-18T09:59:29+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "How Russia is trying to destroy Ukraine from within – video",
+    "summary": "2026 is the year Russia got stuck. With its offensive stalled on the frontlines, Russia has instead escalated its bombing campaign across the whole of Ukraine. The Guardian’s senior international correspondent Luke Harding examines Putin’s brutal new strategy, with ever more strikes on Ukraine’s cities, the country’s…",
+    "link": "https://www.theguardian.com/world/video/2026/dec/18/how-russia-is-trying-to-destroy-ukraine-from-within-video",
+    "image": "https://i.guim.co.uk/img/media/44952abbccaabe94c53b743c2ca1aadb03a3c557/0_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=959d9c0acb7fee8300a4f651b1778149",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-18T09:47:16+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57cc/live/06730340-fac8-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-17T22:13:02+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Słynne włoskie miasto chce zerwać z mafijną reputacją. Wypowiada wojnę „makabrycznej turystyce”",
+    "summary": "Zrobienie pamiątkowego zdjęcia podczas wakacji we Włoszech może wiązać się z dotkliwą karą finansową. Nie chodzi jednak o fotografowanie zabytków czy najpopularniejszych atrakcji turystycznych, lecz miejsc związanych z historią włoskiej przestępczości zorganizowanej.",
+    "link": "https://www.national-geographic.pl/traveler/kierunki/slynne-wloskie-miasto-chce-zerwac-z-mafijna-reputacja-wypowiada-wojne-makabrycznej-turystyce/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/mafijna-przeszlosc-miasta-corleone.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-18T10:23:47+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "TSUE: sąd sam musi wyłapać błędy banku w umowie kredytu. Kredytobiorca nie musi znać prawa lepiej niż bank",
+    "summary": "Sąd rozpatrujący sprawę o sankcję kredytu darmowego nie może ograniczyć się do błędów, które wskazał kredytobiorca – musi sam sprawdzić, czy bank przestrzegał prawa. Tak orzekł 17 grudnia 2026 r. Trybunał Sprawiedliwości Unii Europejskiej w wyroku dot. polskiej sprawy C-831/24 (Machski). Ma znaczenie dla ponad 30 tys.",
+    "link": "https://www.gazetaprawna.pl/prawnik/orzecznictwo/artykuly/11418560,tsue-sad-sam-musi-wylapac-bledy-banku-w-umowie-kredytu-kredytobiorca-nie-musi-znac-prawa-lepiej-niz-bank.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLm/luY2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9C/MDAwMDAwMDAwMDAwNzczMDEwNy9maWxlcy90c3VlLX/d5cm9rLXRzdWUtMzkzMzg0NDYuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-18T10:08:14+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Australia's Bondi inquiry says attack may not have been preventable",
+    "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWU9ydThTVDJieWtXaFJzSGtRUXRJRnVCS2hEMTBZYVpJUXBQRm9iQTFwRld1aFdRZ21kV1VXQ1k5eUR2Q2hOSFJla1h6YTBwUUZMd3dzT3dVV3pFdkJ6WWFsWDRpcWt6UVpuaERNZ0VvU0pSSkRNeXk5V3RVVFNNT2pvd2NjNmZITnpia3laNDlwaFVlUDZIVVY2M3R0bU5oNTM5TVFaUXhuSG9mR0UzbGxpd1hIS1RILXdGQXBWLVhGZnM?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "BBC News",
+     "Euronews",
+     "The New York Times"
+    ],
+    "published": "2026-12-18T03:48:22+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Trump's Board of Peace signs Egypt deal to train new Gaza police force",
+    "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjNidVRpWnlZV2RaVThzcmNjZHdsaFZveVJ4cDN5ME5vQ1p6aWh2bHcySTBQSjVFWklaX3RZMkdUZi16eEcxVUJweVBYdW1XYVIxLXhyd1VvYzFVWE5GOE1JZ1pXeGZGTmV0ZE5oSUt1ZzhwanluZ0J2dXV2c0pNNTBGamJUWXJyLU4zdXJZYlQ1Q3p1MlEzSE5melZ0ZHRJZWpmZjVfRzRQQkVaTTJWYlplR3ZvZw?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+    "source": "Reuters",
+    "also": [
+     "BBC News",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-18T08:27:28+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "BOJ raises interest rates to 31-year high",
+    "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-europe-rates-lagarde-mbtf/17biz-europe-rates-lagarde-mbtf-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "Deutsche Welle",
+     "Financial Times",
+     "The New York Times"
+    ],
+    "published": "2026-12-18T03:03:58+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "ICC unseals arrest warrants for 2 Venezuelan officials in crimes against humanity probe",
+    "summary": "Anti-government protesters celebrating in 2017, after seizing control of the main highway through Caracas.",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLUd1MDYweTlWRjNnaDNfb29jTUxRb2xJZ21XVncwb1d1eW1zZjU2WThmbFBIR3k0TDVnTERiZzctT0t4eU1la01zSng3OTdBbS1LUk1pMHBWVzlfWVQ4MWl5VnRaMjVzTmJZeUlSNXhUYjVHSFF0YVNQSkwwMl93QUlDdnR6U2U5LV9QdHBVdnB4Smx0WGNPeVNGYw?oc=5",
+    "image": "https://static01.nyt.com/images/2024/06/27/multimedia/17int-venezuela-icc/17int-venezuela-icc-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "Euronews",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-17T20:27:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+    "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News",
+     "NPR",
+     "The New York Times"
+    ],
+    "published": "2026-12-17T14:30:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-18T07:48:21+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "USA: Izba Reprezentantów odrzuciła weto Trumpa do nowej ustawy o aktach Epsteina",
+    "summary": "Izba Reprezentantów odrzuciła weto prezydenta Donalda Trumpa dotyczące ustawy o ujawnieniu akt Epsteina. Za odrzuceniem weta zagłosowała większość republikanów. Wcześniej Trump zapowiedział, że będzie wetował wszystkie próby wprowadzenia ustawy.",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPREExbk1UVU55VXhnVHRQd2JKdmw3R01xQzN6dEExeUZFbkNZRDBlS3dmV1BwMGU1emI2R0oxTERUVTZ1Z296cjR4UTlnWGFZWktwYlVZTmczQ1hYSEFwcnNqNkFlRVhKXzBVSEQxWUc3UEx0cGtJN18zV1U2dUNmdzNOT2JaQ2NHdWRaRi03QmpOb2hQcjNnWEdyUWgyVVdLSHpmQVk4cmE5Ri0wS0ZvOFZwdTJkMFprZm5RdGtR?oc=5",
+    "image": "https://i.iplsc.com/-/000MP7T1YCT58SA0-C321.webp",
+    "source": "PAP",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-17T18:13:30+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+    "summary": "Pop singer and actor reveals alleged abuse in docu-series Timberlake, and also discusses much-scrutinised relationship with Britney Spears Justin Timberlake has alleged he was abused as a toddler by a pastor linked to a daycare centre he attended.",
+    "link": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+    "image": "https://i.guim.co.uk/img/media/73fad9af9baa8ee0e51e97b05920461b85f13004/430_64_2299_1841/master/2299.jpg?width=140&quality=85&auto=format&fit=max&s=b16c2bc49ef32500152788d06ad430d1",
+    "source": "The Guardian",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-18T02:00:54+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "BBC Inside Science",
+    "summary": "Backstage at the Ig Nobel Prizes where science first makes you laugh, then makes you think",
+    "link": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
+    "source": "BBC News",
+    "also": [
+     "National Geographic"
+    ],
+    "published": "2026-12-17T21:00:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "At least 13 killed by mudslide in Peruvian Andes",
+    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
+    "source": "BBC News",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-17T20:51:07+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+    "summary": "Prime Minister Sanae Takaichi of Japan has approved a new national security strategy.",
+    "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-18T10:35:22+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
+    "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan In a rebuff to the Lord Speaker (Speaker of the House of Lords), who issued a lengthy statement strongly criticising Burnham’s plan to get rid of the chamber, Powell said he should “be a…",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+    "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-18T10:34:05+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "Banki mogą zostać pozbawione odsetek i innych kosztów kredytu, jeżeli nie dopełniły określonych obowiązków informacyjnych wobec klientów. Sądy powinny badać też nieprawidłowości w umowach, których nie wskazali konsumenci. Rozstrzygnięcie może mieć znaczenie dla tysięcy postępowań dotyczących sankcji kredytu darmowego.",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/51/a9/zdjecie-ilustracyjne-636x421-51a9ed6b.jpg",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna",
+     "RMF24",
+     "Radio Kraków"
+    ],
+    "published": "2026-12-17T19:01:38+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Wiceprezydent Rudy Śląskiej zatrzymany w śledztwie dot. mafii śmieciowej -",
+    "summary": "Aresztowani na trzy miesiące.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1NQYlZqeEFtSVRuYUJ4Zm5COU1KMmszSUhuTEhaY1d5ajlyN1Jqd0pWemRmaTgwUXRTeG5GeW5QclNMVFU4NVd5VUozcXNQVVpPdVhCMXlFV05GNDRuNjZIQzNsZmRBWFBpSE1MT2dFVkpqenF6aWl1RFVVdi1wYU80VTE5cXIyQjJxTjRBTzBnejFQazFKVDk3WWtubkJ2dXhOeEpZWmllTlE0MFBPcjdKb1dWb0pm?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/f4/04/nielegalne-skladowisko-smieci-zdjecie-ilustracyjne-fot-636x421-f4044d87.jpg",
+    "source": "PAP",
+    "also": [
+     "RMF24",
+     "TVP Info"
+    ],
+    "published": "2026-12-18T09:15:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Święczkowski zapowiada alternatywne biuro TK",
+    "summary": "Bogdan Święczkowski zapowiedział uruchomienie \"alternatywnego biura Trybunału Konstytucyjnego\". Prezes Trybunału Konstytucyjnego stwierdził w rozmowie z \"Rzeczpospolitą\", że kancelaria zacznie działać do końca stycznia.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-swieczkowski-zapowiada-alternatywne-biuro-tk,nIdn,1030845",
+    "image": "https://rmf.rmffm.pl/news/attachments/95/0f/bogdan-swieczkowski-fot-636x421-950f09d9.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-17T22:47:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Podlaskie/ Trzy uczelnie będą szukać rozwiązań na depopulację i wykorzystanie AI w medycynie",
+    "summary": "Podlaskie/ Trzy uczelnie będą szukać sposobów na depopulację i wykorzystanie AI w medycynie tryton pt., 12/18/2026 - 08:02 3 minuty",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1RJVTJZSVpGak96TjVSX1VyVzJmdVB5Q0p6RlRLMEpiVkNBcHdmSW1XY2hBTHBBaFhtT0FoaE5xUTVDZ3N6TjE0QUo5ZmtTWW5IaEZyTzI3cS1fVlI3T3BBVmNERHZUeHBQNVZra3dBY1VxLUgxSmlSTDd3T1A0TTFqNmVwakJuRng3ZWlOQnZFTVRYZUVaU3pIMUdBNWNxU3Q1VlRaX3NkVzNtQ1JoWHpEdw?oc=5",
+    "image": null,
+    "source": "PAP",
+    "also": [
+     "Nauka w Polsce"
+    ],
+    "published": "2026-12-17T13:06:40+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "IKEA zmienia strategię. Chce mieć nawet 300 nowych sklepów",
+    "summary": "Słynna szwedzka marka kojarzyła się do tej pory z wielkimi, niebieskimi halami pod dużymi miastami. IKEA jednak teraz zmienia strategię. Chce masowo otwierać mniejsze sklepy w lepszych lokalizacjach.",
+    "link": "https://businessinsider.com.pl/gospodarka/ikea-zmienia-strategie-chce-rozkrecac-male-sklepy/j008pg7",
+    "image": "https://cdn.businessinsider.com.pl/1/bzHk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84MDkyNTQ1ZTkxNDEzNzkyMGFlNzk5MWY2ZjIzZTRlMS5qcGeSlQMAPs0H0M0EZZMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-18T10:33:59+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "W świadczeniach 800 plus ważna zmiana: Senat zaakceptował i rodzice będą składać inaczej wnioski do ZUS o pieniądze",
+    "summary": "Teraz już potrzebny jest tylko podpis prezydenta Karola Nawrockiego by ważna nowelizacja ustawy o 800 plus stałą się obowiązującym prawem. Wtedy w 2027 roku rodzice będą składać wnioski o zasiłek na dzieci na kolejny cykl rozliczeniowy zaczynający się w czerwcu po raz ostatni.",
+    "link": "https://www.gazetaprawna.pl/wiadomosci/artykuly/11418851,senat-zdecydowal-w-2027-rodzice-beda-skladac-po-raz-ostatni-wnioski-do-zus-o-800-plus-na-dzieci.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLm/luY2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9C/MDAwMDAwMDAwMDAwNzczMDc3OS9maWxlcy9yb2R6aW/5hLXN3aWV0YS0zOTM0NjEzMy5wbmciLCJ3IjozODQwfQ",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-18T10:20:06+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "\"7 proc.\". Władysław Kosiniak-Kamysz o wydatkach na zbrojenia",
+    "summary": "Zbierając wszystkie środki, w tym te wydawane przez samorządy, Polska wydaje na bezpieczeństwo nie 5 proc. PKB, a 6 lub nawet 7 proc. — powiedział wicepremier Władysław Kosiniak-Kamysz. Jesteśmy w NATO absolutnie liderem — podkreślił.",
+    "link": "https://businessinsider.com.pl/gospodarka/to-nie-jest-5-proc-minister-o-wydatkach-na-obronnosc/kl9j5tp",
+    "image": "https://cdn.businessinsider.com.pl/1/DH7k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xOGYzN2VhNTE0Njc2MmVhZjM0MDdlNTYyMWE1ZjIyNy5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-18T10:14:24+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Znamy wyniki spółki Jurka Owsiaka. Tyle zarabiał szef WOŚP",
+    "summary": "Jerzy Owsiak zrezygnował wczoraj z funkcji prezesa Fundacji WOŚP. Jego zarobki od lat budzą zainteresowanie. Sprawdziliśmy, ile zarobił w ostatnim roku jako prezes spółki Złoty Melon. Okazuje się, że jego wynagrodzenie zmalało, mimo że sytuacja finansowa firmy należącej do Fundacji uległa znaczącej poprawie.",
+    "link": "https://businessinsider.com.pl/wiadomosci/tyle-zarabial-miesiecznie-jerzy-owsiak-jako-prezes-wosp-sa-dokladne-kwoty/1f8y1er",
+    "image": "https://cdn.businessinsider.com.pl/1/w2Uk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lM2IwOGY0YTVhMTcyZjRmYzBmZTcxMTRiOTliYjU0Ny5qcGeSlQMAPs0H0M0EZZMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-18T10:14:13+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Silnik napędzany dwiema gwiazdami neutronowymi. Czy statek kosmiczny mógłby surfować na własnych falach grawitacyjnych?",
+    "summary": "Napęd rakietowy działa na prostej zasadzie odrzutu: statek porusza się w jedną stronę, wyrzucając coś w przeciwną. W zależności od konstrukcji może wyrzucać gazy spalinowe, jony ksenonu, a w przypadku rakiety fotonowej – światło lasera. Ale to nie wszystkie możliwości.",
+    "link": "https://www.national-geographic.pl/kosmos/silnik-napedzany-dwiema-gwiazdami-neutronowymi-czy-statek-kosmiczny-moglby-surfowac-na-wlasnych-falach-grawitacyjnych/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/silnik-napedzany-dwiema-gwiazdami-neutronowymi.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-18T09:27:02+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Od 1 stycznia rewolucja w leczeniu cukrzycy. NFZ rozszerza finansowanie – jest 5 warunków",
+    "summary": "12 500 zł kosztuje pompa insulinowa w jednej z ofert sklepów medycznych. Od 1 stycznia 2027 r. NFZ sfinansuje urządzenie i szkolenie także zakwalifikowanym pacjentom, którzy ukończyli 26 lat i chorują na cukrzycę typu 1 lub 3. Wystarczy spełnić jeden z pięciu warunków.",
+    "link": "https://www.gazetaprawna.pl/biznes/zdrowie/artykuly/11418857,kto-dostanie-pompe-insulinowa-na-nfz-od-1-stycznia-2027-roku.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY/2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMD/AwMDAwMDAwNzczMDc4NS9maWxlcy9waWVyd3N6ZS1vYmp/hd3ktY3Vrcnp5Y3ktMzkzNjIxNzMuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-18T09:24:48+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Wielka moc małego urządzenia. Dlaczego smartfon zmienił sposób, w jaki fotografujemy?",
+    "summary": "Jeszcze kilkanaście lat temu fotografia była domeną profesjonalnych aparatów i ciężkiego sprzętu. Dziś coraz więcej osób tworzy zdjęcia smartfonem, który oferuje nie tylko wysoką jakość, ale także swobodę i spontaniczność.",
+    "link": "https://www.national-geographic.pl/technologia/wielka-moc-malego-urzadzenia-dlaczego-smartfon-zmienil-sposob-w-jaki-fotografujemy/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/57/thumb_256860_reference.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-18T08:55:18+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Toksyny w wodzie i kosmetykach oraz niebezpieczna biopsja – czy mamy powody do obaw? Zobaczmy fakty",
+    "summary": "Wyobraź sobie świat, w którym wypijasz dwa tysiące niebezpiecznych substancji chemicznych w szklance wody, przyjmujesz 1,5 kg toksyn z kosmetyków, a do tego lekarz nie uratuje cię w razie nowotworu, lecz tylko pogłębi twoją chorobę. To „rzeczywistość” opisana przez naturopatę Ryszarda Grzebyka.",
+    "link": "https://demagog.org.pl/fake_news/toksyny-w-wodzie-i-kosmetykach-oraz-niebezpieczna-biopsja-czy-mamy-powody-do-obaw-zobaczmy-fakty/",
+    "image": "https://media.demagog.org.pl/uploads/2026/12/merged_fake_news_image_1797589487.jpeg",
+    "source": "Demagog",
+    "also": [],
+    "published": "2026-12-18T10:28:19+00:00",
+    "topic": "fakty"
+   },
+   {
+    "title": "„Zgniły wyż” psuje pogodę w Polsce. W internecie oskarżają, że to przez chemtrails i promieniowanie",
+    "summary": "Rozpylana chemia, fale elektromagnetyczne i wszechobecne anteny. To one rzekomo sprawiły, że w grudniu nad Polską unoszą się szare chmury. Okazuje się, że brzydka aura pod koniec roku to efekt naturalnego zjawiska.",
+    "link": "https://demagog.org.pl/fake_news/zgnily-wyz-psuje-pogode-w-polsce-w-internecie-oskarzaja-ze-to-przez-chemtrails-i-promieniowanie/",
+    "image": "https://media.demagog.org.pl/uploads/2026/12/merged_fake_news_image_1797586563.jpeg",
+    "source": "Demagog",
+    "also": [],
+    "published": "2026-12-18T09:36:41+00:00",
+    "topic": "fakty"
+   },
+   {
+    "title": "Test na środki działające podobnie do alkoholu wyszedł pozytywnie. Czy pracodawca może zwolnić pracownika dyscyplinarnie?",
+    "summary": "Pracownik tłumaczy, że substancję zażył w sobotę, a badanie zrobiono dopiero w poniedziałek, więc do pracy przyszedł „czysty”. Czy to wystarczy, by uniknąć zwolnienia dyscyplinarnego? Przy prawidłowo wprowadzonej kontroli takie wyjaśnienie raczej nie obroni pracownika.",
+    "link": "https://www.gazetaprawna.pl/praca/prawo-pracy/artykuly/11418706,test-na-srodki-dzialajace-podobnie-do-alkoholu-wyszedl-pozytywnie-czy-pracodawca-moze-zwolnic-pracownika-dyscyplinarnie.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY/2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMD/AwMDAwMDAwNjUxNTczNy9maWxlcy9zaHV0dGVyc3RvY2s/tNjA0OTg5MzYyLTM4MTE2NjkyLmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-18T07:50:16+00:00",
+    "topic": "bezpieczeństwo"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Nie żyje Stanisław Markowski. Fotograf, który dokumentował historię Polski",
+    "summary": "Nie żyje Stanisław Markowski, krakowski fotograf, kompozytor, poeta i działacz Solidarności. Dokumentował najważniejsze wydarzenia najnowszej historii Polski – od czarnego marszu po śmierci Stanisława Pyjasa przez strajk w Stoczni Gdańskiej po pielgrzymki Jana Pawła II do Polski.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/nie-zyje-stanislaw-markowski-fotograf-ktory-dokumentowal-historie-polski/189100",
+    "image": "https://rmf.rmffm.pl/news/attachments/8a/4e/stanislaw-markowski-636x421-8a4e6630.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "Dzieje.pl",
+     "PAP",
+     "RMF24"
+    ],
+    "published": "2026-12-17T19:18:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Małpia Wyspa z lotu ptaka. Tu powstaje nowy rezerwat przyrody",
+    "summary": "Otoczona wodami Jeziora Rożnowskiego, porośnięta lasem i będąca ostoją wielu gatunków ptaków. Małpia Wyspa w Gródku nad Dunajcem zostanie objęta szczególną ochroną jako rezerwat przyrody „Wyspa Grodzisko”. To właśnie tutaj swoje siedliska ma m.in. ślepowron.",
+    "link": "https://radiokrakow.pl/galerie/malpia-wyspa-z-lotu-ptaka-tu-powstaje-nowy-rezerwat-przyrody/189129",
+    "image": "https://rmf.rmffm.pl/news/attachments/a9/f9/jezioro-roznowskie-i-malpia-wyspa-widziane-z-lotu-ptaka-636x421-a9f9078b.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24",
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-18T09:23:00+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Pomógł 20-letniemu Brytyjczykowi. Bohater z Krakowa odnaleziony",
+    "summary": "Pan Andrzej ruszył na pomoc.",
+    "link": "https://www.rmf24.pl/regiony/krakow/news-pomogl-20-letniemu-brytyjczykowi-bohater-z-krakowa-odnalezio,nIdn,1030846",
+    "image": "https://rmf.rmffm.pl/news/attachments/5c/84/krakow-po-zamachu-fot-636x421-5c845fa1.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-18T04:16:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Decyzja zapadła. Ruszył konkurs na dyrektora Teatru Słowackiego",
+    "summary": "Władze Małopolski uruchomiły procedurę wyboru dyrektora Teatru im. Juliusza Słowackiego. Nazwisko osoby, która pokieruje instytucją po upływie obecnej kadencji w 2027 roku, poznamy najpóźniej do końca maja.",
+    "link": "https://lovekrakow.pl/decyzja-zapadla-ruszyl-konkurs-na-dyrektora-teatru-slowackiego",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-09/30f5ed22a30f7aeed19b8324db9fd40a.JPG.webp?itok=RC18Ufxx",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-18T10:20:07+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Takiego pociągu w Zakopanem jeszcze nie było. Pod Giewont wjechał piętrowy „Śnieżny”",
+    "summary": "Po raz pierwszy w historii na zakopiański dworzec wjechał pociąg z piętrowymi wagonami. Za inauguracyjny przejazd pasażerowie zapłacili zaledwie 10 zł. Z nowego połączenia mogą skorzystać również krakowianie.",
+    "link": "https://lovekrakow.pl/podhale/takiego-pociagu-w-zakopanem-jeszcze-nie-bylo-pod-giewont-wjechal-pietrowy-sniezny",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/2c396dd9d5bbd1f175394854c855f6af.jpg.webp?itok=HxiKLShA",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-18T09:45:01+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Poruszająca historia ma swój finał. Postrzelony w zamachu Brytyjczyk odnalazł swojego bohatera",
+    "summary": "Portal Interia dotarł do mężczyzny, który podczas listopadowego zamachu na Rynku Głównym udzielił pierwszej pomocy ciężko rannemu Harry’emu Marchantowi. Pan Andrzej zgodził się przekazać 20-latkowi swój kontakt.",
+    "link": "https://lovekrakow.pl/poruszajaca-historia-ma-swoj-final-postrzelony-w-zamachu-brytyjczyk-odnalazl-swojego-bohatera",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-11/2a20cdaab41f93c1a61f0e8bae1e8555.JPG.webp?itok=6DYucAXo",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-18T09:15:01+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Ksiądz nie będzie miał wyboru. Za te grzechy nie dostaniesz rozgrzeszenia 2026. Oto lista grzechów ciężkich",
+    "summary": "Nie wszyscy o tym wiedzą. Co by nie mówić, to trudny temat, ale trzeba spojrzeć prawdzie w oczy. Grzechy - ciężkie i śmiertelne - mogą zostać odpuszczone jedynie w sakramencie pokuty i pojednania. Są takie przypadki, że ksiądz nie ma wyjścia i nie może rozgrzeszyć wiernego.",
+    "link": "https://gazetakrakowska.pl/ksiadz-nie-bedzie-mial-wyboru-za-te-grzechy-nie-dostaniesz-rozgrzeszenia-2026-oto-lista-grzechow-ciezkich/ar/c1-12929860",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/59/34/6b24f790ce946_o,size,640x400,q,71,h,b22de3.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-18T09:13:36+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "S7 Kraków–Myślenice. Jak oswoić dziesięć kilometrów pod ziemią?",
+    "summary": "Niemal dziesięć kilometrów pod ziemią – tak długi może być jeden z tuneli na trasie S7 między Krakowem a Myślenicami. Czy polscy inżynierowie są przygotowani do takiej inwestycji?",
+    "link": "https://radiokrakow.pl/audycje/publicystyka/radiostrada/s7-krakow-myslenice-jak-oswoic-dziesiec-kilometrow-pod-ziemia/189131",
+    "image": "https://radiokrakow.pl/media/article/189131/36cf5d9b25f89edbb692e9bd6c498bed.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-18T10:27:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Przy wigilijnym stole. Tak Boże Narodzenie świętowali nasi pradziadkowie. Niezwykłe archiwalne zdjęcia",
+    "summary": "Jesteś ciekawy jak wyglądały wigilijne stoły naszych przodków? Zapraszamy w podróż w czasie. Narodowe Archiwum Cyfrowe udostępniło niesamowite zdjęcia. Jak dawniej wyglądały święta Bożego Narodzenia? Zobaczcie.",
+    "link": "https://gazetakrakowska.pl/przy-wigilijnym-stole-tak-boze-narodzenie-swietowali-nasi-pradziadkowie-niezwykle-archiwalne-zdjecia/ar/c17-17129985",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/dd/8d/639ac19f6884e_o,size,640x400,q,71,h,99efc4.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-18T07:39:24+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Wpuścili kamerę do sarkofagu na Wawelu i obalili szkolny mit. Co odkryto w grobie Władysława Łokietka?",
+    "summary": "Przez stulecia wizerunek Władysława Łokietka kształtował jego przydomek, sugerujący, że zjednoczyciel Polski był człowiekiem wyjątkowo niskiego wzrostu. Współczesne badania nieinwazyjne przeprowadzone w katedrze na Wawelu pozwoliły jednak zweryfikować ten obraz.",
+    "link": "https://www.national-geographic.pl/historia/wpuscili-kamere-do-sarkofagu-na-wawelu-i-obalili-szkolny-mit-co-odkryto-w-grobie-wladyslawa-lokietka/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/thumb_257439_reference.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-18T06:59:31+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Smithsonian Taps Head of Its Air and Space Museum as Acting Secretary",
+    "summary": "Christopher U. Browne has been the director of the Smithsonian’s National Air and Space Museum since 2022.",
+    "link": "https://www.nytimes.com/2026/12/17/arts/design/smithsonian-christopher-browne-acting-secretary.html",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17cul-smithsonian-jwvt/17cul-smithsonian-jwvt-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Artnet News"
+    ],
+    "published": "2026-12-17T16:22:38+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Exclusive: the story behind an extraordinary photograph taken just after Van Gogh’s funeral in 1890",
+    "summary": "Nine artists, mostly Americans, gathered following the burial in Auvers-sur-Oise, and then posed in a very relaxed mood—in a totally unexpected image discovered in a Swiss archive",
+    "link": "https://www.theartnewspaper.com/2026/12/18/exclusive-extraordinary-photograph-taken-just-after-van-goghs-funeral-1890",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/779d756b0b81dc59fee50e42c936c23b824f1e3f-1098x960.tif?rect=0,0,1098,752&w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-18T09:42:47+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Why record auction results still pale in comparison to tech money surge",
+    "summary": "How significant was a $2.4bn sales season the same week that Anthropic’s IPO was valued at $1.8 trillion?",
+    "link": "https://www.theartnewspaper.com/2026/12/18/why-record-auction-results-still-pale-in-comparison-to-latest-tech-money-surge",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/c1f50b0ca62e282a88000016233733848eafd636-1772x1181.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-18T09:23:01+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Pożegnanie Stanisławy Odrzywolskiej",
+    "summary": "W dniu 15 grudnia 2026 roku zmarła Stanisława Odrzywolska, historyczka sztuki, starsza kustosz i długoletnia kierowniczka Działu Rzemiosła Artystycznego Muzeum Narodowego w Krakowie. Jeszcze w trakcie studiów w 1949 roku Stanisława Odrzywolska rozpoczęła inwentaryzację kolekcji Leona Kostki.",
+    "link": "https://mnk.pl/pozegnanie-stanislawy-odrzywolskiej/",
+    "image": "https://mnk.pl/wp-content/uploads/2026/12/stanislawa-odrzywolska1998.jpg",
+    "source": "Muzeum Narodowe w Krakowie",
+    "also": [],
+    "published": "2026-12-18T08:11:16+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Punk pioneers: The Undertones celebrate 50 years",
+    "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
+    "link": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/41d7/live/e5e3c8a0-f926-11f1-a15d-43558e374c22.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-18T07:13:45+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Tales from the shelves of a 70-year literary legacy",
+    "summary": "Tucked in on Ambleside's main street Fred's Bookshop has served the area for 70 years.",
+    "link": "https://www.bbc.co.uk/news/articles/ckdd189m9q6do?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8c2b/live/cad05070-fa0b-11f1-9bd3-41cc38a77406.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-18T06:05:43+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Broadway Shows Closing in January: ‘& Juliet,’ ‘A Few Good Men’ and More",
+    "summary": "Blue Man Group gets in the seasonal spirit: from left, Mark Frankel, Dan Cooper and Pete Simpson in “A New Holiday Surprise” at the Lunt-Fontanne Theater in Manhattan.",
+    "link": "https://www.nytimes.com/2026/12/18/theater/broadway-shows-closing-january.html",
+    "image": "https://static01.nyt.com/images/2026/11/26/multimedia/cul-holiday-notebook-tbch/cul-holiday-notebook-tbch-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-18T10:01:59+00:00",
+    "topic": "teatr"
+   },
+   {
+    "title": "Trzy polskie produkcje na szczycie globalnej listy Netfliksa. Najlepsze w 2026 roku",
+    "summary": "Netflix podsumował 2026 rok. Ostatnie 12 miesięcy okazały się bardzo udane dla polskich produkcji, które regularnie podbijały nie tylko lokalne zestawienia, ale też ekrany widzów w blisko 90 krajach.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114628,33185784,3-polskie-produkcje-na-szczycie-globalnej-listy-netfliksa-najlepsze.html",
+    "image": "https://bi.im-g.pl/im/ea/53/1f/z32849642IHG,-Kolory-zla--Czern----kadr-z-filmu.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-18T09:30:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Czarodziej kina – Steven Spielberg kończy 80 lat",
+    "summary": "Jeden z najwybitniejszych reżyserów, twórca współczesnego blockbustera, autor filmów: „Szczęki”, „Lista Schindlera” i „Szeregowiec Ryan”. Kiedy reżyseruję, zawsze staram się myśleć o widzach, bo sam jestem jednym z nich – mawia Steven Spielberg. W piątek 18 grudnia amerykański twórca kończy 80 lat.",
+    "link": "https://dzieje.pl/wiadomosci/czarodziej-kina-steven-spielberg-konczy-80-lat",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20260604_1WB.jpg?h=cf975a0e&itok=zKgL5JLe",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-18T09:00:03+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+    "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/19b4/live/d54eeae0-fa2c-11f1-89f2-4ff09550d950.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-18T00:42:47+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "„HEM” Anny Baumgart w Centrum Sztuki Współczesnej Zamek Ujazdowski",
+    "summary": "; ; ; Anna Baumgart, \"HEM\", widok wystawy, Centrum Sztuki Współczesnej Zamek Ujazdowski, fot. Zuzanna Wudarska; ; 0; ; ; ; ; Anna Baumgart; ; ; ; HEM; Centrum Sztuki Współczesnej Zamek Ujazdowski, Warszawa; 23.10.2026 – 28.02.2027; Michał Jachuła; Zuzanna Wudarska; ; …",
+    "link": "https://magazynszum.pl/hem-anny-baumgart-w-centrum-sztuki-wspolczesnej-zamek-ujazdowski/",
+    "image": "https://magazynszum.pl/wp-content/uploads/2026/12/hem-dokumentacja-fot.zuzanna-wudarska-internet-01-1440x960.jpg",
+    "source": "Magazyn Szum",
+    "also": [],
+    "published": "2026-12-18T05:00:52+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Zbrodnia pod choinkę. Książkowe prezenty dla miłośników kryminałów",
+    "summary": "Nie macie pomysłu na prezent dla bliskiej osoby, która uwielbia zagadki, policyjne śledztwa i historie z dreszczykiem? Wybraliśmy książki, które dostarczą emocji i umilą niejeden zimowy wieczór.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114528,33184693,zbrodnia-pod-choinke-ksiazkowe-prezenty-dla-milosnikow-kryminalow.html",
+    "image": "https://bi.im-g.pl/im/6b/a5/1f/z33184875IHG,Ksiazka-bombka.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-18T06:32:00+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Gruppa. Buntownicy sztuki",
+    "summary": "Borysław Czyżak; „Gandzia” jest dobrym przykładem podejścia Sobczyka i jego rówieśników do ówczesnej rzeczywistości. Oczywiście przejmowali się przemocą, mieli poczucie krzywdy, odbierali presję, cierpieli niedostatek zagrażający ich rodzinom – ale przede wszystkim odczuwali daleko idące poczucie absurdu.",
+    "link": "https://magazynszum.pl/gruppa-buntownicy-sztuki/",
+    "image": "https://magazynszum.pl/wp-content/uploads/2026/12/1.03-1440x1455.jpg",
+    "source": "Magazyn Szum",
+    "also": [],
+    "published": "2026-12-18T05:00:33+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Miliony słuchają tej piosenki Cohena. Mało kto zna jej mroczną historię",
+    "summary": "To jeden z jego najbardziej znanych utworów . Leonard Cohen w jednym z wywiadów zdradził, że zainspirowała go historia o jednym z nazistowskich obozów koncentracyjnych.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114526,31530494,miliony-sluchaja-tej-piosenki-cohena-malo-kto-zna-jej.html",
+    "image": "https://bi.im-g.pl/im/b8/f8/1e/z32473784IHG,Leonard-Cohen.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-17T14:29:00+00:00",
+    "topic": "muzyka"
+   }
+  ]
+ }
+}
