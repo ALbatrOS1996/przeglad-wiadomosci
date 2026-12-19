@@ -1,0 +1,735 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T11:15+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "Euronews",
+     "France 24",
+     "Politico Europe"
+    ],
+    "published": "2026-12-19T05:13:33+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+    "summary": "The Irn-Bru Carnival in Glasgow was evacuated on Friday after three people were injured on a ride, the authorities said.",
+    "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-glasgow/18xp-glasgow-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-19T08:25:08+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
+    "summary": "President says the upcoming truce will also extend to the Black Sea in Ukraine’s south. What we know on day 1,760 Ukraine’s president Volodymyr Zelenskyy has said upcoming ceasefires with Russia during Christmas and New Year offered a “good chance” to achieve a lasting truce in the war .",
+    "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+    "image": "https://i.guim.co.uk/img/media/8688e4a0265ca3036d7d994474cf502a0c2a2842/245_0_4513_3611/master/4513.jpg?width=140&quality=85&auto=format&fit=max&s=4ada901169aa958d8d16a47a5006c809",
+    "source": "The Guardian",
+    "also": [
+     "France 24"
+    ],
+    "published": "2026-12-19T02:06:57+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
+    "summary": "The Gala Salvador Dalí Foundation in Figueres, Spain. The foundation had voiced doubts about the authenticity of some works after reviewing a show in Rome.",
+    "link": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/arts/18cul-art-seize/18cul-art-seize-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "ARTnews"
+    ],
+    "published": "2026-12-18T22:31:51+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Three Black Sea ships struck by drones, Romania says",
+    "summary": "A security briefing is taking place Saturday morning to discuss the incident with Romanian President Nicuşor Dan.",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Politico Europe"
+    ],
+    "published": "2026-12-18T20:28:26+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Trzeci alert RCB dla Lubelszczyzny odwołany",
+    "summary": "W związku z atakami Rosji na zachodnią Ukrainę mieszkańcy części województwa lubelskiego dostali alert Rządowego Centrum Bezpieczeństwa o poderwaniu myśliwców.",
+    "link": "https://tvn24.pl/polska/alert-rcb-dla-lubelszczyzny-podniesiono-gotowosc-systemu-obrony-powietrznej-st9396299",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-polskie-mysliwce-f-16-zdjecie-ilustracyjne-ph9269036/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-19T00:13:37+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Booker Prize Winner M. John Harrison Isn’t Ready to Be Content",
+    "summary": "“What will it be like to be satisfied with yourself for a change and not so angry?” Harrison says he asked himself. “I have no idea.”",
+    "link": "https://www.nytimes.com/2026/12/19/books/review/m-john-harrison-booker-prize-profile.html",
+    "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00tbr-john-harrison-01-tglq/00tbr-john-harrison-01-tglq-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-19T10:00:42+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
+    "summary": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full…",
+    "link": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+    "image": "https://i.guim.co.uk/img/media/38fdf2a7ac3088a6f0b60a136c4937231d2978a1/138_0_1340_1072/master/1340.jpg?width=140&quality=85&auto=format&fit=max&s=7f4dfdd9019fc5a8bf766227549ea35e",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-19T09:00:32+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+    "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and…",
+    "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+    "image": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-19T05:00:28+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Eksplozja w fabryce materiałów wybuchowych w Serbii",
+    "summary": "Liczba ofiar śmiertelnych serii eksplozji w serbskiej fabryce materiałów wybuchowych wzrosła do 16 - poinformowano po posiedzeniu Sztabu do spraw Sytuacji Nadzwyczajnych Serbii. Ministerstwo podało, że wśród ofiar jest strażak i funkcjonariuszka żandarmerii.",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaUtkbThDQ1dMeEhnWGVDNnBTWXBIZ3ZGSlZ5ZXBtSXVBMFhyN3o1WktpWW9YcS1oU0NhRzBKYWpxa3g5dnMzeFd6ei1aV3FhYkFuTFNFUWkyUHp4bEZSdWNpMUwxYVIzdFB0anpuT1BNQXVoRlZGa0toeTJ5emoxN0ZkZUozbmRoN1E?oc=5",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-fabryka-w-bariczu-po-eksplozjach-ph9386459/alternates/LANDSCAPE_1280",
+    "source": "PISM",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-17T15:29:52+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Cyberatak na Orlen. Stacje na Litwie wznowiły działalność",
+    "summary": "Wszystkie z trzydziestu stacji paliw polskiego koncernu Orlen na Litwie wznowiły działalność - poinformowało litewskie radio LRT. Przerwa w działaniu została spowodowana cyberatakiem.",
+    "link": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-orlen-stacje-na-litwie-wznowily-dzialalnosc-st9396415",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-kolbaskowo-stacja-paliw-orlen-paliwo-shutterstock-2790671051-ph9241039/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-19T08:32:44+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Rosyjski jeniec wrócił do Rosji. \"Z jednej niewoli trafiłem do drugiej. Tylko jeszcze gorszej\"",
+    "summary": "Rosyjskich jeńców wojennych wracających w ramach wymiany do kraju czekają przesłuchania i \"test lojalności\". Wielu z etykietą \"zdrajców ojczyzny\" jest ponownie wysyłanych na front, gdzie giną bez wieści. Część trafia do kolonii karnych.",
+    "link": "https://www.newsweek.pl/swiat/rosyjscy-jency-wracaja-do-rosji-czekaja-ich-represje-zdradziles/3w2f76k",
+    "image": "https://ocdn.eu/pulscms-transforms/1/ddJk9kpTURBXy9jYTc2ZjUzMzc4Zjg0YWI2ZmVjYzBkYTdjNTlhMjc1NS5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-19T05:30:00+00:00",
+    "topic": "zdrowie"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "BBC News",
+     "Euronews",
+     "Financial Times"
+    ],
+    "published": "2026-12-19T01:25:06+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Rubio lays groundwork to deport Somali refugees from US",
+    "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Associated Press",
+     "BBC News"
+    ],
+    "published": "2026-12-19T03:52:12+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "BBC News"
+    ],
+    "published": "2026-12-19T01:20:26+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Katarzyna Kęcka złożyła rezygnację z funkcji wiceministra zdrowia",
+    "summary": "Wiceminister zdrowia Katarzyna Kęcka złożyła w piątek rezygnację. Resort przekazał, że dymisja została przyjęta. Prawdopodobnie jest to pokłosie medialnych doniesień związanych ze studiami podyplomowymi Kęckiej.",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmJpekppY1IxM3hKZElLQlJ5ZVJTU21MSDBYbzkxOXpEQU9HWDNKLUNFOG0zY0NHVmZfLWx3czZPTEtJZWQ2Tm1OSGNaVUQwZjRNUnZOZl91TUpoa2l3ZTVRY1Bfdmp4NHpGSzhBbElDT0gwZjlKTXRVVFpEbTRKOUhWVlptV0R5ejc1VnNBbmVJdnd4RUdVZ0JJSmI?oc=5",
+    "image": "https://i.iplsc.com/-/000NNNK0FH59WR4B-C321.webp",
+    "source": "PAP",
+    "also": [
+     "Interia",
+     "Polsat News"
+    ],
+    "published": "2026-12-18T14:11:00+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Chinese premiere of Dune: Part Three cancelled",
+    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-19T08:04:25+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Trump stawia ultimatum Korei Południowej. Zapowiada spotkanie z Kim Dzong Unem",
+    "summary": "Donald Trump zapowiedział w piątek, że \"w przyszłym roku\" planuje spotkać się z przywódcą Korei Północnej Kim Dzong Unem. W trakcie spotkania z prezydentem Korei Południowej zagroził także wycofaniem amerykańskich wojsk z tego kraju, jeśli Seul nie osiągnie porozumienia z USA.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-trump-stawia-ultimatum-korei-poludniowej-zapowiada-spotkanie,nIdn,1031031",
+    "image": "https://rmf.rmffm.pl/news/attachments/05/e8/lee-jae-myung-i-zdj-636x421-05e829fd.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-19T05:20:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84",
+    "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84.",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNkQU4xWE91TV9oTWFFaFp5TUZqZGJubDNVd1Y4STVBNWF1QnBJMHJQMWhlUUNrQmh0LUs2NEx1YWpTaDRzMEh3aUlaemFxTzJPdE1RTGdmaERLV2dERXA4RmhYWlJlTXVhWS03OHlLdmVQbVVfd180WUNDMnNPTkJZSVJEYmZM?oc=5",
+    "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=140&quality=85&auto=format&fit=max&s=2de15adac9c07a8ab452e48308612d90",
+    "source": "Associated Press",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-18T21:15:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "At least 21 killed by mudslide in Peruvian Andes",
+    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/275d/live/79c77e30-fa54-11f1-8842-a7f17367fb32.jpg",
+    "source": "BBC News",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-18T17:01:26+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest",
+    "summary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-18T18:11:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "„Maksymalna aktywnosć sejsmiczna”. Silne trzęsienie ziemi w Japonii",
+    "summary": "Trzęsienie ziemi o magnitudzie 7,2 nawiedziło okolice Wysp Kurylskich pomiędzy Japonią a rosyjską Kamczatką - poinformował Reuters. Japońska Agencja Meteorologiczna podała, że na miejscu zanotowano \"maksymalną intensywność sejsmiczną\". Amerykańskie systemy ostrzegają przed możliwością wystąpienia tsunami.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-maksymalna-aktywnosc-sejsmiczna-silne-trzesienie-ziemi-w-jap,nIdn,1030997",
+    "image": "https://rmf.rmffm.pl/news/attachments/ca/44/wedlug-informacji-przekazanych-przez-japonska-agencje-meteorologiczna-epicentrum-trzesienia-znajdowalo-sie-u-wschodnich-wybrzezy-hokkaido-636x421-ca445cbe.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-18T16:29:00+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+    "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-19T04:47:47+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+    "summary": "Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervened The Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following an intervention from the…",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+    "image": "https://i.guim.co.uk/img/media/20ef31f054e1d8cc13589745ae76d836909a0662/0_0_2362_1891/master/2362.jpg?width=140&quality=85&auto=format&fit=max&s=0281b42e10c4cddb888c98d8f07fead0",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-19T08:25:03+00:00",
+    "topic": "kultura"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Groźna bakteria w popularnych śledziach. GIS ostrzega",
+    "summary": "W filetach śledziowych wyprodukowanych dla jednej z polskich sieci sklepów wykryto obecność bakterii Listeria monocytogenes - ostrzegł Główny Inspektorat Sanitarny. Sprzedawca ostrzega, żeby nie spożywać wskazanego produktu.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-grozna-bakteria-w-popularnych-sledziach-gis-ostrzega,nIdn,1031026",
+    "image": "https://rmf.rmffm.pl/news/attachments/36/7b/byl-sprzedawany-w-sklepach-kaufland-636x421-367b395a.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News",
+     "TVN24"
+    ],
+    "published": "2026-12-18T20:57:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "WOŚP bez Owsiaka na czele. Jest nowe oświadczenie",
+    "summary": "Sejm poparł większość poprawek Senatu do budżetu na 2027 rok, w tym cięcia w kancelarii prezydenta. Trybunał Konstytucyjny zgodził się na uchylenie immunitetu Bogdanowi Święczkowskiemu. Minister sprawiedliwości Waldemar Żurek złożył pierwszy w jego kadencji wniosek do Trybunału Konstytucyjnego.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-wosp-bez-owsiaka-na-czele-jest-nowe-oswiadczenie,nIdn,1030928",
+    "image": "https://rmf.rmffm.pl/news/attachments/1d/dc/puszki-przygotowane-na-35-final-wosp-fot-636x421-1ddcdbe2.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News",
+     "TVN24"
+    ],
+    "published": "2026-12-18T11:11:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Sejm zdecydował w sprawie budżetu na 2027 rok. Cięcia w kancelarii prezydenta",
+    "summary": "Sejm przyjął w piątek 15 z 19 poprawek Senatu do budżetu na 2027 r. Posłowie zgodzili się na ograniczenie wydatków Kancelarii Prezydenta, ale odrzucili propozycje dotyczące zmniejszenia budżetu Instytutu Pamięci Narodowej.",
+    "link": "https://www.gazetaprawna.pl/wiadomosci/kraj/artykuly/11420127,budzet-2027-sejm-zdecydowal-o-wydatkach-ipn.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN0YXRpYy9kb2N/1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcxNTg4Ni9maWxlcy9waWVuaWFkemUtemxvdG93a2/ktcG9sc2thLWJ1ZHpldC1wYW5zdHdhLWRlZmljeXQtd3lkYXRraS1idWR6ZXRvd2UtZG9ja/G9keS1idWR6ZXRvd2UtcG9kYXRraS16YXNpbGtpLTM5MzI2MzY3LmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [
+     "Business Insider Polska",
+     "Polsat News"
+    ],
+    "published": "2026-12-18T16:49:11+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Orlen: przywrócono pracę wszystkich baz paliwowych po cyberataku",
+    "summary": "Nowy komunikat.",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWdEVGJrTDliZk1LUExQcVZ2VmdSdmRyLUo3V1VrWGFMQWZrZWhnX1Q5MjZSYWNQRDNveFJUWlcwMGNpbFZ3aG1uUWlPaWUzQVhSYlFMWTdwaXQ3eE16TkxIOGtZVFQwcVMyOGRwTzgyMk1nTDJyc0tGTGdhbnRkR3JJaTVXYUxFNzQtVlIyQVhxYXFyOC01RU5n?oc=5",
+    "image": "http://s16.tvp.pl/images2/6/f/f/uid_6ff49cf6e7604d57b9ae1bd0dfbb2439_width_1280_play_0_pos_0_gs_0_height_720.jpg",
+    "source": "PAP",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-18T18:03:19+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Wiceprezydent Rudy Śląskiej zatrzymany w śledztwie dot. mafii śmieciowej -",
+    "summary": "Wiceprezydent Rudy Śląskiej Jacek M., a także były prezes spółki zajmującej się m.in. rewitalizacją terenów poprzemysłowych Tomasz C., zostali zatrzymani w śledztwie dot. mafii śmieciowej - poinformował w piątek rzecznik ministra koordynatora służb specjalnych Jacek Dobrzyński.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR1NQYlZqeEFtSVRuYUJ4Zm5COU1KMmszSUhuTEhaY1d5ajlyN1Jqd0pWemRmaTgwUXRTeG5GeW5QclNMVFU4NVd5VUozcXNQVVpPdVhCMXlFV05GNDRuNjZIQzNsZmRBWFBpSE1MT2dFVkpqenF6aWl1RFVVdi1wYU80VTE5cXIyQjJxTjRBTzBnejFQazFKVDk3WWtubkJ2dXhOeEpZWmllTlE0MFBPcjdKb1dWb0pm?oc=5",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/66/66cem4au11z2gk3k6wyd1ceyur3pws9b.jpg",
+    "source": "PAP",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-18T14:48:45+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Brawurowa ucieczka z więzienia. Przepiłowali kraty i związali prześcieradła",
+    "summary": "Przepiłowali kraty w celi, a z prześcieradeł zrobili linę. Dwóch mężczyzn uciekło z więzienia w belgijskim Mons. Strażnicy zorientowali się, że osadzonych nie ma, dopiero podczas porannej kontroli. Nie zadziałał system alarmowy.",
+    "link": "https://wiadomosci.wp.pl/brawurowa-ucieczka-z-wiezienia-przepilowali-kraty-i-zwiazali-przescieradla-7363219420719520a",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/c440bb6e-2cb5-4147-8575-4bbf4da94cf3",
+    "source": "Wirtualna Polska",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-19T06:46:37+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Nowe ceny paliw. Za ile zatankujemy w weekend?",
+    "summary": "Ministerstwo Energii zdecydowało, że od soboty do poniedziałku za litr benzyny 95 zapłacimy maksymalnie 5,88 zł, za benzyny 98 - 6,51 zł, a diesla - 6,85 zł. W stosunku do cen obowiązujących w piątek ceny będą wyższe",
+    "link": "https://www.rmf24.pl/fakty/ekonomia/news-nowe-ceny-paliw-za-ile-zatankujemy-w-weekend,nIdn,1030947",
+    "image": "https://rmf.rmffm.pl/news/attachments/be/fc/znamy-nowe-maksymalne-ceny-paliw-zdj-636x421-befc3c39.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-18T12:15:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Czołowy strateg radzi, jak zabezpieczyć portfel przed krachem. \"Wszędzie zapalają się czerwone lampki\"",
+    "summary": "\"Inwestowanie na początku ery sztucznej inteligencji było dziecinnie proste, ale w przyszłości czeka nas znacznie trudniejsza droga\" — uważa Paul Dietrich, główny strateg Wedbush. \"Wszędzie zapalają się czerwone lampki\" — ostrzega.",
+    "link": "https://businessinsider.com.pl/gielda/czy-warto-inwestowac-w-ai-od-tego-momentu-bledy-beda-kosztowac-wiecej/xn8rhpd",
+    "image": "https://cdn.businessinsider.com.pl/1/000k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zNTczM2VkNjY5MDJiMWEyYjc3OGMxOWZjMGE5N2JmZi5qcGeSlQPNAfQAzQWMzQMfkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-19T10:10:07+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Piąte święta w cieniu wojny. \"Ludzie nocują w korytarzu, żeby były dwie ściany\"",
+    "summary": "Bywa tak, że jest 30 sekund między jednym alarmem a drugim, nierealne jest zejście do schronu za każdym razem - mówił w TVN24 BiS mieszkający w Zaporożu biskup Jan Sobiło. Opowiadał, jak wojna wpływa na życie mieszkańców tego przyfrontowego miasta.",
+    "link": "https://tvn24.pl/swiat/wojna-w-ukrainie-biskup-jan-sobilo-o-sytuacji-w-zaporozu-i-swietach-w-cieniu-nalotow-st9396288",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-zniszczenia-po-rosyjskim-ataku-na-zaporoze-17-12-ph9396303/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-19T10:09:34+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Cyberbezpieczeństwo. Ekspert o dwóch praktykach, które utrudniają atak hakerom",
+    "summary": "Musimy być świadomi, że w stu procentach bezpieczni nie będziemy nigdy - powiedział Mikołaj Rogalewicz, ekspert w zakresie cyberbezpieczeństwa, na antenie TVN24. Rogalewicz komentował ostatnie cyberataki między innymi na Orlen i Tauron. Tłumaczył też, jak w łatwy sposób zwiększyć bezpieczeństwo swoich danych.",
+    "link": "https://tvn24.pl/biznes/tech/cyberbezpieczenstwo-mikolaj-rogalewicz-o-dwoch-praktykach-ktore-utrudniaja-atak-hakerom-jak-chronic-dane-st9396449",
+    "image": "https://tvn24.pl/_e/i/biznes/najnowsze/cdn-zdjecied70bb65c12c289e00af81912997842da-cyber-atak-16-jpg-ph4225748/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-19T09:54:26+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Czy Szczodre Gody w ogóle istniały? Cała prawda o słowiańskich korzeniach Bożego Narodzenia",
+    "summary": "Podłaźniczka, diduch, kolędnicy w maskach – wiele świątecznych zwyczajów uchodzi dziś za prasłowiańskie dziedzictwo. Tyle że o wierzeniach sprzed chrztu wiemy niewiele, a większość opisów świątecznych tradycji pochodzi z XIX wieku.",
+    "link": "https://www.national-geographic.pl/historia/szczodre-gody-co-przetrwalo-z-dawnego-slowianskiego-swieta-w-naszej-wigilii/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/czy-boze-narodzenie-jest-poganskie.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-19T09:44:59+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Tak najwięksi kurierzy przygotowali się na święta. Po tym terminie prezenty nie dojdą",
+    "summary": "Grudzień to prawdziwy sprawdzian dla firm kurierskich. Przed Bożym Narodzeniem liczba przesyłek gwałtownie rośnie, a najwięksi operatorzy muszą obsłużyć nawet o połowę więcej paczek niż zwykle.",
+    "link": "https://businessinsider.com.pl/biznes/swiateczny-szczyt-w-firmach-kurierskich-sprawdz-do-kiedy-nadac-paczke/d8nzyt2",
+    "image": "https://cdn.businessinsider.com.pl/1/0DFk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yYjYzMDhlY2RkNWE3OWYzNTEwMGE1ZGJhMDM4MTE3Yy5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-19T09:43:03+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Odszkodowanie z ZUS w 2026 roku: 1781 zł za każdy procent uszczerbku. Czy wypadek przed firmą też się liczy?",
+    "summary": "Od 1 kwietnia 2026 roku jednorazowe odszkodowanie z ZUS wynosi 1781 zł za każdy procent stałego lub długotrwałego uszczerbku na zdrowiu. Świadczenie przysługuje osobom objętym ubezpieczeniem wypadkowym (w ZUS lub KRUS) po wypadku przy pracy albo chorobie zawodowej – kluczowy jest jednak trwały skutek medyczny po…",
+    "link": "https://www.gazetaprawna.pl/praca/ubezpieczenia/artykuly/11418981,odszkodowanie-z-zus-w-2026-roku-1781-zl-za-kazdy-procent-uszczerbku-czy-wypadek-przed-firma-tez-sie-liczy.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBs/L2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcz/MDg4Ni9maWxlcy9ub3dlLWt3b3R5LW9kc3prb2Rvd2FuLXphLXd5/cGFkZWstcHJ6eS1wcmFjeS0zOTA5NTc1OC5qcGciLCJ3IjozODQwfQ",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-19T09:21:08+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Higgins grał do końca. Teraz przed nim mecz wagi ciężkiej",
+    "summary": "John Higgins pokazał, że wciąż potrafi zachwycać przy snookerowym stole. 51-letni Szkot przegrywał już 3:4 z Si Jiahui, ale wygrał trzy frejmy z rzędu i awansował do półfinału Scottish Open. O miejsce w finale powalczy z aktualnym mistrzem świata Wu Yize.",
+    "link": "https://eurosport.tvn24.pl/snooker/betvictor-scottish-open/2026/john-higgins-awansowal-do-polfinalu-scottish-open.-teraz-przed-nim-mecz-wagi-ciezkiej-z-mistrzem-swiata-wu-yize_sto23366087/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9396459.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-19T08:54:49+00:00",
+    "topic": "sport"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Przebłysk Tomasiaka. Polak trzeci w kwalifikacjach w Engelbergu",
+    "summary": "Kacper Tomasiak zajął trzecie miejsce w kwalifikacjach do sobotniego i niedzielnego konkursu Pucharu Świata w skokach narciarskich w szwajcarskim Engelbergu. Wygrał Norweg Marius Lindvik. Kwalifikacje przeszło czterech z sześciu reprezentantów Polski.",
+    "link": "https://radiokrakow.pl/sport/przeblysk-tomasiaka-polak-trzeci-w-kwalifikacjach-w-engelbergu/189156",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9396067.ece/alternates/LANDSCAPE_1280",
+    "source": "Radio Kraków",
+    "also": [
+     "TVN24",
+     "TVP Info"
+    ],
+    "published": "2026-12-18T17:50:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Ostatnia osoba ranna w zamachu w Krakowie wyszła ze szpitala",
+    "summary": "Niemal sześć tygodni po zamachu na Rynku Głównym w Krakowie szpital opuściła ostatnia z 15 rannych osób. W piątek 18 grudnia ze Szpitala im. Ludwika Rydygiera wypisano kobietę – poinformował Małopolski Urząd Wojewódzki.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/ostatnia-osoba-ranna-w-zamachu-w-krakowie-wyszla-ze-szpitala/189147",
+    "image": "https://rmf.rmffm.pl/news/attachments/b5/08/rog-ul-slawkowskiej-i-rynku-glownego-w-krakowie-0na-murze-widoczne-sa-slady-po-kfot-636x421-b5083c83.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24",
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-18T13:44:40+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Kraków: prokuratura wystąpiła do Irlandii o pomoc w śledztwie w sprawie zamachu na Rynku Głównym",
+    "summary": "Prokuratura wystąpiła do Irlandii o pomoc prawną w uzyskaniu dostępu do treści z mediów społecznościowych sprawcy zamachu na Rynku Głównym w Krakowie. Część z nich została usunięta przez operatorów po zdarzeniu - przekazał w piątek prok. Eryk Stasielak.",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGl6bVF2aGFjNk9NdF8xVXNOM0tPeXRZWVdzbWFTX1F4M0xZZzBLTGxTSUYwb0NmZk1XUzVWRFFWNGwybk5oc0FpNllGcm05VjN3T0g3c05VcDI2WkpDbTRyWkt5TDBPdXU2cDkzMnRVSXVPU2VDVndnYUJJdmIxdTA0QkxEUHNHek43My1FWVZORnIwbC03UGJlS2lrcnBHUzhYTmVYTXpJV013b1Y5NUZrZ0hzb1FCaEFsRVJ3?oc=5",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/nc/ncdct72jyx78qck2szufe6iwx5rkmnaf.jpg",
+    "source": "PAP",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-18T18:11:29+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Małpia Wyspa z lotu ptaka. Tu powstaje nowy rezerwat przyrody",
+    "summary": "Otoczona wodami Jeziora Rożnowskiego, porośnięta lasem i będąca ostoją wielu gatunków ptaków. Małpia Wyspa w Gródku nad Dunajcem zostanie objęta szczególną ochroną jako rezerwat przyrody „Wyspa Grodzisko”. To właśnie tutaj swoje siedliska ma m.in. ślepowron.",
+    "link": "https://radiokrakow.pl/galerie/malpia-wyspa-z-lotu-ptaka-tu-powstaje-nowy-rezerwat-przyrody/189129",
+    "image": "https://rmf.rmffm.pl/news/attachments/a9/f9/jezioro-roznowskie-i-malpia-wyspa-widziane-z-lotu-ptaka-636x421-a9f9078b.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-18T09:23:00+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Blisko tysiąc osób na Wigilii dla Samotnych. W hali Wisły nie zabrakło wzruszeń",
+    "summary": "Hala Wisły wypełniła się gośćmi, którzy w przedświąteczny wieczór chcieli spotkać się z innymi, porozmawiać i poczuć atmosferę świąt. W Krakowie odbyła się druga Wigilia dla Samotnych.",
+    "link": "https://lovekrakow.pl/blisko-tysiac-osob-na-wigilii-dla-samotnych-w-hali-wisly-nie-zabraklo-wzruszen",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/83d869cb0455ef2fb842a62b1f5cfa2c.jpeg.webp?itok=lUEh6TXA",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-19T10:15:01+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "„Życzę Krakowowi powrotu do normalności”. Jakub Kosek o trudnym roku i przyszłości miasta",
+    "summary": "Polityczne zamieszanie, zmiana prezydenta, spór o metro i zapowiadane oszczędności. Przewodniczący Rady Miasta podsumowuje 2026 rok i mówi, czego oczekuje od nowej władzy.",
+    "link": "https://lovekrakow.pl/zycze-krakowowi-powrotu-do-normalnosci-jakub-kosek-o-trudnym-roku-i-przyszlosci-miasta",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/eb472cd35d9cb0720c2e887e08446efa.jpg.webp?itok=LbZIb72a",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-19T09:25:01+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Niebezpieczne porywy wiatru w Małopolsce. 55 interwencji strażaków",
+    "summary": "Silny wiatr daje się we znaki mieszkańcom Małopolski. Strażacy odnotowali już 55 zgłoszeń związanych z pogodą. W Palczy drzewo spadło na samochód, w którym uwięziona została 54-letnia kobieta.",
+    "link": "https://lovekrakow.pl/niebezpieczne-porywy-wiatru-w-malopolsce-55-interwencji-strazakow",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/31a6b44af9ebcf8fa5481f4d4fdf7bdb.jpg.webp?itok=zkXPY9jp",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-19T08:36:22+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Pracownica restauracji oblana kwasem masłowym. Sprawcy szuka policja, właściciel oferuje nagrodę",
+    "summary": "W restauracji przy ulicy Krakowskiej w Krakowie zamaskowany mężczyzna rozlał kwas masłowy. Wylał też kwas na twarz pracownicy lokalu. Nie był to pierwszy atak. Sprawcy szuka policja, a właściciel oferuje nagrodę.",
+    "link": "https://tvn24.pl/krakow/krakow-pracownica-oblana-kwasem-wlasciciel-pizzerii-oferuje-50-tysiecy-zlotych-nagrody-st9395337",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-interwencja-strazakow-w-restauracji-w-ktorej-rozlano-kwas-maslowy-ph9395305/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-19T08:06:43+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Atak kwasem masłowym w pizzerii. Właściciel wyznaczył nagrodę",
+    "summary": "We wtorek w krakowskiej pizzerii przy ulicy Krakowskiej zamaskowany napastnik oblał twarz pracownicy kwasem masłowym. Kobieta otrzymała pomoc medyczną i nie wymagała hospitalizacji. Policja szuka sprawcy, a właściciel lokalu zaoferował 50 tysięcy złotych nagrody za informacje, które pomogą w jego ujęciu.",
+    "link": "https://wiadomosci.wp.pl/atak-kwasem-maslowym-w-pizzerii-wlasciciel-wyznaczyl-nagrode-7363258823317920a",
+    "image": "https://i.wpimg.pl/308x/filerepo.grupawp.pl/api/v1/display/embed/660fff05-08a0-4a9a-9b55-110c369eb305",
+    "source": "Wirtualna Polska",
+    "also": [],
+    "published": "2026-12-19T09:09:58+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Kartki bożonarodzeniowe 2026 do pobrania za darmo. Piękne kartki świąteczne z życzeniami do wysłania SMS, mail, Facebook",
+    "summary": "Kartki bożonarodzeniowe wysyłane online to popularna forma składania życzeń bliskim, z którymi nie możemy spotkać się osobiście. Nie masz pomysłu na życzenia świąteczne? U nas znajdziesz piękne kartki świąteczne z życzeniami, gotowe do wysłania najbliższym.",
+    "link": "https://gazetakrakowska.pl/kartki-bozonarodzeniowe-2026-do-pobrania-za-darmo-piekne-kartki-swiateczne-z-zyczeniami-do-wyslania-sms-mail-facebook/ar/c15-15342400",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/97/89/5fd4b2006aca4_o,size,640x400,q,71,h,35784b.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-18T14:40:55+00:00",
+    "topic": "społeczeństwo"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "New York’s Guggenheim Museum lays off 36 employees",
+    "summary": "The cuts, affecting 14% of the museum’s staff in New York, come one week after the opening of the $1bn Guggenheim Abu Dhabi",
+    "link": "https://www.theartnewspaper.com/2026/12/18/guggenheim-museum-layoffs-new-york-city-36-employees",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/cf644930a74a76dbfc7c2ddf9b561f2e5c919398-2000x1500.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [
+     "ARTnews",
+     "Artnet News",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-18T21:41:43+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Nagradzana reżyserka Marta Meszaros zmarła w wieku 95 lat",
+    "summary": "Węgierska reżyserka Marta Meszaros zmarła w piątek. Od lat związana była Polską. Jej filmy pokazywano i nagradzano na najważniejszych światowych festiwalach. „Adopcja” z 1975 r. została uhonorowana Złotym Niedźwiedziem w Berlinie. Meszaros znana była również jako autorka opowieści o kobietach",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZEtuVVZWZWpSM0dkc0tUdHpvUExOMW9SV3pRMkJSOGI2U1lNem1LcnJnbi03RzVIejlPTEc4OC1JbU9La0tfNmktYTZBZWhSLVNHRTNyQlBlOWJRVXhZS3lIdTNGU1JHVldmUUFIYXQ1NXMzR3NGeDZ3Wko4MFh6QkpuQUZSdmZCNUlsZDk5V0RFdw?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/Meszaros.jpg?h=961687ad&itok=qSPOk09V",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-18T21:51:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Odnowiono zabytkowy most przy Nowej Bramie Lubelskiej w Zamościu",
+    "summary": "Zakończył się remont drewnianego mostu przy Nowej Bramie Lubelskiej w Zamościu (Lubelskie). Inwestycja obejmowała wzmocnienie murowanych części i wymianę drewnianej konstrukcji. Obiekt jest już dostępny dla mieszkańców.",
+    "link": "https://dzieje.pl/wiadomosci/odnowiono-zabytkowy-most-przy-nowej-bramie-lubelskiej-w-zamosciu",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/most_zamosc.jpg?h=05802858&itok=kp313KPA",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-19T07:43:16+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Jean Paul Riopelle, « peintre des émotions, du geste et de l’action » mis à l’honneur dans un pavillon permanent à Québec",
+    "summary": "Le Musée national des beaux-arts du Québec a réuni dans un nouvel espace la plus grande collection publique d’œuvres de celui qu’André Breton surnommait le « trappeur supérieur ».",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/19/jean-paul-riopelle-peintre-des-emotions-du-geste-et-de-l-action-mis-a-l-honneur-dans-un-pavillon-permanent-a-quebec_6823387_3246.html",
+    "image": "https://img.lemde.fr/2026/12/17/428/0/4000/2000/644/322/60/0/d0fa47b_upload-1-nvfh8aekhr1k-2026-10-16-lh-025.jpg",
+    "source": "Le Monde",
+    "also": [],
+    "published": "2026-12-19T06:30:07+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
+    "summary": "The third helping of sandy sci-fi from Denis Villeneuve lands in cinemas, while the Cole Porter musical brings a breath of sea air to Reading Dune: Part Three Out now Timothée Chalamet’s Paul Atreides is now an all-powerful emperor, and matters are coming to a head in the third instalment of Denis Villeneuve’s…",
+    "link": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
+    "image": "https://i.guim.co.uk/img/media/e97069abe41564d54ceec8e3f6f992d8a7c5fc01/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fb2a1732bbce8c72f1ae3a2d257045ec",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-19T06:00:32+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+    "summary": "Emma Fraley, dressed as Lady Jessica from Frank Herbert’s “Dune” novels, traveled from Boston to the AMC Lincoln Square.",
+    "link": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-19T10:02:02+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "W Cassino, u podnóża wzgórza, znaleziono niewybuch - będzie ewakuacja tysięcy ludzi",
+    "summary": "W mieście Cassino na południu Włoch, u podnóża Monte Cassino, znaleziony został niewybuch - bomba lotnicza z alianckiego bombardowania podczas drugiej wojny światowej- podała Ansa. Lokalne władze przygotowują operację usunięcia niewybuchu, która będzie wymagać ewakuacji tysięcy mieszkańców.",
+    "link": "https://dzieje.pl/wiadomosci/w-cassino-u-podnoza-wzgorza-znaleziono-niewybuch-bedzie-ewakuacja-tysiecy-ludzi",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20260518_1YQ.jpg?itok=rvwj2IWF",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-19T09:39:35+00:00",
+    "topic": "teatr"
+   },
+   {
+    "title": "Beheaded statue of King George V restored in Melbourne",
+    "summary": "Leslie Bowles’s statue of the monarch had its head cut off during a spate of attacks on monuments to colonial figures in 2024",
+    "link": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,0,2000,3318&w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-19T01:30:09+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "The week around the world in 20 pictures",
+    "summary": "Parkour in Gaza, the G20, Joshua defeats Fury, and a symbolic Christmas tree in Kyiv – the past seven days as captured by the world’s leading photojournalists",
+    "link": "https://www.theguardian.com/artanddesign/gallery/2026/dec/18/the-week-around-the-world-in-20-pictures",
+    "image": "https://i.guim.co.uk/img/media/52cab6b29e972c581a82942b8b6f4c3844444a74/528_0_4634_3708/master/4634.jpg?width=140&quality=85&auto=format&fit=max&s=e16b408e8e384362973f5e3318e8fe51",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-18T18:18:57+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+    "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a8c8/live/f72c0590-4f63-11f1-b55d-0f258dce1735.png",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-19T00:27:37+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Ławeczka F. Nowowiejskiego w 150. urodziny kompozytora rodem z Warmii",
+    "summary": "Ławeczka Feliksa Nowowiejskiego, kompozytora i dyrygenta urodzonego na Warmii stanie w Olsztynie. Rzeźba upamiętni urodzonego w 1877 roku w podolsztyńskim Barczewie twórcę Roty, opery Legenda Bałtyku i oratorium Quo vadis.",
+    "link": "https://dzieje.pl/wiadomosci/laweczka-f-nowowiejskiego-w-150-urodziny-kompozytora-rodem-z-warmii",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/feliks-z-lawka-i-tablica-prostokat.jpg?itok=YP-vgfAh",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-19T07:24:04+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Najgorsza część \"Diuny\"? Myślę, że reżyser zrobił to specjalnie",
+    "summary": "Kiedy myślę o trzeciej części \"Diuny\", natarczywie przypomina mi się słynny cytat z \"Mrocznego Rycerza\": \"Można umrzeć jako bohater lub żyć i stać się złoczyńcą\". Teoretycznie dokładnie taki los spotkał głównego bohatera tego filmu. Praktycznie jednak reżyser nie na tym przesłaniu się skupił.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,33184398,najgorsza-czesc-diuny-mysle-ze-rezyser-zrobil-to-specjalnie.html",
+    "image": "https://bi.im-g.pl/im/97/a5/1f/z33184407IHG,-Diuna-3-.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-19T06:31:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Dziennikarze Onetu polecają książki (nie tylko) pod choinkę. Są polityka, AI i biografie",
+    "summary": "Książka to najlepszy prezent. Zwłaszcza dobra. Ale co właściwie sprawia, że książka jest dobra? Czasem wystarczy, że pozwala nam na kilka godzin przenieść się do innego świata. Niekoniecznie fikcyjnego. Równie fascynujące bywają przecież opowieści o tym, co nas otacza, ale czego nie do końca rozumiemy.",
+    "link": "https://kultura.onet.pl/ksiazki/dziennikarze-onetu-i-nie-tylko-polecaja-ksiazki-pod-choinke-nie-tylko-bestsellery/kqp2g6v",
+    "image": "https://cdn.kultura.onet.pl/1/Z7jk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xOTg4YWU5NjUzZTY2Njg4NDMzNDZkOWU4NDM2M2E2Yi5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-19T07:30:00+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "\"Lalka\" już w streamingu. Film zobaczymy online, ale za dodatkową opłatą",
+    "summary": "\"Lalka\" w reżyserii Macieja Kawalskiego trafiła do Wypożyczalni Playera niespełna trzy miesiące po premierze kinowej. Film można obejrzeć za jednorazową opłatą 49,99 zł w modelu TVOD. Dodatkowo muszą więc zapłacić także osoby, które korzystają już z płatnych pakietów serwisu.",
+    "link": "https://kultura.onet.pl/film/wiadomosci/lalka-juz-w-streamingu-film-zobaczymy-online-ale-za-dodatkowa-oplata/yqf96j5",
+    "image": "https://cdn.kultura.onet.pl/1/iVck9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zOWM0Mzk5NWNiZTE2MmMzMWUxYTY4ZGUyNGY0ZTQxNy5qcGeSlQMAZc0MqM0HHpMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-19T07:11:43+00:00",
+    "topic": "film"
+   }
+  ]
+ }
+}
