@@ -1,0 +1,715 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T11:21+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+    "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+    "image": "https://s.france24.com/media/display/75f5112c-fc53-11f1-a085-216aed18483f/w:1024/p:16x9/EN-20261220-081056-081223-CS.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "France 24"
+    ],
+    "published": "2026-12-19T13:12:12+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+    "summary": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+    "image": "https://s.france24.com/media/display/30c724dc-fc53-11f1-8999-b345180e84f4/w:1024/p:16x9/EN-20261220-080831-081035-CS.jpg",
+    "source": "Associated Press",
+    "also": [
+     "France 24"
+    ],
+    "published": "2026-12-20T05:11:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Serbia seeks international help to investigate blasts at an explosives factory",
+    "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News"
+    ],
+    "published": "2026-12-19T19:04:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press"
+    ],
+    "published": "2026-12-19T15:59:59+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Wywiad Tomasza Siemoniaka w \"NYT\"",
+    "summary": "Wszystkie te działania są podejmowane pod wpływem Rosji - przekazał minister koordynator służb specjalnych Tomasz Siemoniak w wywiadzie dla \"New York Times\", pytany o napisy na pomnikach w kilku polskich miastach. Jak podkreślił, celem podobnych incydentów jest wbicie klina pomiędzy Ukrainę a Polskę.",
+    "link": "https://tvn24.pl/swiat/wywiad-tomasza-siemoniaka-w-nyt-minister-o-aktach-sabotazu-rosji-niekonczaca-sie-historia-st9397232",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-895837-tomasz-siemoniak-ph9003512/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Business Insider Polska"
+    ],
+    "published": "2026-12-20T05:59:58+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+    "summary": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not the sleigh.",
+    "link": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+    "image": "https://i.guim.co.uk/img/media/2a8b1960f19bced167b87df89d8274a24de2afb8/1025_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=295c239a747a1862a6e716446f56345c",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-20T10:00:03+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+    "summary": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afoot Tom Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other occasions he doesn’t.",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+    "image": "https://i.guim.co.uk/img/media/4677f07b7d2142f63297aa80be64a50e0ff8ea70/613_0_4118_3295/master/4118.jpg?width=140&quality=85&auto=format&fit=max&s=823b51dd9ee2e12979eeeda2bab6ba2d",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-20T07:00:03+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "‘Dictators are working better and better together’: Belarusian activist Ales Bialiatski on fight for democracy in Europe",
+    "summary": "Nobel peace prize winner says this is ‘the last flare-up of the post-Soviet past’ but he remains clear about the threat to freedom these regimes pose After 1,613 days in a Belarusian prison camp, the human rights activist Ales Bialiatski did not believe he was about to be freed.",
+    "link": "https://www.theguardian.com/world/2026/dec/20/belarusian-activist-ales-bialiatski-fight-democracy-europe",
+    "image": "https://i.guim.co.uk/img/media/a90f8ff88a9452d7bc05235ccd999010c2b54e5b/805_501_4041_3232/master/4041.jpg?width=140&quality=85&auto=format&fit=max&s=94e02ecc40a2128ebc084b2d9cc263cd",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-20T05:00:57+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes",
+    "summary": "Researchers set up boxes filled with mosquitoes at the Lowlands Festival in the Netherlands, where attendees lined up at a special science section to tempt the mosquitoes to bite them.",
+    "link": "https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/science/20sci-mosquito-party/20sci-mosquito-party-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-20T10:01:38+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Trzęsienie ziemi w Turcji. Pięć osób rannych, kilkaset wstrząsów wtórnych",
+    "summary": "W nocy z soboty na niedzielę wschodnią Turcję nawiedziło trzęsienie ziemi o magnitudzie 5,8. Pięć osób zostało rannych, a okolicę nawiedziło ponad 200 wstrząsów wtórnych.",
+    "link": "https://tvn24.pl/tvnmeteo/swiat/trzesienie-ziemi-w-turcji-piec-osob-rannych-kilkaset-wstrzasow-wtornych-st9397347",
+    "image": "https://tvn24.pl/_e/i/tvnmeteo/najnowsze/cdn-zdjecie-lokalizacja-nocnego-trzesienia-ziemi-ph9397346/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-20T09:51:35+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Katastrofalny błąd. \"Trudno stwierdzić, co próbował zrobić\"",
+    "summary": "Kibicom Premier League aż trudno w to uwierzyć. W tym sezonie w angielskiej lidze nie ma bramkarza, który popełniłby więcej błędów kosztujących gole niż Gianluigi Donnarumma. Kolejny popis niefrasobliwości Włoch zaprezentował podczas sobotniego meczu Manchesteru City z Hull, wygranego przez gospodarzy 2:1.",
+    "link": "https://eurosport.tvn24.pl/pilka-nozna/premier-league/2026-2027/gianluigi-donnarumma-z-koszmarnym-bledem-w-meczu-manchester-city-hull-city-w-16.-kolejce-premier-league.-glos-zabral-enzo-maresca_sto23366372/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9397328.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-20T08:00:41+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
+    "summary": "Der Krieg der Zukunft wird nicht nur mit Panzern, sondern mit Algorithmen gewonnen. Während die politische Zeitenwende in aller Munde ist, vollzieht sich auf dem digitalen Gefechtsfeld längst eine technologische Revolution.",
+    "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/10/21/CMS-RixaSU.png",
+    "source": "Politico Europe",
+    "also": [],
+    "published": "2026-12-20T08:42:35+00:00",
+    "topic": "technologie"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "US strike on alleged drug boat in Caribbean kills four",
+    "summary": "The two attacks are the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says it killed four people in a lethal strike on a small boat in the Caribbean Sea on Saturday, while a separate attack on a vessel in the eastern Pacific Ocean left three survivors.",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5Vbko1LVJnRXhmUU5ORjVRblVLMzdtYS12QnVkYjZ3MktHcUEtT09Rc09hZHRRdG03YW5fNTVkZkNKY3dUTEFfR2ROWm10XzlWZzAtdHBWVkU1WnJteC1QeXdSNGZiMU1veEgyaVVxbGJ5NWhJSnBWZDZfc0FTWWllNW9vcnEwdlZGWHBWVkhwNWk1?oc=5",
+    "image": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=2669cc66ce74f0c810fcbe99fa8ae67e",
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Associated Press",
+     "The Guardian"
+    ],
+    "published": "2026-12-20T03:17:16+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+    "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "BBC News",
+     "Financial Times"
+    ],
+    "published": "2026-12-19T17:36:53+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Thousands rally in Tel Aviv against Israel’s new government",
+    "summary": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0VCZWwtTzhmU1VDT2FZM1ZZRmFGOENUc1lmTGY2MjF6SlYtY1RZZ2h6THpaY29zUWNiRjZJMlZLT3hReFB2ZWdENlVIVU1PMXNfaEJlU0htcWxVZ2NsSFZBSnVoVU5YTDZ4MHZ2Qk4yM0R0OXctZTRaY1hpNEFoVEx0c1d0bTRaWDhyZ1lkMnNKTUg5SUJ6a3JDcDg4WXpTa3MzaGpuVUphbUtlWUYtVHBXbG1fSkE?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg",
+    "source": "Associated Press",
+    "also": [
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-20T05:11:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+    "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+    "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
+    "source": "Reuters",
+    "also": [
+     "Euronews",
+     "The Guardian"
+    ],
+    "published": "2026-12-19T15:53:20+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Dozens injured in Israel as anti-government protests turn violent",
+    "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+    "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+    "image": null,
+    "source": "Financial Times",
+    "also": [
+     "Al Jazeera",
+     "Euronews"
+    ],
+    "published": "2026-12-20T08:41:59+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Melania Trump nie wytrzymała. „Wykorzystujesz mnie”",
+    "summary": "Melania Trump chce przeprosin od ustępującego republikańskiego kongresmena Thomasa Massiego. Polityk sugerował, że prezydent USA zawetował ustawę o ujawnieniu akt związanych z Jeffreyem Epsteinem ze względu na możliwe powiązania z nimi pierwszej damy.",
+    "link": "https://www.rmf24.pl/fakty/polityka/news-melania-trump-nie-wytrzymala-wykorzystujesz-mnie,nIdn,1031094",
+    "image": "https://rmf.rmffm.pl/news/attachments/c8/b4/melania-trump-zdj-636x421-c8b40dd9.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-20T06:06:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "J.D. Vance wygwizdany na zjeździe konserwatystów. Interweniowała ochrona",
+    "summary": "Wiceprezydent USA J.D. Vance został wielokrotnie wygwizdany podczas zjazdu młodych konserwatystów w Phoenix. Ochrona miała wyprowadzić z sali około 150 protestujących, którzy przerywali jego przemówienie.",
+    "link": "https://www.polsatnews.pl/wiadomosc/2026-12-20/j-d-vance-wygwizdany-na-zjezdzie-konserwatystow-interweniowala-ochrona/",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/vy/vyk3r3sxgovhvksgy9hpa24vszv1qn2s.jpg",
+    "source": "Polsat News",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-20T05:30:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+    "summary": "Split outcomes on two national security and defense matters highlighted how Democrats were using their leverage in their final weeks as the minority party in Congress.",
+    "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-20T10:05:08+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+    "summary": "The Nepali Army was on the front line of search-and-rescue operations after a flood washed away riverside villages in Nepal.",
+    "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-20T10:00:16+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+    "summary": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+    "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/97e3/live/29fb0550-fa15-11f1-837e-c9a263082d10.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-20T09:23:15+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Ancient woodland purchase expands nature reserve",
+    "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-20T07:05:49+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-19T23:05:29+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "Prawdziwy szok przeżywają teraz ci, którym rachunek wystawiają kancelarie notarialne. Nie wszyscy wiedzą, że od listopada zaczęły obowiązywać nowe stawki taksy notarialnej. Podwyżki objęły zarówno proste czynności, takie jak sporządzenie testamentu czy pełnomocnictwa, jak i bardziej skomplikowane sprawy związane z…",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/bf/c3/Zrzut ekranu 2026-12-19 105433-b93b50fb-636x421-bfc39067.jpg",
+    "source": "PAP",
+    "also": [
+     "Dziennik Gazeta Prawna",
+     "National Geographic Polska",
+     "Onet Kultura",
+     "Polsat News"
+    ],
+    "published": "2026-12-19T19:36:44+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Halny w Tatrach nie odpuszcza. TPN ostrzega turystów",
+    "summary": "Już trzeci dzień z rzędu w Tatrach szaleje halny. W niedzielę rano na Kasprowym Wierchu wiatr osiągał w porywach 112 km/h. Na niektórych szlakach leżą już powalone drzewa. Tatrzański Park Narodowy odradza wyjścia w góry.",
+    "link": "https://www.rmf24.pl/regiony/zakopane/news-halny-w-tatrach-nie-odpuszcza-tpn-ostrzega-turystow,nIdn,1031105",
+    "image": "https://rmf.rmffm.pl/news/attachments/c5/e0/charakterystyczny-wal-nad-giewontem-powstajacy-podczas-wiatru-halnego-636x421-c5e0b7a0.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVP Info",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-20T08:52:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Tag: technika",
+    "summary": "Ministerstwo Infrastruktury chce wprowadzić obowiązek fotografowania pojazdów podczas przeglądów. Zgodnie z propozycją każdy diagnosta musiałby wykonać cztery zdjęcia, które zostaną zapisane w specjalnym systemie. Ma to ukrócić m.in. tzw. proceder włoski.",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yZnM4QW14a2xxaElndFMySHpHMjF4Qk9OS3hucjFBZnBGaW5USmt6MG1ILXBPVmZGc3BPNmVwcml6LWhGVGZBaHd6RXV4SHNT?oc=5",
+    "image": "https://cdn.businessinsider.com.pl/1/mHYk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kMTU0NTZiOTIyMDg4ODQ2N2M1M2ViZDY4ZWEzN2U3ZS5wbmeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "PAP",
+    "also": [
+     "Business Insider Polska"
+    ],
+    "published": "2026-12-20T00:53:54+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Ostatnia niedziela handlowa w cieniu protestu. Pracownicy supermarketów mówią „dosyć”",
+    "summary": "W niedzielę 20 grudnia przypada ostatnia niedziela handlowa w 2026 roku. Również dzisiaj rozpoczyna się czterodniowa akcja protestacyjna Czarny Tydzień w Handlu. Pracownicy sklepów chcą zwrócić uwagę klientów na złe warunki pracy w marketach.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-ostatnia-niedziela-handlowa-w-cieniu-protestu-pracownicy-sup,nIdn,1031101",
+    "image": "https://rmf.rmffm.pl/news/attachments/d0/d1/zdj-636x421-d0d18f81.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-20T07:58:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Tragedia reprezentantki Polski. Piękny gest klubu",
+    "summary": "Magdalena Stysiak przeżywa trudne chwile. Jak poinformował jej brazylijski klub Osasco Sao Cristovao Saude, zmarł ojciec czołowej atakującej reprezentacji Polski. Siatkarkę wsparły koleżanki z zespołu, decydując się na piękny gest.",
+    "link": "https://eurosport.tvn24.pl/siatkowka/nie-zyje-ojciec-reprezentantki-polski-magdaleny-stysiak.-brazylijski-klub-zdecydowal-sie-na-piekny-gest-wobec-siatkarki_sto23366390/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9397488.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-20T10:06:42+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "AI będzie mogła złamać obecne zabezpieczenia banków. Wiceprezes HP: to kwestia czasu",
+    "summary": "— Cała branża wie, że te algorytmy kryptograficzne nie przetrwają próby czasu. To jest kwestia czasu — mówi James Wright, wiceprezes HP ds. rozwiązań bezpieczeństwa systemów osobistych w rozmowie z Business Insiderem na temat ryzyka złamania przez sztuczną inteligencję zabezpieczeń używanych m.in. w bankach.",
+    "link": "https://businessinsider.com.pl/technologie/nowe-technologie/ai-bedzie-mogla-zlamac-szyfry-bankow-wiceprezes-hp-to-kwestia-czasu/zygvsdk",
+    "image": "https://cdn.businessinsider.com.pl/1/Trgk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zMDExMjFlNjFkNTg2NzAxYTZhZmIyNzY4MWY5MTY1OC5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-20T09:57:11+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Mniej niż 1 proc. dorosłych spełnia podstawowe zalecenie diety. A wystarczyłoby duże jabłko i banan dziennie",
+    "summary": "Jedzenie owoców to najprostsza rada dietetyczna świata. Mimo to ogromna analiza pokazuje, że prawie nikt jej nie przestrzega – i słono za to płacimy.",
+    "link": "https://www.national-geographic.pl/nauka/204-kraje-ponad-30-lat-danych-i-problem-wiekszy-niz-nadmiar-soli-mniej-niz-1-doroslych-zjada-tyle-owocow-ile-trzeba/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/204-kraje-ponad-30-lat-danych-i-problem-wiekszy-niz-nadmiar-soli-mniej-niz-1-doroslych-zjada-tyle-owocow-ile-trzeba.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-20T09:43:54+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Straciłeś pracę po 55. lub 60. roku życia? ZUS wypłaci 1993,76 zł miesięcznie",
+    "summary": "Straciłeś pracę na kilka lat przed emeryturą i obawiasz się, że w wieku 55 lub 60 lat trudno będzie o nowy etat? Nie musisz zostawać bez środków do życia. Osobom zwolnionym nie z własnej winy ZUS wypłaca świadczenie przedemerytalne – po waloryzacji w 2026 roku to 1993,76 zł brutto miesięcznie.",
+    "link": "https://www.gazetaprawna.pl/praca/emerytury-i-renty/artykuly/11420381,straciles-prace-po-55-lub-60-roku-zycia-zus-wyplaci-199376-zl-miesiecznie.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBs/L2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzQw/NTc1NS9maWxlcy9zZW5pb3JrYS1rb21wdXRlci1zd2lhZGN6ZW5p/ZS1wcnplZGVtZXJ5dGFsbmUtMzg2MjQ2MDYuanBnIiwidyI6Mzg0MH0",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-20T09:42:04+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Od 1 stycznia zmiany w sanatoriach. NFZ likwiduje bonus wart 118 mln zł. Co z kuracjuszami?",
+    "summary": "Od 1 stycznia 2027 r. sanatoria zyskają większą swobodę w organizowaniu leczenia, a NFZ zlikwiduje 5-procentowy bonus finansowy dla placówek. W budżecie Funduszu ma dzięki temu pozostać około 118 mln zł. Co te zmiany oznaczają dla kuracjuszy?",
+    "link": "https://www.gazetaprawna.pl/biznes/zdrowie/artykuly/11420487,jedziesz-do-sanatorium-w-2027-roku-nfz-zmienia-zasady-leczenia-od-1-stycznia.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLn/BsL2RncHN0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAw/NzczNDMyNy9maWxlcy9zYW5hdG9yaXVtLXJlaGFiaWxpdGFjam/EtZml6am90ZXJhcGlhLTM5MzY0MDg0LmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-20T09:26:38+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Pechowe St. Moritz. Gąsienica-Daniel ma czego żałować",
+    "summary": "Pogoda storpedowała niedzielny gigant alpejskiego Pucharu Świata kobiet w St. Moritz. Obfite opady śniegi i porywisty wiatr uniemożliwiły rozegranie zawodów.",
+    "link": "https://eurosport.tvn24.pl/narciarstwo-alpejskie/st.-moritz/2026/narciarstwo-alpejskie-st.-moritz-2026.-odwolano-niedzielny-slalom-gigant-pucharu-swiata-kobiet_sto23366383/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9397369.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-20T08:59:28+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Masz 10 tys. zł oszczędności? Ekspert podpowiada, jak je mądrze zainwestować",
+    "summary": "10 tys. zł na koncie. Dla jednych to pierwsze oszczędności, dla innych kapitał, który od dawna czeka na dobry pomysł. Zanim wybierzesz, w co ulokować pieniądze, odpowiedz sobie na kilka ważniejszych pytań. Ekspert Michał Trojanowski, dyrektor ds.",
+    "link": "https://businessinsider.com.pl/poradnik-finansowy/oszczedzanie/masz-wolne-10-tys-zl-ekspert-podpowiada-jak-najlepiej-je-zainwestowac/h9g0klk",
+    "image": "https://cdn.businessinsider.com.pl/1/FCyk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80Yjg4M2Y4MTUyYWVjYzczOWMwNTdmOGJkN2RlMWEzMi5qcGeSlQMAec0PMM0Ii5MFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-20T08:50:23+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Za te leki przeciwbólowe pacjenci dopłacą więcej. Nowe stawki od 1 stycznia 2027 r.",
+    "summary": "Zamiast 3,20 zł przy aptecznej kasie trzeba będzie zostawić nawet 32,36 zł. Ministerstwo Zdrowia opublikowało nową listę refundacyjną, a wraz z nią wyższe dopłaty do części silnych leków przeciwbólowych. Podwyżki sięgają ponad 900 proc., jednak nie wszyscy chorzy odczują je w swoich portfelach.",
+    "link": "https://www.gazetaprawna.pl/biznes/zdrowie/artykuly/11420481,za-te-leki-przeciwbolowe-pacjenci-zaplaca-wiecej-od-stycznia-2027.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGlj/LmluY2RuLnBsL2RncHN0YXRpYy9kb2N1bWVudHMv/Rk9CMDAwMDAwMDAwMDAwNzcxMDM4Ny9maWxlcy9s/ZWstZ2lmLTM5MzI2NjUzLmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-20T08:36:34+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Mateusz Morawiecki o partii Grzegorza Brauna: reprezentuje pewną wrażliwość społeczną",
+    "summary": "Partia Grzegorza Brauna reprezentuje pewną wrażliwość społeczną, ale przestrzegam przed tą bardzo niszczącą propagandą, którą rozpowszechnia - mówił były premier i lider Rozwoju Plus Mateusz Morawiecki. Zaznaczył, że \"nie wyobraża sobie współpracy z kimś takim\".",
+    "link": "https://tvn24.pl/polska/mateusz-morawiecki-przestrzegl-przed-propaganda-konfederacji-korony-polskiej-grzegorza-brauna-i-wykluczyl-wspolprace-st9397260",
+    "image": "https://tvn24.pl/_e/i/tvnwarszawa/najnowsze/cdn-zdjecie-1968631-ruszyl-proces-grzegorza-brauna-ph8790491/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-20T08:34:28+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Słońce wcale nie wschodzi zawsze najpierw na wschodzie. Mapy pokazują, gdzie w Polsce naprawdę zaczyna się dzień",
+    "summary": "Gdyby wskazać miejsce, w którym Polska jako pierwsza wita nowy dzień, odpowiedź zależałaby od daty, ponieważ wraz ze zmianą pór roku inaczej układa się granica między oświetloną i pogrążoną w ciemności częścią kraju.",
+    "link": "https://www.national-geographic.pl/przyroda/to-nie-zawsze-najbardziej-wysuniety-na-wschod-punkt-polski-miejsce-pierwszego-wschodu-slonca-sie-zmienia/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/58/wschod-slonca-polska-czas.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-20T08:15:45+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Zmarła Marta Meszaros, węgierska reżyserka od lat związana była z Polską i Krakowem",
+    "summary": "Węgierska reżyserka Marta Meszaros zmarła w piątek. Od lat związana była Polską. Jej filmy pokazywano i nagradzano na najważniejszych światowych festiwalach. „Adopcja” z 1975 r. została uhonorowana Złotym Niedźwiedziem w Berlinie. Meszaros znana była również jako autorka opowieści o kobietach.",
+    "link": "https://radiokrakow.pl/kultura/zmarla-marta-meszaros-wegierska-rezyserka-od-lat-zwiazana-byla-z-polska-i-krakowem/189193",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/Meszaros.jpg?h=961687ad&itok=qSPOk09V",
+    "source": "Radio Kraków",
+    "also": [
+     "Dzieje.pl",
+     "PAP"
+    ],
+    "published": "2026-12-19T17:54:01+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Bohaterscy policjanci z Krakowa przesłuchani. Nowe informacje po zamachu",
+    "summary": "Prokuratura przeanalizuje informacje od Artura Morańskiego i Jakuba Kulika, policjantów, którzy przed miesiącem pomogli zatrzymać zamachowca w Krakowie. - Złożyli bardzo obszerne zeznania - przekazał radiu Eska prokurator Eryk Stasielak, ujawniając nowe ustalenia.",
+    "link": "https://wydarzenia.interia.pl/krakow/news-bohaterscy-policjanci-z-krakowa-przesluchani-nowe-informacje,nId,23590676",
+    "image": "https://i.iplsc.com/-/000NNPJ4DSUX5W3R-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News",
+     "TVP Info"
+    ],
+    "published": "2026-12-19T14:50:32+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "„Daliście milionom ludzi nadzieję”. Uroczysty wieczór w Krakowie [NASZE WIDEO]",
+    "summary": "Bohaterscy policjanci, którzy doprowadzili do unieszkodliwienia zamachowca z krakowskiego rynku, pojawili się na wieczorze kolęd Jest nas więcej zorganizowanym celem upamiętnienia ofiar tragicznych zdarzeń z 7 listopada. Na uroczystości obecny jest również Donald Tusk, który zwrócił się do funkcjonariuszy.",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkh4MlRVMkk5OG1RSV8ySm1oZjFxVHQ5S1V2QWdtMzFHNk1CUTZfSFd3eTlfdUprbm8tVnkzU2x3VF9HUm0zeEJ0RnM4TVU4WDhaM1lzUG9lZHhvb192ci1RckxOZjBQS0IwUWd1Uk5ld1VUV3lrZlBrbWQ5NWNZOXRYMHhKeXdVcE04TTF6VWFYWW9uN0Yw?oc=5",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/pm/pmhr3n435tn8qmzxguttrwsxzg8s9o3n.jpg",
+    "source": "PAP",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-19T16:06:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Kraków/ Policjanci Jakub Kulik i Artur Morański, premier Donald Tusk na wieczorze upamiętniającym ofiary zamachu",
+    "summary": "Po raz pierwszy od zamachu z 7 listopada policjanci Jakub Kulik i Artur Morański pojawili się razem publicznie. Funkcjonariusze, którzy obezwładnili zamachowca i sami zostali ciężko ranni, wzięli udział wraz z żonami w Wieczorze Kolęd „Jest nas więcej”, zorganizowanym przez Stowarzyszenie SIEMACHA.",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa3lfckFhd1czQmstU0JTSW1YV3hXbHJpNzZBSDJydjZtQlBuOXJVTkF3dkE1ZlpRNDhUOXc5bWhkbEkxbThkTXBlVk1haGYtTm80V29EaDRia3VxVnlXUS1WcUttTXA0TjlaVWdJbUpsZGZBUzBvRGlmYjZqRE81UjRxLWpyanZCekJOYXJTRFU0LU5pYWRWdXp5enN4ZVVfcFl3cDdJNzFEZVhuVDhRdm44SXBwWlhZSmNOcA?oc=5",
+    "image": null,
+    "source": "PAP",
+    "also": [
+     "Radio Kraków"
+    ],
+    "published": "2026-12-19T18:36:08+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Tragiczny wypadek na torach niedaleko Krakowa. Nie żyje 20-letnia kobieta",
+    "summary": "Tragiczne zdarzenie na torach na północ od Krakowa. Pociąg relacji Gdynia–Zakopane potrącił młodą kobietę. Pasażerowie muszą przesiąść się do innego składu, pociągi są opóźnione.",
+    "link": "https://lovekrakow.pl/tragiczny-wypadek-na-torach-niedaleko-krakowa-nie-zyje-20-letnia-kobieta",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2021-07/c3996dd095650abd76467043a45cfdf867cd0ab3.jpg.webp?h=c6cb2754&itok=eqmCNLU6",
+    "source": "LoveKraków",
+    "also": [
+     "Radio Kraków"
+    ],
+    "published": "2026-12-19T12:05:54+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "50 tys. porcji, paczki i szpital polowy. Dziś Wigilia na Rynku Głównym",
+    "summary": "Dziś na Rynku Głównym odbędzie się 30. Wigilia Jana Kościuszko dla osób bezdomnych i potrzebujących. Oprócz posiłków będzie można skorzystać z bezpłatnej pomocy lekarzy.",
+    "link": "https://lovekrakow.pl/50-tys-porcji-paczki-i-szpital-polowy-dzis-wigilia-na-rynku-glownym",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2023-12/667cbf5cb01ddf7e0b720661702ce3549e82831d.jpg.webp?h=c6cb2754&itok=Lr3Rkeeq",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-20T07:00:01+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Tak Kraków wyglądał jeszcze 19 lat temu. To rok 2007. Aż trudno uwierzyć!",
+    "summary": "Przez ostatnie 19 lat Kraków zmienił się nie do poznania. Zebraliśmy dla Państwa zdjęcia właśnie dokładnie z 2007 roku, pokazujące, jak wtedy wyglądało miasto. Wielki parking na placu Szczepańskim - dziś nie do pomyślenia - do dopiero początek. Przejdź do galerii zdjęć i zobacz!",
+    "link": "https://gazetakrakowska.pl/tak-krakow-wygladal-jeszcze-19-lat-temu-to-rok-2007-az-trudno-uwierzyc/ar/c1-16699833",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/2c/51/62fe15becef31_o,size,640x400,q,71,h,02852d.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-20T08:12:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Świąteczny seans z dzieckiem. Jak wybrać film, który naprawdę jest dla niego?",
+    "summary": "Święta i przerwa od szkoły to dobry moment na rodzinne wyjście do kina. Tylko jak odnaleźć się w ogromnej ofercie filmowej i wybrać tytuł, który będzie odpowiedni dla wieku i wrażliwości dziecka? Okazuje się, że nie zawsze wystarczy sprawdzić oznaczenie wiekowe.",
+    "link": "https://radiokrakow.pl/audycje/kultura/radiowa-czytelnia/swiateczny-seans-z-dzieckiem-jak-wybrac-film-ktory-naprawde-jest-dla-niego/189168",
+    "image": "https://radiokrakow.pl/media/article/189168/a72b609c14c86b737f2e793da505b37e.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-20T09:00:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Nie tylko hormony. Czy o płodności mogą decydować bakterie?",
+    "summary": "Nie zawsze przyczyną problemów z zajściem w ciążę są hormony, genetyka czy nieprawidłowości anatomiczne. Naukowcy coraz uważniej przyglądają się mikrobiocie kobiecych dróg rodnych i roli, jaką mogą odgrywać bakterie w procesie zapłodnienia i zagnieżdżenia zarodka.",
+    "link": "https://radiokrakow.pl/audycje/nauka/magazyn-medyczny/nie-tylko-hormony-czy-o-plodnosci-moga-decydowac-bakterie/189201",
+    "image": "https://radiokrakow.pl/media/article/189201/976354139f262ef623988962a040be28.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-20T07:33:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Pięć rzeczy, które warto dziś wiedzieć",
+    "summary": "Premier Donald Tusk podziękował osobiście za bohaterską postawę dwóm policjantom z Krakowa. Amerykański wywiad wie, kto odpowiada za wybuchy w Serbii - ujawnił amerykański dziennik \"New York Times\". W TVN24+ jest już dostępny reportaż \"Znajomy prezydenta i oferta ułaskawienia\".",
+    "link": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-20-grudnia-2026-roku-st9397215",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-wieczor-koled-w-krakowie-ph9397063/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-20T05:23:07+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
+    "summary": "From Henry Cole’s travails with temperance campaigners back in 1843 to Harry and Meghan in 2026, sending a Christmas card has long had its pitfalls So much for goodwill to all people.",
+    "link": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive",
+    "image": "https://i.guim.co.uk/img/media/91781477c03cfd4ad099f20a06ab83b8f08e5d78/0_1154_4000_3198/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=dfe4db790555c9bfc198f8080a56e5d5",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-20T06:01:00+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Książki dla pasjonatów. Od wielkiej sztuki po skarby z lumpeksów",
+    "summary": "Moda, sztuka, historia, podróże i kuchnia. Przedstawiamy książki dla pasjonatów różnych dziedzin i tych, którzy lubią odkrywać świat z nieoczywistej perspektywy. To także pomysły na prezenty, którymi warto się dzielić.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114528,33185176,ksiazki-dla-pasjonatow-od-wielkiej-sztuki-po-skarby-z-lumpeksow.html",
+    "image": "https://bi.im-g.pl/im/27/a5/1f/z33185319IHG,Ksiazka-w-swieta---zdjecie-ilustracyjne.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-20T06:58:00+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
+    "summary": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
+    "link": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c9db/live/52c9ecf0-fad1-11f1-8681-e74b0f3b9c42.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-20T08:52:15+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Paintings Almost Sold for $214 Are Said to Be Nazi-Looted Masterpieces",
+    "summary": "The 14th-century works are together expected to fetch $1 million at auction, with some of the proceeds going to the estate of the Jewish businessman from whom they were stolen.",
+    "link": "https://www.nytimes.com/2026/12/20/arts/design/paintings-almost-sold-for-214-are-said-to-be-nazi-looted-masterpieces.html",
+    "image": null,
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-20T10:01:47+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "President Kennedy’s Crocodile Briefcase, a ‘Constant Companion,’ Is Back on the Auction Block",
+    "summary": "A satchel that held confidential memos and private exchanges passed from John F. Kennedy’s personal secretary, Evelyn Lincoln, to a collector who sold it in 1998. Its estimated value now: more than $2 million.",
+    "link": "https://www.nytimes.com/2026/12/20/arts/design/president-kennedys-crocodile-briefcase-a-constant-companion-is-back-on-the-auction-block.html",
+    "image": null,
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-20T10:01:25+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Agata Twardoch o Barbarze Brukalskiej: mówiła, że mieszkanie jest czymś więcej niż towarem",
+    "summary": "Mówiła, że mieszkanie jest czymś więcej niż tylko towarem, ukształtowała sposób myślenia kolejnych pokoleń projektantów o społecznej odpowiedzialności architekta — mówiła PAP prof. Agata Twardoch o architektce Barbarze Brukalskiej. Po",
+    "link": "https://dzieje.pl/wiadomosci/agata-twardoch-o-barbarze-brukalskiej-mowila-ze-mieszkanie-jest-czyms-wiecej-niz-towarem",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_19600802_001.jpg?h=56553229&itok=cP6CeK62",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-20T07:19:54+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "John Berger’s Little-Known Art Takes Over Two Museums",
+    "summary": "“Far from dragging politics into art,” Berger said, “art has dragged me into politics.”",
+    "link": "https://www.artnews.com/art-in-america/features/john-berger-biography-verso-artmandell-gallery-photo-elysee-1234810556/",
+    "image": null,
+    "source": "ARTnews",
+    "also": [],
+    "published": "2026-12-20T10:00:00+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "\"Dziedzictwo\", odcinek 1096. Co wydarzy się w serialu?",
+    "summary": "Zapraszamy do zapoznania się ze streszczeniem 1096. odcinka serialu \"Dziedzictwo\". Co wydarzy się w najnowszym odcinku? Emisja już 21 grudnia 2026 na antenie TVP1.",
+    "link": "https://kultura.onet.pl/telewizja/seriale-zagraniczne/dziedzictwo-odcinek-1096-co-wydarzy-sie-w-serialu/k6zm2kh",
+    "image": "https://cdn.kultura.onet.pl/1/gbOk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82NzFlOGQzZTBjNTY2NWIwZTAyY2RmMDdmNjI2MDFjMy5qcGeRkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-20T06:03:14+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.",
+    "summary": "Chloé and Maud Arnold across the street from Lincoln Center in New York this month.",
+    "link": "https://www.nytimes.com/2026/12/20/arts/dance/two-sisters-built-a-tap-dance-empire-debbie-allen-showed-them-the-way.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00cul-arnold-tap-06-twvh/00cul-arnold-tap-06-twvh-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-20T10:01:31+00:00",
+    "topic": "teatr"
+   },
+   {
+    "title": "Biało-czerwone kubraczki na poznańskich hydrantach przypominają o powstaniu wielkopolskim",
+    "summary": "Biało-czerwone kubraczki, które trafiają na poznańskie hydranty, mają przypominać o zwycięskim powstaniu wielkopolskim. Patriotyczne akcenty – w ramach kolejnej już odsłony akcji miejskiej spółki Aquanet - będzie można dostrzec na Starym Mieście, Łazarzu,",
+    "link": "https://dzieje.pl/wiadomosci/bialo-czerwone-kubraczki-na-poznanskich-hydrantach-przypominaja-o-powstaniu",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/934330112_2004289511102971_5412804703438702441_n.jpg?itok=vHeian5S",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-20T07:36:34+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Cytat dnia. Kasia Kowalska: Zawsze trzeba słuchać tylko samego siebie. Nie można się...",
+    "summary": "Kasia Kowalska od lat zachwyca publiczność charakterystycznym głosem i emocjonalnymi utworami. Choć osiągnęła ogromny sukces, jej droga zawodowa nie zawsze była łatwa. W jednym z wywiadów wokalistka zdobyła się na szczere wyznanie i zdradziła, czego nauczyła ją praca w branży muzycznej.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114628,33187129,cytat-dnia-kasia-kowalska-zawsze-trzeba-sluchac-tylko-samego.html",
+    "image": "https://bi.im-g.pl/im/6e/a6/1f/z33187182IHG,Kasia-Kowalska.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-20T05:33:00+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "The Mystery of the Ulfberht swords: Who forged the Vikings’ most prized weapons?",
+    "summary": "Nearly 200 swords bearing the inscription ‘VLFBERHT’ have been discovered across Europe. Prized by the Vikings for their exceptional quality, these weapons continue to puzzle archaeologists: where were they forged?",
+    "link": "https://www.euronews.com/2026/12/20/mystery-of-ulfberht-swords-where-were-the-vikings-luxury-weapons-forged",
+    "image": "https://images.euronews.com/articles/stories/10/03/90/98/1200x675_cmsv2_44b4e02b-6d04-504b-8178-60da6187d05f-10039098.jpg",
+    "source": "Euronews Culture",
+    "also": [],
+    "published": "2026-12-20T07:05:44+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Aktor o polskich korzeniach zagra w \"Harrym Potterze\". Wcieli się w postać pominiętą w filmach",
+    "summary": "Peter Serafinowicz użyczy głosu Irytkowi w serialowej wersji \"Harry'ego Pottera\". Brytyjski aktor o polsko-białoruskich korzeniach wcieli się w postać znaną z powieści, której zabrakło w filmach. HBO zaplanowało premierę dwóch pierwszych odcinków na 25 grudnia 2026 r.",
+    "link": "https://kultura.onet.pl/telewizja/seriale-zagraniczne/peter-serafinowicz-jako-irytek-w-serialu-harry-potter-aktor-ma-polskie-korzenie/nvphsm4",
+    "image": "https://cdn.kultura.onet.pl/1/xv3k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mMjhjNzE3MGE4YWE2NDdkY2MxMmI0YWY5YjMxZGVkZS5qcGeSlQMtzQKczQ-SzQjAkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-20T07:10:13+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "KMŚ siatkarzy – Aluron CMC przed historyczną szansą",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1dtX0hMcF9KTU05VEx6dHVFWGVTUUd4Z3NGYjBfMEh1SXdsdUoyS3VkNTZKUkt2VE1panFoOVA2R181UkUyUUJ0QzdRdTdCZ2FPeGNXNjVIWWlKMnUxUFpfdmg5SGxSMEI5WEF4X1ZTSlB3WWZkSm80WkRvVUpLQTAyN3F1WHB5SlNPTDNaMWJXSXZPeHBzU3hXRmcyTUV1SXA0My03QUE?oc=5",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9397234.ece/alternates/LANDSCAPE_1280",
+    "source": "PAP",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-20T05:01:43+00:00",
+    "topic": "historia"
+   }
+  ]
+ }
+}
