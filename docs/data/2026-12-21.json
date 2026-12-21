@@ -1,0 +1,712 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21T13:14+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+    "source": "BBC News",
+    "also": [
+     "France 24",
+     "The New York Times"
+    ],
+    "published": "2026-12-21T09:41:29+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Niemiecka prasa: Putin gra z NATO w rosyjską ruletkę",
+    "summary": "Rosja posuwa się coraz dalej.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNak1UY2tUSHc3Ul9mZjhuSmd2cnc1NXRJenl0UV96cVMxcEFhYVZBRVkwMjVQVEcwZElOeGU2RXpfZzFJM01mRkVJOEpaZWM5cHpiMzR3amJPRVlYVFdYN3pCS3BYWFFQWFRwWE1POWxldHE2YkZ1ZGZLUk9LWFpicWh3d0pFM055YzlOWS03MzNsTlhUcmg1NDJtakV0cVZCUjE5MEZPWFJKVm8?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/76/24/pool-636x421-7624c7f5.jpg",
+    "source": "PAP",
+    "also": [
+     "RMF24",
+     "TVP Info"
+    ],
+    "published": "2026-12-21T06:29:15+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+    "summary": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-20T20:05:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "European investigators to help Serbia establish cause of deadly explosion",
+    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-21T11:55:17+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+    "summary": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Deutsche Welle"
+    ],
+    "published": "2026-12-20T14:30:11+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Uderzenia w cieśninie Ormuz, dwa statki w ogniu. Brytyjska agencja ostrzega",
+    "summary": "Dwa statki zostały trafione nieznanymi pociskami w cieśninie Ormuz - informuje Brytyjska Agencja Bezpieczeństwa Morskiego (UKMTO). Masowiec oraz tankowiec stanęły w płomieniach. Do załogi innych jednostek zaapelowano o zachowanie szczególnej ostrożności.",
+    "link": "https://wydarzenia.interia.pl/bliski-wschod/news-uderzenia-w-ciesninie-ormuz-dwa-statki-w-ogniu-brytyjska-age,nId,23590937",
+    "image": "https://i.iplsc.com/-/000NNSC6QRPAAM8A-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-21T04:42:36+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
+    "summary": "Angela Rayner says councils and charities in England are working hard to meet scheme’s Christmas deadline More than half of people sleeping rough in England were offered a route off the streets in the second month of Andy Burnham’s landmark programme to get everyone in by Christmas.",
+    "link": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
+    "image": "https://i.guim.co.uk/img/media/1523e0e7b118903d888d2399f9f66ac76df513d3/404_40_2463_1971/master/2463.jpg?width=140&quality=85&auto=format&fit=max&s=185588762173be102b2e05b62394cf0e",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-21T11:25:56+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+    "summary": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the British decision to block Lana Nusseibeh…",
+    "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+    "image": "https://i.guim.co.uk/img/media/589ad9f86523b5760a506cbd7d1c68a16622999d/0_39_4158_3328/master/4158.jpg?width=140&quality=85&auto=format&fit=max&s=96d4a6b05f8cbc88cc83380111af17d7",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-21T10:34:37+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Lack of economic hope in UK puts democracy at risk, study finds",
+    "summary": "Researchers warn ‘bleak mood’ could fuel support for an authoritarian leader if PM’s 10-year plan fails to improve finances A surge in pessimism about Britain’s economic prospects risks fuelling support for an authoritarian leader, political experts have warned, emphasising the high stakes of Andy Burnham ’s 10-year…",
+    "link": "https://www.theguardian.com/politics/2026/dec/21/lack-of-economic-hope-uk-democracy-risk-study",
+    "image": "https://i.guim.co.uk/img/media/7b618386a4d57df71ea1b29b12736c8014ad15be/380_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=8f72933593ddc9a2bea14bb63c09ffad",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-21T10:30:26+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "We're optimistic about the new Spanish government",
+    "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+    "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-21T00:27:51+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Załamanie pogody we Włoszech. Woda więziła ludzi w samochodach",
+    "summary": "W części Włoch zapanowała gwałtowna pogoda. Padał intensywny deszcz, który doprowadził do wezbrań i wylań rzek. Strażacy ratowali ludzi, którzy próbowali przejechać przez wody powodziowe. Akcje ratunkowe można zobaczyć na nagraniach.",
+    "link": "https://tvn24.pl/tvnmeteo/swiat/zalamanie-pogody-we-wloszech-woda-wiezila-ludzi-w-samochodach-st9398745",
+    "image": "https://tvn24.pl/_e/i/tvnmeteo/najnowsze/cdn-zdjecie-akcje-ratunkowe-we-wloszech-ph9398727/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-21T11:40:31+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Orlen w tarapatach. 65 stacji na Słowacji nadal zamkniętych",
+    "summary": "Mimo stopniowego przywracania działalności stacji paliw Orlenu na Słowacji sytuacja wciąż jest daleka od normalnej. Po cyberataku większość placówek pozostaje zamknięta. Nie działają 65 z 108 tradycyjnych stacji koncernu — podaje słowacki portal Živé.sk.",
+    "link": "https://businessinsider.com.pl/wiadomosci/orlen-sparalizowany-na-slowacji-65-stacji-nadal-zamknietych/9226jt1",
+    "image": "https://cdn.businessinsider.com.pl/1/6Tnk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iOWJmMTU2NGI0MDdiOWU1Y2YwMTM2NmI1ZjkyODNjNC5qcGeSlQMAOs0H0M0EZZMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-21T11:40:25+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
+    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "BBC News",
+     "France 24",
+     "TVN24"
+    ],
+    "published": "2026-12-21T11:29:56+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+    "summary": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday.",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+    "image": "https://i.guim.co.uk/img/media/59fea7c35a4903fd198354f1a000bf6440bb7221/1365_0_6827_5462/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=77a8d7a6a72e1a39cae9270425e67e25",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "Euronews",
+     "The Guardian"
+    ],
+    "published": "2026-12-21T06:32:37+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+    "summary": "In Urumqi, the capital of the northwestern Chinese region of Xinjiang, in October.",
+    "link": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-china-mers-kwfv/21xp-china-mers-kwfv-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Al Jazeera",
+     "The Guardian"
+    ],
+    "published": "2026-12-21T09:46:24+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72",
+    "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72.",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdW55ZkNYQ1Y4TlJRbjJEb1pwdmR4RnlPQ0QzelE2NTZZN25UVUdEYzltMjA4dzhHeHNfbWxwWFQtSUVhNUQwZThReTlFa0V2N1RiamNqU1FTeGw5QjVINjdjd0ZUTnM1MzhheFlhWUNXTGVxaVlzcElXMWxPdjZaV2hNWjlpNUxzQ3E3aFQ3U3NSTC1aaE1UOGpPbFZvUGtLRGthVnktNHdSLWZHVTlpNi0zR3dMUE9pa3ZKcklKeTZkZXNrUTZYdw?oc=5",
+    "image": "https://i.guim.co.uk/img/media/9db082bf068cfaf0d4dbd0702f5c34c1624fa4fe/939_0_1561_1249/master/1561.jpg?width=140&quality=85&auto=format&fit=max&s=a42391c5d6bfc9699e720f6df80a563a",
+    "source": "Reuters",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2026-12-21T10:30:46+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+    "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+    "source": "BBC News",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-21T03:20:39+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Former Lebanese army chief among 8 arrested in probe into 2020 Beirut port blast",
+    "summary": "Judge leading highly sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXFVNVRDbzBIbkJNeEtHd3BNc05YZUIzaENRRGJfeTFyaElNMV85OV9ick1kTW8tOF9WTFNseU8xRTlEV2t2Mjlla0picjVLTlNnR2tXb0JQc2hhZ2E0Y2pYVmpkc1J3M2JCc0hWZmFyXzhnNU91VHZJdkFrdjVWN3N6SnNqQmFNWHRWM2U1cWlSVFRwNDJRbW5VUQ?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-21T10:54:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
+    "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "NPR"
+    ],
+    "published": "2026-12-21T07:17:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Actor Lance Henriksen, star of ‘Millennium’ and ‘Aliens,’ dies at 86",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGVLcFJoaGtCNEdPbkpnX2JsdE1sRWZtMl9wZktZZ25aektmSWJtdDVzZS1saTlWTGo5eV9CY3A4a3ZfUzV0QU5OTkVtaWNxclRGbnNkTTEzTlFpSTNTcFZVMU1lQTQxd2RraWx2VlF4MXp0bV9MX3B4cHpnMkVqb05jR1pNU0pCY2NPUWZTWllrVEFVRmFVRkY4TVhWaTBRMHdmc0Zn?oc=5",
+    "image": "https://i.guim.co.uk/img/media/a259d4b3b0a7a8ffb7b06d3c49964a1771c464d3/507_262_2866_2293/master/2866.jpg?width=140&quality=85&auto=format&fit=max&s=0050a90feeb5b10aeb269b63927198b7",
+    "source": "Associated Press",
+    "also": [
+     "Euronews Culture",
+     "The Guardian"
+    ],
+    "published": "2026-12-21T08:21:00+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "\"To poważna sprawa\". Trump mówi o \"sfałszowanych\" wyborach, ale nie pokazuje dowodów",
+    "summary": "Donald Trump ponownie oznajmił, że wybory połówkowe w USA zostały sfałszowane. Zareagował w ten sposób na informacje o zakończonym śledztwie w sprawie obcej ingerencji, którego wyniki nie zostały jeszcze ujawnione.",
+    "link": "https://tvn24.pl/swiat/usa-donald-trump-podwaza-wyniki-wyborow-polowkowych-nie-pokazuje-dowodow-st9398217",
+    "image": "https://tvn24.pl/_e/i/biznes/najnowsze/cdn-zdjecie-donald-trump-ph9382014/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-21T06:29:40+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-21T11:21:05+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-21T10:22:56+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+    "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America.",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+    "image": "https://i.guim.co.uk/img/media/072498959c560560089b9e4c0abd7904e9cd3093/417_0_4167_3334/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=cfa840ef225a0c3a61a30a35d5389465",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-21T11:42:42+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Zginęło pięć nastolatek. Sąd apelacyjny zaostrzył wyrok po tragedii w escape roomie",
+    "summary": "Sąd Apelacyjny w Szczecinie podniósł kary skazanym w sprawie tragicznego pożaru, do którego doszło w koszalińskim escape roomie. Miłosz S., organizator pokoju zagadek, usłyszał wyrok siedmiu lat więzienia. Najsurowszą karę otrzymał natomiast pracownik lokalu Radosław D. Wyrok jest prawomocny.",
+    "link": "https://www.rmf24.pl/regiony/szczecin/news-zginelo-piec-nastolatek-sad-apelacyjny-zaostrzyl-wyrok-po-tr,nIdn,1031257",
+    "image": "https://rmf.rmffm.pl/news/attachments/95/3f/do-tragedii-doszlo-4-stycznia-2019-r-636x421-953faef1.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-21T11:42:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "W poniedziałek o godzinie 21.50 rozpocznie się astronomiczna zima",
+    "summary": "Przesilenie zimowe, choć dla wielu oznacza po prostu najkrótszy dzień w roku i początek astronomicznej zimy, jest zjawiskiem niezwykłym, będącym wynikiem kosmicznego „baletu”, w którym biorą udział nachylenie osi ziemskiej, eliptyczna orbita naszej planety i zjawiska z zakresu optyki atmosferycznej.",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYThOWS15N0hfMjhsWEhDMURyRFdfVldMS282ZTlDa2VFYy1DcXRpdDNGeG5IZ0JIOVBvaXladjRWVUJKMTQxQ2ZhTUpTcFZRVFE2RkY1VGpJNkYxQ2NnWnp2Mnc3UTFNanlTWGFXb3ZTMko3YkNFRF9oU1JNQjVUeFRtMTdjdjUwakFDTHBRYURHbHFSNHRVbXNGeXFuNzVaV01fbllDNnAyMzBqQXMxVFVXUGRGY1g4Yy0yVg?oc=5",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/57/przesilenie-zimowe.jpg",
+    "source": "PAP",
+    "also": [
+     "National Geographic Polska"
+    ],
+    "published": "2026-12-21T06:29:38+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "„Drastyczny wzrost cyberataków”. Są nowe rekomendacje dla spółek Skarbu Państwa",
+    "summary": "Spółki Skarbu Państwa dostaną rekomendacje dotyczące odporności cyfrowej - poinformował w trakcie poniedziałkowej konferencji minister aktywów państwowych Wojciech Balczun. W poniedziałek szef MAP i minister koordynator służb specjalnych Tomasz Siemoniak spotkali się z prezesami spółek Skarbu Państwa w związku z…",
+    "link": "https://www.rmf24.pl/fakty/polska/news-drastyczny-wzrost-cyberatakow-sa-nowe-rekomendacje-dla-spole,nIdn,1031256",
+    "image": "https://rmf.rmffm.pl/news/attachments/2a/f4/fot-636x421-2af4d449.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-21T11:37:00+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Tragedia na A1: Zderzyły się cztery pojazdy, jedna osoba nie żyje",
+    "summary": "W wypadku śmierć poniosła jedna osoba.",
+    "link": "https://www.rmf24.pl/regiony/lodz/news-tragedia-na-a1-zderzyly-sie-cztery-pojazdy-jedna-osoba-nie-z,nIdn,1031200",
+    "image": "https://rmf.rmffm.pl/news/attachments/5c/42/wypadek-na-a1-fot-636x421-5c42e645.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-21T08:21:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Tag: Formacje",
+    "summary": "- Gdyby w najbliższych wyborach parlamentarnych zagłosowali wyłącznie najmłodsi wyborcy, to Sejm wyglądałby absolutnie inaczej niż ten, który widzimy dzisiaj - ocenił Marcin Fijołek. Prowadzący program Fijołek na Offie skomentował w ten sposób najnowszy sondaż dotyczący preferencji wyborczych młodych ludzi.",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wSGVEM3pXajdKeHpZelBESGQ2U0h3cmZCWlA1dUMyVzBoSnczY0t0M3VWekd2Y2NlRldqc0hpTWpld1ZNbFRDN1lnLThicWU0?oc=5",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/s1/s1zixi4cbf6ojbk4yd5uqg7dc1mjpd2g.jpeg",
+    "source": "PAP",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-20T21:54:30+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "hospital",
+    "summary": "",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56X2p3WGFMcUlpcl9zNzFpS2kzQ2xZWmFOLXh4Rk5KSEFqV0YzUl9McHJCcEc4UHVuMWh0TGltdDFNY0VlMWxFZDM2MA?oc=5",
+    "image": "https://i.guim.co.uk/img/media/b3c1014f5ef98f66f8627461ba98980add9b33af/334_63_4205_3366/master/4205.jpg?width=140&quality=85&auto=format&fit=max&s=2e6313158a80a377d5ed7f100362e3ef",
+    "source": "PAP",
+    "also": [
+     "Associated Press",
+     "The Guardian"
+    ],
+    "published": "2026-12-21T08:05:21+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Miliony złotych na jedną sejmową komisję. Ujawniono koszty po 2,5 roku",
+    "summary": "Sejmowa komisja do spraw Pegasusa pracowała przez ponad 2,5 roku i była najdłużej działającą komisją w tej kadencji. Jak ustaliła \"Rzeczpospolita\", była też najdroższa i pochłonęła aż 6,5 mln zł. Dziennik ujawnił, na co poszło najwięcej pieniędzy z tej kwoty.",
+    "link": "https://businessinsider.com.pl/gospodarka/tyle-kosztowala-komisja-ds-pegasusa-rzeczpospolita-ujawnia-pelne-koszty/ze1zeh8",
+    "image": "https://cdn.businessinsider.com.pl/1/nBIk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9jZmZhNGMxZDdiOTJlMGQ5NGYyZTY5NTE0MGM5MTgxNi5qcGeSlQMAzNLNB9DNBGWTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-21T12:05:30+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Maksymalne ceny paliw na wtorek. Złe informacje dla kierowców od ministra",
+    "summary": "Ceny paliw pójdą w górę i to wyraźnie. Już po cenach hurtowych Orlenu w poniedziałek rano było widać, że minister będzie teraz ogłaszał dalsze podwyżki. Za litr oleju napędowego będziemy we wtorek płacić nie więcej niż 6,93 zł.",
+    "link": "https://businessinsider.com.pl/gospodarka/ceny-paliw-w-gore-we-wtorek-kierowcy-odczuja-podwyzki/zf5vh3r",
+    "image": "https://cdn.businessinsider.com.pl/1/Q32k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MmQwZDFhMzQxN2ZhZTJjMWZiMTNkMWRkZjFiOWVlZC5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-21T12:05:23+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Dodatkowe 2 dni wolnego ze 100 proc. wynagrodzenia. Pracownik musi je wykorzystać do 31 grudnia, inaczej przepadną",
+    "summary": "Jeszcze do 31 grudnia 2026 r. część pracowników może wykorzystać dodatkowe dwa dni lub 16 godzin wolnego z zachowaniem prawa do pełnego wynagrodzenia. Uprawnienie to przysługuje niezależnie od urlopu wypoczynkowego, ale niewykorzystane dni nie przechodzą na kolejny rok.",
+    "link": "https://www.gazetaprawna.pl/praca/prawo-pracy/artykuly/11420989,opieka-na-dziecko-2026-2027-dwa-dni-platnego-wolnego-wniosek.html",
+    "image": "https://webp-konwerter.incdn.pl/eyJmIjoiaHR0cHM6Ly9pbmZvci13ZWItc3RhdGljLmluY2RuLnBsL2RncHN/0YXRpYy9kb2N1bWVudHMvRk9CMDAwMDAwMDAwMDAwNzcyNjQ3OC9maWxlcy/90ZS1kbmktd29sbmUtbW9nYS1wcnplcGFzYy1yb2R6aWNlLW1hamEtY3phc/y10eWxrby1kby1rb25jYS1yb2t1LTM5MzQ5ODU5LmpwZyIsInciOjM4NDB9",
+    "source": "Dziennik Gazeta Prawna",
+    "also": [],
+    "published": "2026-12-21T11:50:25+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Warszawa straci tytuł największego miasta w Polsce. Nowe megamiasto przerośnie nawet Londyn",
+    "summary": "Największe miasto w Polsce może wkrótce przenieść się ze stolicy na Śląsk. Projekt zakłada połączenie 41 gmin zamieszkanych przez ponad 2 mln ludzi. Pod względem zajmowanej powierzchni nowe megamiasto przerośnie nawet Londyn.",
+    "link": "https://www.national-geographic.pl/traveler/kierunki/warszawa-straci-tytul-najwiekszego-miasta-w-polsce-nowe-megamiasto-przerosnie-nawet-londyn/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/59/nowe-megamiasto-na-mapie-polski.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-21T11:45:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Infekcje w natarciu. \"Nie możemy spodziewać się, że fala wygaśnie szybko\"",
+    "summary": "Z trzech najbardziej powszechnych jesienno-zimowych wirusów na razie zdecydowanie dominuje COVID-19. Grypa go goni, ale najgorsze dopiero przed nami, dlatego lepiej nie czekać ze szczepieniem na styczeń.",
+    "link": "https://tvn24.pl/zdrowie/gis-o-covid-19-i-grypie-kiedy-mozemy-sie-spodziewac-fali-najwiekszych-zachorowan-st9398616",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-pawel-grzesiowski-ph9398696/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-21T11:33:10+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Zderzenie auta osobowego i ciężarówki na Radzymińskiej, duże utrudnienia",
+    "summary": "Na ulicy Radzymińskiej zderzyły się ciężarówka i samochód osobowy. Jedna osoba trafiła do szpitala. Są duże utrudnienia, autobusy skierowano na objazdy.",
+    "link": "https://tvn24.pl/tvnwarszawa/targowek/warszawa-zderzenie-samochodu-i-ciezarowki-na-radzyminskiej-duze-utrudnienia-st9398805",
+    "image": "https://tvn24.pl/_e/i/tvnwarszawa/najnowsze/cdn-zdjecie-wypadek-na-radzyminskiej-ph9398833/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-21T11:15:36+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Największy superksiężyc roku rozświetli niebo w Wigilię. Taka okazja nie powtórzy się przez 133 lata",
+    "summary": "W tegoroczną Wigilię warto spojrzeć w niebo nie tylko w poszukiwaniu pierwszej gwiazdki. To właśnie 24 grudnia nastąpi ostatnia i zarazem największa superpełnia 2026 roku. Grudniowa pełnia, tradycyjnie nazywana Zimnym Księżycem, będzie tym razem wyjątkowa również ze względu na niezwykle rzadki zbieg okoliczności…",
+    "link": "https://www.national-geographic.pl/kosmos/najwiekszy-superksiezyc-roku-rozswietli-niebo-w-wigilie-taka-okazja-nie-powtorzy-sie-przez-133-lata/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/59/superpelnia-ksiezyca-w-wigilie-2026.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-21T10:55:48+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Plejada gwiazd na pożegnaniu legendy. Padły piękne gole, w tym Messiego",
+    "summary": "To było prawdziwe sportowe święto i nie lada gratka dla kibiców futbolu w Argentynie. W niedzielę na legendarnym stadionie La Bombonera w Buenos Aires karierę formalnie zakończył Carlos Tevez. W meczu pożegnalnym wystąpiła imponująca grupa piłkarskich gwiazd, w tym między innymi Leo Messi.",
+    "link": "https://eurosport.tvn24.pl/pilka-nozna/carlos-tevez-zorganizowal-mecz-pozegnalny-w-buenos-aires.-na-murawie-miedzy-innymi-lionel-messi_sto23366691/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9398765.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-21T10:49:48+00:00",
+    "topic": "sport"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Trzy dekady pomagania. Jubileuszowa Wigilia na krakowskim Rynku",
+    "summary": "Zapach barszczu, pierogów i bigosu wypełnił krakowski Rynek Główny. Już po raz trzydziesty odbywa się tu Wigilia dla Osób Bezdomnych i Potrzebujących. Wspólne świętowanie rozpoczęto minutą ciszy, upamiętniając ofiary listopadowego zamachu.",
+    "link": "https://radiokrakow.pl/galerie/trzy-dekady-pomagania-jubileuszowa-wigilia-na-krakowskim-rynku/189207",
+    "image": "https://rmf.rmffm.pl/news/attachments/0e/c8/fot-636x421-0ec833e7.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-20T11:47:49+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Gołębie w Krakowie miały dostać antykoncepcję. Na razie nic z tego",
+    "summary": "W Krakowie od lat mówi się o problemie dużej populacji gołębi. Miasto chciało ją ograniczyć, wykorzystując specjalną substancję, jednak plany urzędników napotkały nieoczekiwaną przeszkodę.",
+    "link": "https://lovekrakow.pl/golebie-w-krakowie-mialy-dostac-antykoncepcje-na-razie-nic-z-tego",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2025-09/e97c11ffee09e1bbcb064590e757737b.jpeg.webp?h=41f55a5b&itok=Q2ngs5yw",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-21T11:15:01+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Pamiętają katastrofę z 1995 roku. Tym razem udało się zapobiec niebezpieczeństwu",
+    "summary": "Osłabiona, kilkudziesięciokilogramowa sterczyna na fasadzie kościoła Dominikanów mogła runąć na ziemię podczas silnej wichury. Jak informuje Społeczny Komitet Odnowy Zabytków Krakowa, zagrożenie zostało wykryte i zażegnane.",
+    "link": "https://lovekrakow.pl/pamietaja-katastrofe-z-1995-roku-tym-razem-udalo-sie-zapobiec-niebezpieczenstwu",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/8eb02ab5ede15026a5b2ca6e10a26fc9.jpg.webp?itok=Auxg4pq7",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-21T09:15:02+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Wyspa w Małopolsce pod ochroną. Powstał nowy rezerwat",
+    "summary": "Zalesiona wyspa na Jeziorze Rożnowskim, będąca miejscem lęgowym ptaków wodno-błotnych i kryjąca pozostałości średniowiecznego zamku, została objęta ochroną jako rezerwat przyrody.",
+    "link": "https://lovekrakow.pl/wyspa-w-malopolsce-pod-ochrona-powstal-nowy-rezerwat",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/7fc12ff081139fe75b5c87b91c787b43.jpg.webp?itok=usrdXDoc",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-21T06:20:02+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Zamach w Krakowie. Śledczy mają wyniki sekcji zwłok ojca sprawcy",
+    "summary": "Co jeszcze wiadomo po ponad miesiącu od zamachu?",
+    "link": "https://tvn24.pl/krakow/zamach-w-krakowie-sledczy-maja-wyniki-sekcji-zwlok-ojca-sprawcy-przyblizamy-sie-do-wyjasnienia-st9398771",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-zamach-w-krakowie-ph9372381/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-21T11:41:23+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Wielki cyrk na Wiśle Kraków. \"Biznesmen\" ze starą parasolką oczarował nawet Jacka Majchrowskiego. Tą historią 8 lat temu żył cały Kraków.",
+    "summary": "W tym roku obchodzimy ósmą rocznicę jednego z największych \"cyrków\" w nowoczesnej historii Krakowa. Bo inaczej nie da się określić zamieszania ze \"słynnym\" Panem Vanna Ly, który miał kupić Wisłę Kraków. Dokładnie 21 grudnia 2018 roku przyleciał pod Wawel!",
+    "link": "https://gazetakrakowska.pl/wielki-cyrk-na-wisle-krakow-biznesmen-ze-stara-parasolka-oczarowal-nawet-jacka-majchrowskiego-ta-historia-8-lat-temu-zyl-caly/ar/c1-18643773",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/a9/02/668152e2ecaaf_o,size,640x400,q,71,h,29aff2.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-21T09:59:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Grzyby w grudniu. Nie musisz przerywać grzybobrania! Na grzyby można ruszyć też zimą! ATLAS GRZYBÓW",
+    "summary": "Grzybobranie wcale nie musi się kończyć! Mało kto wie, ale w polskich lasach nie tylko jesienią, również zimą i wiosną można znaleźć i zerwać jadalne grzyby. A jakich \"zimowych i wiosennych grzybów\" szukać? Przejdź do galerii zdjęć i dowiedz się!",
+    "link": "https://gazetakrakowska.pl/grzyby-w-grudniu-nie-musisz-przerywac-grzybobrania-na-grzyby-mozna-ruszyc-tez-zima-atlas-grzybow/ar/c8-15283676",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/45/9a/65d8538ca8b52_o,size,640x400,q,71,h,d9ff3b.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-21T09:53:57+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Urząd Marszałkowski częściowo wyprowadzi się z Krakowa? W grze 70 mln zł i nowa lokalizacja",
+    "summary": "Część Urzędu Marszałkowskiego Województwa Małopolskiego może przenieść się poza Kraków. W autopoprawce do budżetu województwa na 2027 rok marszałek Łukasz Smółka zaproponował przeznaczenie na ten cel 70 mln zł. Jedną z rozważanych lokalizacji jest Zabierzów. Opozycja apeluje o wstrzymanie działań.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/urzad-marszalkowski-czesciowo-wyprowadzi-sie-z-krakowa-w-grze-70-mln-zl-i-nowa-lokalizacja/189233",
+    "image": "https://radiokrakow.pl/media/article/189233/e5d2e87b4b4c27bcb08d222dbfd7f2ca.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-21T10:18:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Magda – „Jeszcze raz”. Dobry moment na nowy początek",
+    "summary": "Grudzień ma swoją specyfikę. Z jednej strony próbujemy dopiąć wszystko, czego nie udało nam się zrobić przez jedenaście miesięcy, z drugiej coraz częściej wracamy myślami do ludzi, miejsc i zdarzeń, które coś dla nas znaczą.",
+    "link": "https://radiokrakow.pl/muzyka/magda-jeszcze-raz-dobry-moment-na-nowy-poczatek/189231",
+    "image": "https://radiokrakow.pl/media/article/189231/15c742438af5c837c952c3022064d81c.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-21T10:05:11+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Sposoby na błyskawiczne sprzątnięcie mieszkania. Sprawdź, jak szybko ogarnąć dom na Boże Narodzenie",
+    "summary": "Część osób uwielbia robić świąteczne porządki, a reszta stara się ich unikać jak ognia. Możemy lubić porządki, możemy ich nienawidzić, ale święta Bożego Narodzenia to idealny pretekst do tego, żeby choć trochę ogarnąć dom. Takie sprzątanie sprawi, że przyjemniej nam się będzie świętować.",
+    "link": "https://gazetakrakowska.pl/sposoby-na-blyskawiczne-sprzatniecie-mieszkania-sprawdz-jak-szybko-ogarnac-dom-na-boze-narodzenie/ar/c9-15933049",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/5a/b8/61bb4ed75cf0e_o,size,640x400,q,71,h,95fcb1.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-21T08:17:44+00:00",
+    "topic": "społeczeństwo"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Lublin/ Upamiętniono dziesięciu przedstawicieli inteligencji rozstrzelanych przez Niemców",
+    "summary": "Rodziny, adwokaci i naukowcy upamiętnili w niedzielę dziesięciu przedstawicieli lubelskiej inteligencji, którzy zostali rozstrzelani przez Niemców w wieczór wigilijny 1939 r. Miejsce pochówku ofiar pozostaje nieznane.",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbkQzRXlMTXczYkpreWZiYmQzRHRqekttN3dGNFkyRzhQZm0tVkhCN1IyNnhyYTJEWDZVcEMyRUZlbUIxaWhta3p4eGVtWUpVYUxnTHpKakdkYkNFS0R3MDRlZEZnVUVzSHhUX2I0TTI0anVPLXdWNUdzTzhVeEVHaGhkdk4xVnRwUG5Mdmg3V0t5THhwZWtXUVdLWXZrTHE1Wnd2cXJ5UklHdUtIYTNpWU9tZ1VPVHNqT0pSYnVQVmdsNm8?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/lublin.jpg?h=fdb3e306&itok=5NQgKxv1",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-20T14:31:25+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Eksperci Muzeum Narodowego w Krakowie pomogli w odzyskaniu dzieła Kopernika",
+    "summary": "Z ogromną radością i dumą informujemy, że po 28 latach od kradzieży do Polski wraca skradziony w 1998 roku z ówczesnej Biblioteki PAN w Krakowie pierwodruk „De revolutionibus orbium coelestium” Mikołaja Kopernika (Norymberga, 1543).",
+    "link": "https://mnk.pl/eksperci-muzeum-narodowego-w-krakowie-pomogli-w-odzyskaniu-dziela-kopernika/",
+    "image": "https://mnk.pl/wp-content/uploads/2026/12/DSC06422-scaled-e1797854235543-1024x493.jpg",
+    "source": "Muzeum Narodowe w Krakowie",
+    "also": [],
+    "published": "2026-12-21T11:56:47+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Memphis Bets Big on Art, Architecture and an Archive of Black Life",
+    "summary": "Three years and $220 million later, the Memphis Art Museum aims to be an immediate destination for tourists and locals alike, and a bellwether of the populist turn in museums.",
+    "link": "https://www.nytimes.com/2026/12/16/arts/design/memphis-art-museum.html",
+    "image": null,
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-21T10:47:30+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Au Musée Paul-Valéry, à Sète, Chourouk Hriech expose ses architectures à la beauté trompeuse",
+    "summary": "Les dessins en noir et blanc de cette artiste font voisiner différentes époques et degrés de réalité, multipliant les anomalies troublantes.",
+    "link": "https://www.lemonde.fr/culture/article/2026/12/21/au-musee-paul-valery-a-sete-chourouk-hriech-expose-ses-architectures-a-la-beaute-trompeuse_6824049_3246.html",
+    "image": "https://img.lemde.fr/2026/12/18/1147/0/3713/1856/644/322/60/0/dc4dfb5_upload-1-nbcbjeg3xi85-3a-chourouk-hriech-le-chant-des-seuils-muse-e-paul-valery-2026-2027-cre-dits-photo-nathalie-savale.jpg",
+    "source": "Le Monde",
+    "also": [],
+    "published": "2026-12-21T08:00:06+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Frankie Valli, voix emblématique des Four Seasons, interprète du tube « Can’t Take My Eyes Off You », est mort à l’âge de 92 ans",
+    "summary": "L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « December 1963 (Oh What a Night) ». Il s’est éteint dimanche 20 décembre, à l’âge de 92 ans.",
+    "link": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html",
+    "image": "https://img.lemde.fr/2026/11/16/210/0/1975/987/644/322/60/0/d22c7b6_upload-1-6jvfz6zp77ne-063-451715462.jpg",
+    "source": "Le Monde",
+    "also": [],
+    "published": "2026-12-21T05:21:48+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Dunesday has landed: Avengers: Doomsday and Dune: Part Three break records at the box office",
+    "summary": "Marvel blockbuster overtakes Spider-Man: Brand New Day in first few days as Dune: Part Three helps drive the biggest weekend in North American box office history Early box office results suggest that hotly anticipated superhero movie Avengers: Doomsday has broken Spider-Man: Brand New Day’s record for the biggest…",
+    "link": "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+    "image": "https://i.guim.co.uk/img/media/6f2b7cb893042a5aa6f80fdef3b08fa83df01296/1074_0_2614_2092/master/2614.jpg?width=140&quality=85&auto=format&fit=max&s=71bc89318ecb4c953718042e69ca6f37",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-21T11:28:45+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
+    "summary": "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe.",
+    "link": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
+    "image": "https://img.lemde.fr/2026/12/21/387/0/3000/1500/644/322/60/0/f73de3f_ftp-1-5dipf2xhrbbu-afp-e34u9cr.jpg",
+    "source": "Le Monde",
+    "also": [],
+    "published": "2026-12-21T11:10:45+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+    "summary": "Now 95, the singer recalls how moving in with Woody Guthrie transformed him from a teenage cowboy into a musician with over 40 albums. Martin Scorsese should take notice, he says He lives in a rented bungalow north of San Francisco, where Highway One races alongside the Pacific Ocean and horse-chestnuts grow vast and…",
+    "link": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+    "image": "https://i.guim.co.uk/img/media/723df99eec17cbf74c646d0513126f75b2043ced/0_484_4950_3961/master/4950.jpg?width=140&quality=85&auto=format&fit=max&s=e0547b34639a15ada382160df7078fa8",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-21T11:00:32+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Literatura przez duże L. Książki pod choinkę dla wymagających czytelników",
+    "summary": "Co podarować komuś, kto czyta dużo i od literatury oczekuje czegoś więcej niż sprawnie opowiedzianej historii? Wybraliśmy książki, które zaskakują formą, otwierają nieznane światy, prowokują do myślenia i zostają z czytelnikiem na długo",
+    "link": "https://kultura.gazeta.pl/kultura/7,114528,33187080,literatura-przez-duze-l-ksiazki-pod-choinke-dla-wymagajacych.html",
+    "image": "https://bi.im-g.pl/im/32/a6/1f/z33187122IHG,Czytanie-przy-choince---zdjecie-ilustracyjne.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-21T09:31:00+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "Niepokojące wieści o zdrowiu Michaela Boltona. \"Nie jest dobrze\"",
+    "summary": "Michael Bolton, wykonawca przeboju \"When A Man Loves A Woman\", od trzech lat zmaga się z wyjątkowo agresywnym nowotworem mózgu. Teraz z USA napływają niepokojące informacje o stanie zdrowia 73-letniego wokalisty.",
+    "link": "https://kultura.onet.pl/muzyka/wiadomosci/michael-bolton-jest-powaznie-chory-przyjaciele-nie-kryja-obaw/stqg02z",
+    "image": "https://cdn.kultura.onet.pl/1/RPrk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lYjIwYWU3NjI4ZTA0N2ViMGJlNGYzNjVjNTcwYWFlNi5qcGeSlQMDzQFszQ82zQiPkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-21T10:56:22+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Zmarł aktor Lance Henriksen, znany z „Obcego” i „Terminatora”",
+    "summary": "Amerykański aktor Lance Henriksen, znany m.in. z ról w filmach „Obcy” i „Terminator”, zmarł 17 grudnia w wieku 86 lat – poinformowała w poniedziałek",
+    "link": "https://dzieje.pl/wiadomosci/zmarl-aktor-lance-henriksen-znany-z-obcego-i-terminatora",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20080917_1GY-black-and-white.jpg?h=ad7a1f32&itok=TOWiZMxG",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-21T09:06:45+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Solace in Winter by Mary Lawson review – ‘the Canadian Elizabeth Strout’",
+    "summary": "Community is king in this evocative tale of grief and family struggle in small-town Ontario, a follow-up to the Booker-nominated A Town Called Solace With her affecting stories about small-town communities and troubled familial relationships, it’s easy to see why Mary Lawson, a double Booker prize longlistee, gets…",
+    "link": "https://www.theguardian.com/books/2026/dec/21/solace-in-winter-by-mary-lawson-review-the-canadian-elizabeth-strout",
+    "image": "https://i.guim.co.uk/img/media/8319fb9cce9daf364adb577e3bd401d3962a328a/71_72_2127_1701/master/2127.jpg?width=140&quality=85&auto=format&fit=max&s=ed465ee857411272c0a8e9deca8f9c7f",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-21T09:00:30+00:00",
+    "topic": "literatura"
+   },
+   {
+    "title": "75 lat temu urodził się Przemysław Gintrowski, bard Solidarności, „kompozytor Herberta”",
+    "summary": "21 grudnia 1951 r. urodził się Przemysław Gintrowski, bard Solidarności, kompozytor muzyki do wierszy Zbigniewa Herberta i filmowej. Wraz z Jackiem Kaczmarskim i Zbigniewem Łapińskim przygotowali w 1979 r. program poetycki „Mury”, którego tytułowa piosenka stała się nieformalnym hymnem „Solidarności”.",
+    "link": "https://dzieje.pl/wiadomosci/75-lat-temu-urodzil-sie-przemyslaw-gintrowski-bard-solidarnosci-kompozytor-herberta",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20080509_0KO.jpg?h=d2cecba3&itok=VKr8XQx_",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-21T08:54:09+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "W poniedziałek Dzień Pamięci o Poległych i Zmarłych w Misjach i Operacjach Wojskowych poza Granicami Państwa",
+    "summary": "W poniedziałek, 21 grudnia, obchodzony będzie Dzień Pamięci o Poległych i Zmarłych w Misjach i Operacjach Wojskowych poza Granicami",
+    "link": "https://dzieje.pl/wiadomosci/w-poniedzialek-dzien-pamieci-o-poleglych-i-zmarlych-w-misjach-i-operacjach-wojskowych",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20261220_0W9.jpg?itok=-ZZrzUnO",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-21T07:06:48+00:00",
+    "topic": "teatr"
+   }
+  ]
+ }
+}
