@@ -1,0 +1,725 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T12:59+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+    "source": "BBC News",
+    "also": [
+     "Associated Press",
+     "France 24",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-21T09:41:29+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Media: Kushner postawił Europie ultimatum ws. porozumienia się z Rosją",
+    "summary": "Robi się nieprzyjemnie.",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHFyYWJvZXhzQ2pyUWZydExUZ0JJZ0Z5Q0sxbmoxTVQtNnE3aVJqSzFwb3JESTgxMXZCNmMwTWNtX2h4N0ZXM1ZsZU1xVkJBOU1UaTNUaGFZMWFlMmtkdVUtdzlDWFlKamx6WEZjTDdLekZfbzRYYXVHQjhOLTU0SUt2czdKeVZNTjhlSUp6VE5QX2E3aGlqUDIwQlM2SGstTTB6ZzZMLWEtUnY2TTVrQUlwZmd2NjVOMml3bWpvMnNSUQ?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/18/08/prezydent-usa-donald-trump-fot-636x421-180877e3.jpg",
+    "source": "PAP",
+    "also": [
+     "RMF24",
+     "TVP Info"
+    ],
+    "published": "2026-12-22T06:27:21+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+    "source": "BBC News",
+    "also": [
+     "Euronews Culture",
+     "The Guardian"
+    ],
+    "published": "2026-12-21T17:59:27+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Italy's opposition agrees common platform to challenge Meloni in 2027 election",
+    "summary": "Agreement to present united front against PM in next year’s election marks breakthrough for fragmented opposition",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeTNzVFZ4YlpNQ1JIVWVDRTNCajltZ1hhbHV6WTRiUTVIdzF1eUdyaWdST3dzOF9IZW16clZ0QllyY1hXYjBFLTBWV0JLSkYtbXFXRUlVeWhsTmxtS0RPVFFCcGVHVjA2enlvMTkxWXljdGlIZ1BUMmFxWnNmMXpHdkJtX0FiUEx2dV95OXpvUDVZZndBMlU1WDAzUFZxT3RNaG91SEJURDE3dXRGdkRvWE5uMnVvcGdBbDhPVg?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Financial Times"
+    ],
+    "published": "2026-12-22T11:10:45+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Rosja rehabilituje zbrodniarza. Dzieciom opowiadano o Dzierżyńskim",
+    "summary": "Uczniowie rosyjskich szkół uczestniczyli w poniedziałek w lekcjach podczas których dowiadywali się o wszechstronnej osobowości i cechach przywódczych Feliksa Dzierżyńskiego. Zajęcia to część podejmowanych od kilku miesięcy wysiłków Władimira Putina celem wybielenia odpowiedzialnego za tzw.",
+    "link": "https://www.rmf24.pl/fakty/swiat/news-rosja-rehabilituje-zbrodniarza-dzieciom-opowiadano-o-dzierzy,nIdn,1031332",
+    "image": "https://rmf.rmffm.pl/news/attachments/d0/be/pomnik-feliksa-dzierzynskiego-w-moskwie-fot-636x421-d0be9599.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-21T20:13:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+    "summary": "Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout…",
+    "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+    "image": "https://i.guim.co.uk/img/media/8c0ce3c71fef1da6f058acf831c2a5bead4fa06d/678_0_3538_2832/master/3538.jpg?width=140&quality=85&auto=format&fit=max&s=1a3513d1046b8419d3942e7a16901974",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-22T10:56:13+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+    "summary": "Alice Sharpe appeals for return of cycling medals after Olympic backpack containing them was taken on Monday An Irish Olympic cyclist has said she is “heartbroken” after a series of medals she won were stolen from her car in Cambridge.",
+    "link": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+    "image": "https://i.guim.co.uk/img/media/781ca41ff836c7fef06473c3720ba5730d70edb3/589_0_4785_3829/master/4785.jpg?width=140&quality=85&auto=format&fit=max&s=e0a7ffb224d7b07fa747f54a2f0ea3b9",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-22T10:32:43+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+    "summary": "Scientists credit cleaner cars for 10-year turnaround but NO 2 levels remain above WHO guidelines in many cities Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found.",
+    "link": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+    "image": "https://i.guim.co.uk/img/media/2a7595fed15091914cc7026f8c9d2f657ad03622/969_0_7217_5773/master/7217.jpg?width=140&quality=85&auto=format&fit=max&s=15b0bc990ad25808aa4191d689b5ae7b",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-22T09:00:02+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Nowe BMW X5 to prawdziwa rewolucja. Niemcy zaskoczyli",
+    "summary": "Premiera piątej generacji BMW X5 przyniosła prawdziwą rewolucję – auto zaprojektowane w stylistyce Neue Klasse z jednej strony nawiązuje do dawnych, kultowych modeli bawarskiej marki, z drugiej – oferuje ultranowoczesne rozwiązania, w tym całkowicie zmienioną linię nadwozia i kokpit. Ale to dopiero początek zmian.",
+    "link": "https://www.newsweek.pl/trendy-i-inspiracje/motoryzacja/nowe-bmw-x5-to-nokaut-dla-konkurencji-niemcy-zaskoczyli/xrm624g",
+    "image": "https://ocdn.eu/pulscms-transforms/1/vVQk9kpTURBXy8zYzIxMjljY2M4ZjI3YTE3MjY5ZjBjYTlhM2JiYjNhOC5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-22T11:07:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-21T18:58:37+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Europa w odwrocie. Tak źle nie było od ponad dekady",
+    "summary": "Euro zmierza ku największemu rocznemu spadkowi względem dolara amerykańskiego od ponad dekady. Stoją za tym trzy główne czynniki.",
+    "link": "https://businessinsider.com.pl/gospodarka/kurs-euro-pod-presja-ceny-gazu-i-stopy-procentowe-ciaza-walucie/ejltkcd",
+    "image": "https://cdn.businessinsider.com.pl/1/bLtk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MTY0ZTZjZDgyODcxMzRlMjk1ZTVjYWE2M2U0ZjQ3MC5wbmeTlQNfAM0FoM0DKpMFzQlgzQZAlQfZjGh0dHBzOi8vY2RuLmJ1c2luZXNzaW5zaWRlci5jb20ucGwvMS9KMnNrOWs0YUhSMGNITTZMeTlqWkc0dVluVnphVzVsYzNOcGJuTnBaR1Z5TG1OdmJTNXdiQzlwYldjdlozSmhabWxyWVMxaGFTMTJNUzV3Ym1lUmxRSUFMTVBEM2dBQ29UQUhvVEVFBsIA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-22T10:57:48+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Ambasador Francji w Polsce: Ukraina wygra tę wojnę. Jest odważniejsza",
+    "summary": "Etienne de Poncins był gościem TVN24.",
+    "link": "https://tvn24.pl/polska/ambasador-francji-w-polsce-ukraina-wygra-te-wojne-jest-odwazniejsza-st9400468",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-wywiad-z-ambasadorem-francji-w-polsce-ph9400661/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-22T10:22:53+00:00",
+    "topic": "bezpieczeństwo"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
+    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News",
+     "France 24",
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2026-12-22T01:21:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Best of FT Alphaville’s 2026",
+    "summary": "Come all ye faithful",
+    "link": "https://www.ft.com/content/b4288dd8-068e-4fd8-81e8-8454514d7d6f",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/11d230a683cc50761ccf0a21d410e927ab0c59c4-1827x1357.jpg?w=140",
+    "source": "Financial Times",
+    "also": [
+     "Euronews Culture",
+     "Smithsonian Magazine",
+     "The Art Newspaper"
+    ],
+    "published": "2026-12-22T06:00:03+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72",
+    "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdW55ZkNYQ1Y4TlJRbjJEb1pwdmR4RnlPQ0QzelE2NTZZN25UVUdEYzltMjA4dzhHeHNfbWxwWFQtSUVhNUQwZThReTlFa0V2N1RiamNqU1FTeGw5QjVINjdjd0ZUTnM1MzhheFlhWUNXTGVxaVlzcElXMWxPdjZaV2hNWjlpNUxzQ3E3aFQ3U3NSTC1aaE1UOGpPbFZvUGtLRGthVnktNHdSLWZHVTlpNi0zR3dMUE9pa3ZKcklKeTZkZXNrUTZYdw?oc=5",
+    "image": "https://i.guim.co.uk/img/media/d51841fd2d0ffccd459446947177350269ee20e6/372_0_3320_2656/master/3320.jpg?width=140&quality=85&auto=format&fit=max&s=ebaec5744762efcdcc9021400887877e",
+    "source": "Reuters",
+    "also": [
+     "Associated Press",
+     "The Guardian"
+    ],
+    "published": "2026-12-21T13:28:08+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
+    "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzRqUTZMNWRDcGViNVBYS0xhMDhuc3RKYWJyTTFYNHdBTVBsMHItb2RDZGFMelJZZ2FwNENFMDRxZHhZdmx6RW9KdGVVYWdOUGNGWWV6a1lyd21FVGdaLWtNLW05N0xyMndYOVUzZkxVNHNQSWgzNjFCRFZQbUZKdl9HTzdxYzA3UUs4Z3FicEJPd2ZzdXc2aUk1di1IcE5ZdkdVaWRnUFVQSVBFenRVQ1I4dG1JWGpn?oc=5",
+    "image": null,
+    "source": "Associated Press",
+    "also": [
+     "Euronews",
+     "NPR"
+    ],
+    "published": "2026-12-21T21:58:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+    "summary": "Iraqi security forces at a protest in Baghdad on Monday against an attack in southern Iraq.",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+    "image": "https://static01.nyt.com/images/2026/01/21/multimedia/21int-Iraq-Strike-fgpl/21int-Iraq-Strike-fgpl-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-22T07:20:54+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4?oc=5",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
+    "source": "Associated Press",
+    "also": [
+     "BBC News"
+    ],
+    "published": "2026-12-22T02:07:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "China summons chipmakers over threat from new US export controls, FT reports",
+    "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Financial Times"
+    ],
+    "published": "2026-12-22T05:29:24+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-22T11:42:30+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+    "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of…",
+    "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+    "image": "https://i.guim.co.uk/img/media/810b2a9d5e8862ab2a05c5e2fa0fc7a5ed6fa891/965_0_4827_3861/master/4827.jpg?width=140&quality=85&auto=format&fit=max&s=5ffc6a2bdf752ddd20329c9f4181fc04",
+    "source": "The Guardian",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-21T14:31:15+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "India bans foreigners from joining anti-government protests",
+    "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5f94/live/32c1c1a0-fddb-11f1-b2ba-512104b4ad08.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-22T07:46:08+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+    "summary": "Israeli government steps up protection for security minister after weekend of far-right violence. Plus our writers on the best of this year’s television Good morning. Israel’s new prime minister, Gadi Eisenkot, will meet Donald Trump today for a high-stakes summit that both sides hope will begin to repair an alliance…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+    "image": "https://i.guim.co.uk/img/media/5dde0c364bc2692968c205378c7ce35b4a76f585/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e0527db25a8f8685e90479f417d32ea4",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-22T11:41:12+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+    "summary": "New U.S. legislation passed unanimously by the House and the Senate is aimed at cracking down on the flow of the most advanced semiconductors to China.",
+    "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-22T11:34:54+00:00",
+    "topic": "technologie"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "13-letnia Arefeh Azimi wbiegła na murawę podczas meczu irańskiej ekstraklasy, wywołując poruszenie na trybunach i w mediach społecznościowych. Jej zachowanie spotkało się z entuzjastyczną reakcją kibiców, ale zupełnie inaczej zareagowała federacja.",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/cf/41/prezydent-karol-nawrocki-fot-636x421-cf41c13b.jpg",
+    "source": "PAP",
+    "also": [
+     "Interia",
+     "Magazyn Szum",
+     "National Geographic Polska",
+     "Polsat News"
+    ],
+    "published": "2026-12-22T10:13:47+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Komunikat KNF",
+    "summary": "Ustawa budżetowa na 2027 rok wysłana z Sejmu do Kancelarii Prezydenta. Karol Nawrocki ma siedem dni na podjęcie decyzji, a do wyboru dwie opcje. Przegłosowany w parlamencie budżet zakłada potężny deficyt państwa. Wiadomo, na co zostanie przeznaczona lwia część środków.",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWxoTjVXQ09jWllQcnVjeWVGMENjZzlfZV8yYTdUSGZqdFhINjQ3Vk9DYkd1QzhBZGx5NEVCMEViMGhNQm5EM2J4dTRuR0U2RGVUUDhaT2hhalBEdzZKdkRSRUd6WXlGdHM4dzlpclVnZ2tzbTRHbU1nR29kT1I5bA?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/c1/c9/fot-636x421-c1c98dca.jpg",
+    "source": "PAP",
+    "also": [
+     "Interia",
+     "Polsat News",
+     "RMF24 Kraków",
+     "Radio Kraków"
+    ],
+    "published": "2026-12-21T13:50:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Prezydent Karol Nawrocki zawetował dwie kolejne ustawy",
+    "summary": "Prezydent Karol Nawrocki zawetował nowelizację Kodeksu wyborczego w sprawie corocznego ogłaszania przez PKW liczby posłów wybieranych w danym okręgu, a także ustawę sankcyjną. Szef MSZ Radosław Sikorski napisał, że \"prezydent nie zgadza się, aby były kary za łamanie sankcji nakładanych na Rosję\".",
+    "link": "https://www.rmf24.pl/fakty/polityka/news-prezydent-karol-nawrocki-zawetowal-dwie-kolejne-ustawy,nIdn,1031377",
+    "image": "https://rmf.rmffm.pl/news/attachments/60/22/fot-636x421-60221c30.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia",
+     "TVN24"
+    ],
+    "published": "2026-12-22T09:25:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Bogdan Święczkowski nie stawił się na pierwsze wezwanie Prokuratury Krajowej",
+    "summary": "Głos zabrał obrońca odsuniętego prezesa TK.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-bogdan-swieczkowski-nie-stawil-sie-na-pierwsze-wezwanie-prok,nIdn,1031385",
+    "image": "https://rmf.rmffm.pl/news/attachments/a0/4c/bogdan-swieczkowski-fot-636x421-a04cad86.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-22T10:15:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Były senator PiS przesłuchany w szpitalu. Nie stawiał się na wezwania",
+    "summary": "Były senator PiS Kazimierz Jaworski został przesłuchany jako świadek w śledztwie dotyczącym nieprawidłowości związanych z unijnymi dofinansowaniami na fotowoltaikę - poinformowała Prokuratura Okręgowa w Lublinie. Od marca nie stawiał się na wezwania śledczych.",
+    "link": "https://www.rmf24.pl/regiony/lublin/news-byly-senator-pis-przesluchany-w-szpitalu-nie-stawial-sie-na-,nIdn,1031373",
+    "image": "https://rmf.rmffm.pl/news/attachments/9b/7b/kazimierz-jaworski-fot-636x421-9b7b3767.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-22T08:56:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Wyciekły dane członków programu lojalnościowego sieci IKEA - media",
+    "summary": "Wyciekły dane członków programu lojalnościowego sieci Ikea. Jak przekazało biuro prasowe polskiego oddziału firmy dotyczy to także klientów sieci w Polsce.",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1RTT04ySnVGaGZMcW1iLTlNcTFnQXJndXhINnVERTVfa3FGY1FZNHdOM2NpdFE0cWlkNm5iWmF5ckppMGQ0UnpBSGRZWmVfTjJxb2RnQlJsVVA1bmc0dkEweFdBSDZNVHRDZ1g1NHQ1WTVaTldxcmQ0blF1RnlwWmllNzVVUTRzUGhTWUxiTmVTemFFMzNWQVNaNnZ0X1U1MEtfMmFKM1Mxb2s?oc=5",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-ikea-ph8962900/alternates/LANDSCAPE_1280",
+    "source": "PAP",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-21T19:22:00+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "\"Nic nie zwiastowało tragedii\". 25 lat temu zmarł Grzegorz Ciechowski",
+    "summary": "Dostałem wiadomość, że Grzegorz Ciechowski niespodziewanie zasłabł, a jego stan z każdą godziną wydaje się coraz gorszy - tak dziennikarz muzyczny Leszek Gnoiński wspominał dramatyczne dni grudnia 2001 roku. Jak podkreślał, nic nie zapowiadało tragedii. Dziś mija 25 lat od śmierci legendarnego muzyka.",
+    "link": "https://tvn24.pl/kultura-i-styl/grzegorz-ciechowski-zmarl-25-lat-temu-nic-nie-zwiastowalo-tragedii-st9400372",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-pap-19830501-02d-1-ph9400388/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-22T09:17:50+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Najnowsze dane ze sklepów",
+    "summary": "Sprzedaż detaliczna w cenach stałych w listopadzie wzrosła o 5,4 procent rok do roku - podał we wtorek Główny Urząd Statystyczny. W ujęciu miesięcznym odnotowano spadek o 1,8 procent.",
+    "link": "https://tvn24.pl/biznes/z-kraju/sprzedaz-detaliczna-w-listopadzie-2026-nowe-dane-gus-st9400334",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-7zv1on-zakupy-sklep-supermarket-wozek-shutterstock_2420523049-ph7927455/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Business Insider Polska"
+    ],
+    "published": "2026-12-22T08:36:32+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "\"Perlage\" wygrywa. Jest wyrok w konflikcie o wodę",
+    "summary": "Producent wód Cisowianka, Perlage i Nałęczów Zdrój wygrał w sądzie z firmą Cechini-Dystrybucja sp. z o.o. w sporze o naruszenie prawa ochronnego na znak towarowy \"Perlage\". Sąd Okręgowy w Warszawie zakazał m.in. dystrybucji wody \"Cechini Frizzante\" w niebieskich opakowaniach.",
+    "link": "https://businessinsider.com.pl/gospodarka/jest-wyrok-w-konflikcie-o-wode-perlage-wygrywa-w-pierwszej-instancji/g15vmyy",
+    "image": "https://cdn.businessinsider.com.pl/1/BWrk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8wOTdmOWRhOGIwZGRmNmFlMWYzOTcxZjIzZTUzZTliNi5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-22T11:47:53+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Nowe ceny maksymalne paliw. Tyle kierowcy zapłacą dzień przed Wigilią",
+    "summary": "Ministerstwo Energii opublikowało ceny maksymalne paliw, które będą obowiązywały w środę 23 grudnia. Kierowcy dzień przed Wigilią zapłacą nieco więcej niż w we wtorek i miniony weekend, ale podwyżki nie są duże. Za litr oleju napędowego zapłacą nie więcej niż 6 zł 91 gr.",
+    "link": "https://businessinsider.com.pl/wiadomosci/ceny-paliw-na-swieta-rosna-ministerstwo-energii-wprowadza-nowe-limity/v7bjfrk",
+    "image": "https://cdn.businessinsider.com.pl/1/0tXk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83MWVhNzAwNGY1MjU2ZTU0ZTlkZWIyZjJjODExNTlkMC5wbmeSlQPMlgDNBPPNAsmTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2026-12-22T11:47:16+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Ten uroczy domek znają wszyscy fani filmu „The Holiday”. Teraz można w nim zamieszkać",
+    "summary": "„The Holiday” od lat pozostaje jednym z najchętniej oglądanych filmów świątecznych, a jego niekwestionowaną gwiazdą jest kamienny domek Iris. Fani produkcji z Kate Winslet i Cameron Diaz przez lata wierzyli, że ta przytulna chatka czeka na nich na angielskiej prowincji.",
+    "link": "https://www.national-geographic.pl/traveler/kierunki/ten-uroczy-domek-znaja-wszyscy-fani-filmu-the-holiday-teraz-mozna-w-nim-zamieszkac/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/59/domek-z-filmu-the-holiday.png",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-22T11:32:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Nie każdy szpital dostanie premię. NFZ zaostrza zasady",
+    "summary": "Narodowy Fundusz Zdrowia (NFZ) proponuje nowe zasady premiowania operacji onkologicznych. Od nowego roku 25-procentowy bonus mają otrzymywać tylko ośrodki wykonujące znacznie więcej zabiegów niż obecnie wymagane minimum, a placówki z najmniejszą liczbą operacji muszą liczyć się z obniżeniem wyceny o 10 procent.",
+    "link": "https://tvn24.pl/zdrowie/nfz-zmienia-zasady-operacji-raka-od-2027-roku-nowe-warunki-st9400624",
+    "image": "https://tvn24.pl/_e/i/biznes/najnowsze/cdn-zdjecie20c115d0c8dae19805054c583a41741c-z-publicznych-pieniedzy-w-2013-roku-na-zdrowie-wydalismy-prawie-75-mld-zlotych-ph4193509/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-22T11:22:23+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Kim jest człowiek, który powoływał się na wpływy w kancelarii Karola Nawrockiego? \"Kluczowe jest jedno\"",
+    "summary": "— W jaki sposób ABW ma chronić Karola Nawrockiego przed synem jego kolegi, który twierdzi, że przez fundację pierwszej damy jest w stanie załatwić u Karola Nawrockiego ułaskawienie? Co ma zrobić ABW z takimi gośćmi? — pyta w \"Stanie Wyjątkowym\" Andrzej Stankiewicz. Grzegorz Pellowski, ojciec Mateusza P.",
+    "link": "https://www.newsweek.pl/polska/polityka/kim-jest-grzegorz-pellowski-jego-syn-powolywal-sie-na-wplywy-u-karola-nawrockiego/z4h9jxx",
+    "image": "https://ocdn.eu/pulscms-transforms/1/W4Zk9kpTURBXy80MTQ2ZjJiMzkyNTU2ZThkYTNjZTQ0MjAwZTY3MzM1ZC5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-22T11:18:51+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Prywatne baseny nad przepaściami i apartamenty wykute w skale. Tak wygląda najpiękniejszy hotel na świecie",
+    "summary": "O wyjątkowości hotelu nie zawsze decydują jego standard, bogactwo wyposażenia czy zakres oferowanych usług. Niekiedy to sama architektura obiektu i sposób, w jaki wpisuje się on w otaczający krajobraz, stanowią o jego atrakcyjności.",
+    "link": "https://www.national-geographic.pl/traveler/kierunki/prywatne-baseny-nad-przepasciami-i-apartamenty-wykute-w-skale-tak-wyglada-najpiekniejszy-hotel-na-swiecie/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/59/desert-rock-resort.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-22T10:02:29+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "33-latek uciekł z aresztu w Krakowie. Miał wyjść z grupą pracowników",
+    "summary": "33-latek, który w poniedziałek uciekł z aresztu śledczego przy ul. Montelupich w Krakowie, trafił za kratki niespełna dwa tygodnie temu – dowiedziało się Radio Kraków. W mieście trwa obława.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/33-latek-uciekl-z-aresztu-w-krakowie-mial-wyjsc-z-grupa-pracownikow/189250",
+    "image": "https://rmf.rmffm.pl/news/attachments/8b/38/zdj-pogladowe-areszt-sledczy-przy-ul-636x421-8b38c814.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "RMF24",
+     "RMF24 Kraków"
+    ],
+    "published": "2026-12-21T18:22:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Ucieczka więźnia w Krakowie. Trwa obława",
+    "summary": "Więzień uciekł z aresztu śledczego przy ul. Montelupich w Krakowie - potwierdził Interii mł. asp. Mateusz Lenartowicz z wojewódzkiej policji. Ze wstępnych ustaleń wynika, że 33-latek przebrał się za pracownika cywilnego i opuścił teren aresztu wraz z pracownikami firmy zewnętrznej. Trwa obława.",
+    "link": "https://www.rmf24.pl/regiony/krakow/news-ucieczka-wieznia-w-krakowie-trwa-oblawa,nIdn,1031318",
+    "image": "https://rmf.rmffm.pl/news/attachments/26/b4/areszt-sledczego-przy-ul-montelupich-w-krakowie-fot-636x421-26b4f6e7.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia"
+    ],
+    "published": "2026-12-21T18:05:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Mieszkańcy Mydlnik walczyli o szkołę. Wreszcie dostali konkretną odpowiedź",
+    "summary": "Przełom w sprawie planowanej rozbudowy Szkoły Podstawowej numer 138 w Krakowie. Po petycji rodziców magistrat potwierdza: inwestycja ma zapewnione wieloletnie finansowanie.",
+    "link": "https://lovekrakow.pl/mieszkancy-mydlnik-walczyli-o-szkole-wreszcie-dostali-konkretna-odpowiedz",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/ac1b2152a2803206a72f6d79f7541005.jpg.webp?itok=ENPE7jNi",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-22T11:48:05+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Siatka nie wystarczyła. Z kamienicy na Kalwaryjskiej posypał się gruz",
+    "summary": "Siatka miała zabezpieczać elewację, ale fragment gzymsu i tak spadł na chodnik. Do zdarzenia doszło w niedzielny wieczór na ul. Kalwaryjskiej. Budynek czeka przebudowa.",
+    "link": "https://lovekrakow.pl/siatka-nie-wystarczyla-z-kamienicy-na-kalwaryjskiej-posypal-sie-gruz",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/e7fc451f5e6667cd074f73559bd87af1.JPG.webp?itok=wzYxGuDR",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-22T09:18:02+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Walka z turystyką. „Naszą ambicją jest przywrócić Rynek Krakowianom”",
+    "summary": "Pięć i pół miliona złotych rocznie na promocję turystyki, a w nowym budżecie – zero. Zastępca prezydenta Krakowa dr Karol Wałachowski mówi, że miasto kończy dopłacanie do ściągania kolejnych gości. W rozmowie z LoveKraków.pl przekonuje, że za koszty turystyki powinna płacić branża, a nie mieszkańcy.",
+    "link": "https://lovekrakow.pl/walka-z-turystyka-nasza-ambicja-jest-przywrocic-rynek-krakowianom",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-11/3d2bdfe7eea5fff1423ddfa3c1ba1efc.JPG.webp?h=41f55a5b&itok=HoJ6OVHH",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-22T07:00:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Technologia przy świątecznym stole. Łączy czy dzieli pokolenia?",
+    "summary": "Świąteczny stół. Czy komputer i media społecznościowe są tylko powodem międzypokoleniowych konfliktów, czy też może z tego wypłynąć jakieś dobro? Rozmawiają: Prof. Agnieszka Walecka-Rynduch z Instytutu Dziennikarstwa, Mediów i Komunikacji Społecznej Uniwersytetu Jagiellońskiego, autorka prac naukowych o pokoleniu alfa…",
+    "link": "https://radiokrakow.pl/audycje/publicystyka/co-niesie-dzien/radiowy-wos/technologia-przy-swiatecznym-stole-laczy-czy-dzieli-pokolenia/189265",
+    "image": "https://radiokrakow.pl/media/article/189265/8a8dee9c6a4938c06b181e581e05f007.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-22T10:42:35+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Kraków/ Politechnika kupiła za 35 mln zł budynek w Czyżynach",
+    "summary": "Kraków/ Politechnika kupiła za 35 mln zł budynek w Czyżynach tryton wt., 12/22/2026 - 09:47 2 minuty",
+    "link": "https://naukawpolsce.pl/aktualnosci/news%2C116555%2Ckrakow-politechnika-kupila-za-35-mln-zl-budynek-w-czyzynach.html",
+    "image": "https://naukawpolsce.pl/sites/default/files/styles/new_720_x_405/public/202612/NowybudynekPolitechnikiKrakowskiejCzyzyny5.JPEG?itok=KPqxP9mf",
+    "source": "Nauka w Polsce",
+    "also": [],
+    "published": "2026-12-22T08:47:00+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Tarnów będzie większy? Radni nie chcą rozmawiać, ale prezydent nie zamyka tematu",
+    "summary": "Tarnowscy radni nie chcą rozmawiać o możliwości przyłączenia do miasta terenów sąsiedniej gminy Tarnów. Taki pomysł po kilku latach powrócił za sprawą petycji jednego z mieszkańców, który chciał powołania specjalnych komisji w obu samorządach, zajmujących się tym tematem.",
+    "link": "https://radiokrakow.pl/wiadomosci/tarnow/tarnow-bedzie-wiekszy-radni-nie-chca-rozmawiac-ale-prezydent-nie-zamyka-tematu/189263",
+    "image": "https://radiokrakow.pl/media/article/189263/7008a3b6d9fcdf6b2cab9829daad2310.jpg",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-22T08:26:59+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Uciekł z aresztu śledczego w Krakowie. Finał policyjnej obławy",
+    "summary": "33-latek, który uciekł z aresztu śledczego przy ulicy Montelupich w Krakowie, został zatrzymany - potwierdził Interii mł. asp. Mateusz Lenartowicz z wojewódzkiej policji. Mężczyznę ujęto na terenie powiatu kieleckiego w woj. świętokrzyskim. Tam awanturował się na stacji benzynowej.",
+    "link": "https://wydarzenia.interia.pl/krakow/news-uciekl-z-aresztu-sledczego-w-krakowie-final-policyjnej-oblaw,nId,23591576",
+    "image": "https://i.iplsc.com/-/000NNZ3C8BXS8OQP-C321.webp",
+    "source": "Interia",
+    "also": [],
+    "published": "2026-12-22T05:37:47+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Oszukał funkcjonariusza i uciekł z więzienia. Policyjna obława w Krakowie",
+    "summary": "Z krakowskiego aresztu śledczego przy ul. Montelupich uciekł osadzony - potwierdził polsatnews.pl. Wszystko wskazuje na to, że mężczyzna przebrał się w strój pracownika zewnętrznej firmy wykonującej prace na terenie zakładu. Obecnie trwa obława za uciekinierem.",
+    "link": "https://www.polsatnews.pl/wiadomosc/2026-12-21/oblawa-za-wiezniem-w-krakowie-mezczyzna-uciekl-z-aresztu/",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/r8/r8y7f4ri7b7e65fyc1hci63kd7owvhcq.png",
+    "source": "Polsat News",
+    "also": [],
+    "published": "2026-12-21T18:23:00+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Works seized from Picasso exhibition in European forgery probe",
+    "summary": "Between 5,500 and 6,500 artworks were confiscated in raids on homes and storage facilities in Belgium",
+    "link": "https://www.theartnewspaper.com/2026/12/22/works-seized-from-picasso-exhibition-in-european-forgery-probe",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/afda0f991ecf0315e614e4562cdc807d5bcdefa6-2968x1972.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-22T09:08:47+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Why artists can help us to navigate AI disruptions",
+    "summary": "Performers and creators have always responded to the challenges of technological change—and AI is no different",
+    "link": "https://www.theartnewspaper.com/2026/12/22/why-artists-can-help-us-to-navigate-ai-disruptions",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/d3fd6c52e30718235b873cc34b8b3691b6186def-3816x2938.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-22T08:59:16+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Nice’s contemporary art museum reopens following controversial redevelopment",
+    "summary": "Mamac director discusses partial revamp amid criticism of renovation works",
+    "link": "https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment",
+    "image": null,
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-22T11:34:12+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Śląskie/ Nikiszowiec, Spodek i gmach urzędu wojewódzkiego wśród katowickich planów filmowych",
+    "summary": "Nikiszowiec, Giszowiec, Spodek, budynek Śląskiego Urzędu Wojewódzkiego czy dawne obiekty przemysłowe — to niektóre z katowickich lokalizacji wykorzystywanych podczas realizacji polskich i zagranicznych filmów oraz seriali. Wśród nich są m.in. „Strefa interesów”, „Ołowiane dzieci” i „Akademia Pana Kleksa”.",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWR0REU0NzJLWkc4X1FXZkNqeWVyYTlxSGZuX3g3d1JQc1ljcnJ3TTVsWVJaQlZjbnlTdDdCdEZHSGlmMWFtWXEzbnd2eDRfSWhKNHRDOTRrU0xYYjJ6N0Nvbzd2cHVaZEhqUjBXMkc3TEx1LXRJN1ZoVGFGZmxfSy1kWXB0c3BsYkdZTVNPVl9rQ3g1b28wTm84VWVNRDI2WGM5eWY1TFpuWEF2TEhqTG1ET2w1VTJ0dWdHNE1xRXFhQQ?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20081116_14S.jpg?h=0747b86c&itok=OhI4L8S1",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-21T12:59:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Kustoszka Muzeum Poczty: kartka świąteczna to nie tylko życzenia, ale też pamiątka",
+    "summary": "Kartki bożonarodzeniowe, niegdyś",
+    "link": "https://dzieje.pl/wiadomosci/kustoszka-muzeum-poczty-kartka-swiateczna-nie-tylko-zyczenia-ale-tez-pamiatka",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20201218_17T.jpg?itok=IygcFyex",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-22T06:50:08+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Muzeum-Zamek w Łańcucie dostanie 12 mln rocznie z budżetu MKiDN",
+    "summary": "Dotacja podmiotowa Ministerstwa Kultury i Dziedzictwa Narodowego na działalność Muzeum-Zamku w Łańcucie od przyszłego roku wyniesie 12,1 mln zł. - podaje w poniedziałek resort.",
+    "link": "https://dzieje.pl/wiadomosci/muzeum-zamek-w-lancucie-dostanie-12-mln-rocznie-z-budzetu-mkidn",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20241121_0KV.jpg?itok=SPosbH1I",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-22T06:28:50+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "You Can Never See Everything, and These Celebrity Documentaries Show Why",
+    "summary": "A wide-eyed Elizabeth Holmes with Nathan Fielder in “You Can See Everything.”",
+    "link": "https://www.nytimes.com/2026/12/22/movies/melania-musk-you-can-see-everything.html",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/inscrutable-docs-01-pzlm/inscrutable-docs-01-pzlm-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-22T10:00:56+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
+    "summary": "In 2026, war loomed larger than ever over the art world.",
+    "link": "https://www.artnews.com/art-news/news/the-year-in-conflict-war-in-iran-and-ukraine-art-1234811321/",
+    "image": null,
+    "source": "ARTnews",
+    "also": [],
+    "published": "2026-12-22T10:00:00+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "\"Dziedzictwo\", odcinek 1098. Co wydarzy się w serialu?",
+    "summary": "Przed widzami 1098. odcinka serialu \"Dziedzictwo\" sporo atrakcji. Co tym razem czeka bohaterów popularnego serialu? Otóż Sinan, który już oświadczył się Aynur, zjawia się z kwiatami, by oficjalnie prosić Adalet o rękę dziewczyny. Zakochani planują wspólne życie w Ankarze.",
+    "link": "https://kultura.onet.pl/telewizja/seriale-zagraniczne/dziedzictwo-odcinek-1098-co-wydarzy-sie-w-serialu/715xr48",
+    "image": "https://cdn.kultura.onet.pl/1/uFwk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy82M2E4OTRhMjU3ZjI1MWU4OTcyYjI5ZjBhZDZhYzE3Yi5qcGeRkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-22T06:02:49+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "A Movie Theater for Those Short on Time, Attention and Cash",
+    "summary": "Shorts Movie Theater, which opened this fall in a former dance club in Bushwick, Brooklyn, is one of the world’s only theaters dedicated solely to short films, with screenings that cost as little as $1.",
+    "link": "https://www.nytimes.com/2026/12/22/movies/shorts-movie-theater-nyc-short-films.html",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00xp-shorts-theater-promo-mczt/00xp-shorts-theater-promo-mczt-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-22T10:00:53+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Who Decides What A.I. Music Is?",
+    "summary": "As music made with artificial intelligence becomes more pervasive, record labels, artists and streaming platforms can’t agree on how to label it.",
+    "link": "https://www.nytimes.com/2026/12/22/arts/music/ai-music-labeling-detection.html",
+    "image": "https://static01.nyt.com/images/2026/12/22/arts/22cul-ai-detection-promo/22cul-ai-detection-promo-mediumSquareAt3X-v2.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-22T10:00:48+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Zagraniczni krytycy ostrzegają przed polskim serialem Netfliksa. \"Trudno się to ogląda\"",
+    "summary": "Najnowszy polski serial Netfliksa zyskał uznanie zagranicznych krytyków. Reżysera produkcji Mateusza Rakowicza i scenarzystę Łukasza Bluszcza zainspirowały prawdziwe wydarzenia.",
+    "link": "https://kultura.gazeta.pl/kultura/7,127222,33189617,zagraniczni-krytycy-ostrzegaja-przed-polskim-serialem-netfliksa-trudno.html",
+    "image": "https://bi.im-g.pl/im/72/a4/1f/z33178994IHG,-Bunt----kadr-z-serialu.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-22T08:00:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Wypadek na planie \"Kevina samego w domu\". Niewinna scena skończyła się fatalnie. \"Mam po tym bliznę\"",
+    "summary": "\"Kevin sam w domu\" to jeden z najpopularniejszych filmów świątecznych, który od lat przyciąga widzów przed telewizory. Choć komedia słynie z zabawnych scen i pomysłowych pułapek, podczas zdjęć doszło do nieprzyjemnego incydentu. Jeden z aktorów do dziś nosi jego ślad na swoim ciele.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,33142523,wypadek-na-planie-kevina-samego-w-domu-niewinna-scena-skonczyla.html",
+    "image": "https://bi.im-g.pl/im/2c/9b/1f/z33142572IHG,Home-Alone--1990--Trailer--1---Movieclips-Classic-.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-22T07:16:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Świąteczne piosenki opanowały Billboard Hot 100. Mariah Carey nie ma sobie równych",
+    "summary": "Świąteczna gorączka całkowicie zdominowała amerykańską listę przebojów Billboard Hot 100. Wszystkie utwory w pierwszej dziesiątce zestawienia to bożonarodzeniowe hity, a na samym szczycie niezmiennie króluje Mariah Carey z \"All I Want for Christmas Is You\". Piosenka spędza na pierwszym miejscu już 25.",
+    "link": "https://kultura.onet.pl/muzyka/wiadomosci/billboard-hot-100-w-swiatecznym-wydaniu-mariah-carey-znow-kroluje/mj50x0c",
+    "image": "https://cdn.kultura.onet.pl/1/ggRk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8yYzY5NDdhMDc4OWJiNjdmZWJkMjBiNjdmNmMxNDdkNC5qcGeSlQPNAYbNAtzNB5vNBEeTBc0JYM0GQN4AAqEwB6ExBA",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-22T07:52:45+00:00",
+    "topic": "muzyka"
+   }
+  ]
+ }
+}
