@@ -1,0 +1,721 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T13:11+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg",
+    "source": "BBC News",
+    "also": [
+     "France 24",
+     "The Guardian"
+    ],
+    "published": "2026-12-30T11:29:11+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Turkey says its Russian S-400 defence systems have left the country",
+    "summary": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Euronews"
+    ],
+    "published": "2026-12-30T11:19:29+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC News",
+    "also": [
+     "France 24",
+     "Reuters"
+    ],
+    "published": "2026-12-29T11:19:52+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
+    "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-30T10:01:28+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Corsican crime figure shot dead in French Riviera",
+    "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
+    "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dfc3/live/6c608ae0-0439-11f2-867a-3f6d23f2a099.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-30T11:50:23+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Le Pen’s Ascent in France Casts a Shadow Over the E.U.",
+    "summary": "The French far-right leader Marine Le Pen speaking during a political rally in Orleans in October. If she wins the presidential race next year, she is likely to try to limit the European Union from within.",
+    "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-30T11:33:01+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated film, and who has died aged 93.",
+    "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "image": "https://i.guim.co.uk/img/media/2abe7b7a5a258576b521b020b08d66197473205f/358_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=be9e6b34dd5db0c4af90e9610404423a",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-30T11:08:50+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+    "summary": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UK A new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel coast.",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+    "image": "https://i.guim.co.uk/img/media/50d4376ff1b4301c72fe1706e6d884132cde0ff3/373_0_6713_5370/master/6713.jpg?width=140&quality=85&auto=format&fit=max&s=25d7c12c0ce052541aac86c7c2c6e7ae",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-30T10:58:37+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+    "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has taken her lifetime earnings beyond £3bn from the global online gambling empire she grew from a portable building in Stoke-on-Trent , after awarding…",
+    "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+    "image": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=140&quality=85&auto=format&fit=max&s=92bbe816f5442a55782ee768c0edface",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-30T10:49:18+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Following the Footsteps of Freud in Rome",
+    "summary": "The steps that lead to Rome’s San Pietro in Vincoli church and Michelangelo’s statue of Moses, which Freud was obsessed with.",
+    "link": "https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30trav-freud-rome-02-jwvg/30trav-freud-rome-02-jwvg-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-30T10:00:15+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Tona narkotyków, miliony złotych i szyfrowane komunikatory. 17 osób w areszcie",
+    "summary": "Ponad 1,3 tony marihuany miała przemycić do Polski międzynarodowa grupa przestępcza, której lider mieszkał w Hiszpanii. W rozpracowaniu gangu polskim śledczym pomagały służby czterech europejskich państw oraz amerykańskie FBI. W sprawie aresztowano 17 osób, zabezpieczono majątek wart ponad 10 milionów złotych.",
+    "link": "https://tvn24.pl/tvnwarszawa/wlochy/warszawa-tona-narkotykow-miliony-zlotych-i-szyfrowane-komunikatory-17-osob-w-areszcie-st9410362",
+    "image": "https://tvn24.pl/_e/i/tvnwarszawa/najnowsze/cdn-zdjecie-sluzby-rozbily-gang-narkotykowy-ph9410376/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-30T10:10:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Przeżyła dwie wojny, hiszpankę i COVID-19, by dożyć 117 lat. DNA najstarszej kobiety świata ujawniło jej tajemnicę",
+    "summary": "Urodziła się, gdy po ulicach wciąż jeździły powozy konne, a odeszła w epoce sztucznej inteligencji. Zanim Maria Branyas Morera zmarła w wieku 117 lat, oddała naukowcom swoje próbki – a wyniki analizy jej DNA podważają to, co wiemy o starzeniu.",
+    "link": "https://www.national-geographic.pl/ludzie/przezyla-dwie-wojny-hiszpanke-i-covid-19-by-dozyc-117-lat-dna-najstarszej-kobiety-swiata-ujawnilo-jej-tajemnice/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/59/przezyla-dwie-wojny-hiszpanke-i-covid-19-by-dozyc-117-lat-dna-najstarszej-kobiety-swiata-ujawnilo-jej-tajemnice.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2026-12-30T07:48:16+00:00",
+    "topic": "nauka"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "USA: dwa samoloty F-16 zderzyły się na płycie lotniska w Tucson",
+    "summary": "Dwa amerykańskie myśliwce F-16 zderzyły się na płycie lotniska w Tucson w Arizonie i stanęły w płomieniach. Maszyny w momencie wypadku pozostawały na ziemi.",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRS1IY1A0NlNlV2NiNlNCWk1IblR1R0otRlB1b1NwVzZ2UFFScUFTbUhaVU8xNllNa190MjVUOHVoYzFBc3BwUjVQT09PNFBESVBwd3ZFVVU1QVE0YzlkYUxNbnBQdk9wVFFEVG1uaVZvT1BDS2R3MndMNzlnN2VOR1lnNTBjNW82M2dsdVp6RlJpYnN3QXZGa2s3TUt4YXBKVzVRYnVxMTFneUhESkItdktKQUVFRHRVZnc?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/88/04/tuscon-baza-lotnicza-636x421-88044589.jpg",
+    "source": "PAP",
+    "also": [
+     "RMF24",
+     "TVN24",
+     "TVP Info"
+    ],
+    "published": "2026-12-30T06:08:32+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
+    "summary": "Members of Cuba’s armed forces inspect the damage at a naval military facility hit by U.S. strikes in Havana, on Monday.",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA?oc=5",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
+    "source": "Reuters",
+    "also": [
+     "Financial Times",
+     "The New York Times"
+    ],
+    "published": "2026-12-30T05:25:21+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
+    "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "Deutsche Welle"
+    ],
+    "published": "2026-12-30T10:04:54+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+    "summary": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+    "image": null,
+    "source": "Reuters",
+    "also": [
+     "Al Jazeera",
+     "National Geographic"
+    ],
+    "published": "2026-12-30T04:25:31+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Adoption rights campaigner Philomena Lee dies",
+    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6db1/live/6f6206e0-0440-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC News",
+    "also": [
+     "The New York Times"
+    ],
+    "published": "2026-12-30T09:54:11+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Ripple Effects From the Cuba Strikes",
+    "summary": "After the U.S. strikes on a Cuban navy base in Havana on Monday.",
+    "link": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-theworld-cuba-taiwan-vhcp-promo/30int-theworld-cuba-taiwan-vhcp-promo-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "NPR"
+    ],
+    "published": "2026-12-30T06:26:08+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "What will you be drinking in 2027?",
+    "summary": "Apple brandy, Nordic whisky and new Negronis are all in the mix",
+    "link": "https://www.ft.com/content/b5b01857-c13d-464b-b349-e8e319f2cb59",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/2fbff6c20b622785bc4a63796757a15abc6ffb22-3071x2047.jpg?w=140",
+    "source": "Financial Times",
+    "also": [
+     "The Art Newspaper"
+    ],
+    "published": "2026-12-30T05:00:04+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+    "summary": "A photograph provided by North Korean state media showed the country’s leader, Kim Jong-un, at the Mansudae Assembly Hall in Pyongyang on Tuesday.",
+    "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2026-12-30T03:59:06+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+    "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-30T12:01:59+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+    "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+    "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2026-12-30T10:28:38+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+    "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points this morning.",
+    "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+    "image": "https://i.guim.co.uk/img/media/d4d3190de977ac69d734cfc431916a140032d1de/692_0_4588_3670/master/4588.jpg?width=140&quality=85&auto=format&fit=max&s=ff3f27ffc4a29c18140f1ee3dc5006d1",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-30T11:53:39+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
+    "summary": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died A state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in partnership with the state government is facing calls for federal court…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
+    "image": "https://i.guim.co.uk/img/media/10ad82ec3409c7ec846afc420481b0e6075acd9c/21_0_1460_1168/master/1460.jpg?width=140&quality=85&auto=format&fit=max&s=9f5daa38420f713c1e4e490b3f41c292",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-30T11:00:19+00:00",
+    "topic": "zdrowie"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Wszystkie - PAP",
+    "summary": "Gwiazdy, planety i pył kosmiczny stanowią zaledwie niewielką część tego, co składa się na Wszechświat. Znacznie większy udział ma w nim substancja, której nie można zobaczyć za pomocą tradycyjnych teleskopów.",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55UGsxdmNUaHV1VUNodHJSemM1QW5sanRoZC1jdk9FYlBiQ0VDcHhJeFJpZFo2eTcyc2RGNDRwN3VEd0VOMnp0SjBpTm9GcjN3aHNVaDhn?oc=5",
+    "image": "https://rmf.rmffm.pl/news/attachments/d6/93/sala-636x421-d693821e.jpg",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl",
+     "Interia",
+     "National Geographic Polska",
+     "RMF24"
+    ],
+    "published": "2026-12-30T10:18:58+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Dymisja w rządzie. Premier z decyzją ws. Bartoszewskiego",
+    "summary": "Premier Donald Tusk przyjął dymisję Władysława Teofila Bartoszewskiego z funkcji sekretarza stanu w Ministerstwie Spraw Zagranicznych - przekazał rzecznik rządu Adam Szłapka.",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWVpNHVYWHFwRHZzX2NzSE8tOFJma0FxcU9WQzNyOXZyYVZzNEZZOFI2eWlzc2p4NjBjd193RndtZktQcENjMXJmYVhORkRuek1MZ3JGZGtfa1FodWlhbE0yc2ZaRHc5LVFuNFBKdlFxZFNta1lvREprRWRiYVhPV1ZILWw4SHJ6Q0x6RUdB?oc=5",
+    "image": "https://i.iplsc.com/-/000NOPWHU0E0S0NB-C321.webp",
+    "source": "PAP",
+    "also": [
+     "Bankier.pl",
+     "Interia",
+     "TVP Info"
+    ],
+    "published": "2026-12-30T11:31:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Międzynarodowy gang rozbity. Zatrzymano 17 osób",
+    "summary": "Funkcjonariusze Centralnego Biura Śledczego Policji, działając pod nadzorem Prokuratury Krajowej oraz we współpracy ze służbami z pięciu państw, zlikwidowali międzynarodową siatkę przestępczą. Grupa odpowiada za przemyt do Polski ponad 1,3 tony marihuany, a także kokainy i amfetaminy.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-miedzynarodowy-gang-rozbity-zatrzymano-17-osob,nIdn,1032208",
+    "image": "https://rmf.rmffm.pl/news/attachments/da/17/zatrzymano-juz-17-osob-fot-636x421-da1767c9.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVP Info",
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-30T07:12:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Berkowicz „opuścił Konfederację” i dołączył do Korwin-Mikkego. „Wraca do rodziny”",
+    "summary": "Konrad Berkowicz podpisał deklarację członkowską Radykalnej Prawicy Janusza Korwin-Mikkego. Tym samym opuścił Konfederację i zasilił tzw. Szeroki Front Gaśnicowy. W sieci natychmiast pojawiło się mnóstwo komentarzy.",
+    "link": "https://www.rmf24.pl/fakty/polityka/news-berkowicz-opuscil-konfederacje-i-dolaczyl-do-korwin-mikkego-,nIdn,1032255",
+    "image": "https://rmf.rmffm.pl/news/attachments/3b/11/konradberkowiczpl-636x421-3b115405.jpg",
+    "source": "RMF24",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2026-12-30T11:23:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Premier Tusk zdecydował w sprawie Bartoszewskiego",
+    "summary": "Musi zwrócić ponad 13 mln zł oraz odsetki na rzecz Fundacji Zbiorów im. Ciechanowieckich Zamku Królewskiego.",
+    "link": "https://www.rmf24.pl/fakty/polityka/news-premier-tusk-zdecydowal-w-sprawie-bartoszewskiego,nIdn,1032246",
+    "image": "https://rmf.rmffm.pl/news/attachments/3b/e0/wladyslaw-teofil-bartoszewski-rozstaje-sie-z-rzadem-fot-636x421-3be0f3ad.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-30T10:45:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "VIDIS SA (4/2026) Lista akcjonariuszy posiadających co najmniej 5% liczby głosów na Zwyczajnym Walnym Zgromadzeniu w dniu 29 grudnia 2026 roku | Biznes PAP",
+    "summary": "Jeśli wybierasz się do Japonii lub prowadzisz wymianę handlową z tym krajem, warto poznać aktualne notowania kursu jena. W tym artykule pokazujemy, jak zmienia się kurs japońskiej waluty (JPY) w ujęciu dziennym oraz tygodniowym. Na tej podstawie na pewno łatwiej będzie podjąć decyzję o właściwym czasie wymiany waluty.",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSm9zWTRaeEExQm9XajQ1SGFjZWs1NGI0UThrQWxuRzdqc0l0V0JHX1FLS3J2TDNhTFdjR1lpQnh0aEUzenBuTUc0UmhETXZSTFVxdno0U01HallJMEdIWU4ybkhHX1pQZ0FTeGJoMU5jZmQweTcwbDRMclo4NWZsejhheGstQ25iUUNyejRGSlYzUjl2bk9IY2FIQWpBVjFCMV83M0Q2XzJfZ0E5ODVJQ2Q1SnA5dTlaaWc?oc=5",
+    "image": "https://cdn.businessinsider.com.pl/1/WJLk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy81MDBkMTNhZDU5ZTAwNzkwNzZkODM2YjA2ZDkxZTcyNS5qcGeRkwXNCWDNBkDeAAKhMAehMQQ",
+    "source": "PAP",
+    "also": [
+     "Business Insider Polska"
+    ],
+    "published": "2026-12-29T19:47:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Czołowe zderzenie, jeden z kierowców nie żyje",
+    "summary": "Kierujący ciężarówką został ranny i trafił do szpitala.",
+    "link": "https://tvn24.pl/katowice/gliwice-czolowe-zderzenie-jeden-z-kierowcow-nie-zyje-st9410646",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-na-miejsce-wezwano-smiglowiec-pogotowia-ph9410651/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-30T11:41:19+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Dymisja po wyroku sądu zdymisjonowany. Taki majątek ma Władysław T. Bartoszewski",
+    "summary": "Zmiana w kierownictwie Ministerstwa Spraw Zagranicznych. Premier Donald Tusk przyjął dymisję Władysława Teofila Bartoszewskiego z funkcji wiceministra. Decyzja zapadła po niekorzystnym dla polityka wyroku Sądu Apelacyjnego w Warszawie.",
+    "link": "https://businessinsider.com.pl/wiadomosci/wladyslaw-bartoszewski-odchodzi-z-rzadu-co-ma-w-majatku/64tr51p",
+    "image": "https://cdn.businessinsider.com.pl/1/XJ8k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lOTg3MmUwNTFhZTUyMWUxMGY5NDBmZDc3MDEyMTFmYS5qcGeSlQMAN80H0M0EZZMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-30T11:21:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Tak naciągano NFZ. Złoty interes na fikcyjnych zabiegach",
+    "summary": "W Samodzielnym Publicznym Miejskim Zakładzie Opieki Zdrowotnej w Słupsku Narodowy Fundusz Zdrowia podważył 6455 spośród 6485 rozliczonych przypadków nacięcia kaletki z lat 2022-2024.",
+    "link": "https://businessinsider.com.pl/finanse/tak-naciagano-nfz-zloty-interes-na-fikcyjnych-zabiegach/53efgd8",
+    "image": "https://cdn.businessinsider.com.pl/1/Vrzk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kZGJjMzQzYTA1OGQ5YzExODAyMjkzMmE0NTBlMzViNi5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2026-12-30T06:41:51+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Medal dla skazanego za zbrodnię połaniecką. Prezydencka minister reaguje",
+    "summary": "Jerzy Socha, skazany za udział w zbrodni połanieckiej, otrzymał w 2024 roku Medal za Długoletnie Pożycie Małżeńskie - informacja ta w ostatnich dniach wywołała w Polsce dyskusję. Teraz do sprawy odnieść się postanowiła Agnieszka Jędrzak.",
+    "link": "https://wydarzenia.interia.pl/kraj/news-medal-dla-skazanego-za-zbrodnie-polaniecka-prezydencka-minis,nId,23594226",
+    "image": "https://i.iplsc.com/-/000NOO5GUC6TOYRW-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-29T21:29:59+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "W aucie padły strzały, rodzinna tragedia na Podlasiu. Nie żyje mężczyzna",
+    "summary": "Nie żyje 44-letni mężczyzna, a jego żona trafiła do szpitala po dramatycznym zdarzeniu w gminie Sztabin (woj. podlaskie). Jak przekazała Interii prokuratura, małżeństwo było w trakcie rozwodu. Mężczyzna miał postrzelić kobietę z broni czarnoprochowej, a następnie odebrać sobie życie.",
+    "link": "https://wydarzenia.interia.pl/podlaskie/news-w-aucie-padly-strzaly-rodzinna-tragedia-na-podlasiu-nie-zyje,nId,23594225",
+    "image": "https://i.iplsc.com/-/000NOO5F0BNCPLTD-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-29T20:41:49+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "U Nataszy Urbańskiej zdiagnozowano chłoniaka. Jak objawia się ten nowotwór?",
+    "summary": "Jedne są bardzo agresywne, ale możliwe do całkowitego wyleczenia, inne - łagodne, ale nieuleczalne. W medycynie wyróżnia się obecnie ponad 70 typów chłoniaków. Natasza Urbańska poinformowała, że zdiagnozowano u niej nowotworów z tej grupy.",
+    "link": "https://tvn24.pl/zdrowie/u-nataszy-urbanskiej-zdiagnozowano-nowotwor-chloniak-objawy-badania-leczenie-hematolog-wyjasnia-st9410221",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-natasza-urbanska-ph9251369/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-30T11:50:46+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Spór o słynny noworoczny koncert. \"Drwina z ofiar\"",
+    "summary": "W Austrii.",
+    "link": "https://tvn24.pl/kultura-i-styl/austria-rosjanin-dyrygentem-noworocznego-koncertu-filharmonikow-wiedenskich-sprzeciw-ukrainy-st9410355",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-noworoczny-koncert-filharmonikow-wiedenskich-w-2025-roku-ph9410353/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2026-12-30T11:21:27+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Co osiem minut dochodzi w Polsce do włamania. Tatę Rafała bili pałką metalową dobre pięć minut",
+    "summary": "Co osiem minut dochodzi w Polsce do włamania. Włamywacze stosują zwykle bardzo proste sposoby, niekoniecznie atakują nocą — mówi ekspert. Do Bartka i Natalii weszli w dzień. — Cała moja prywatność została zniszczona. Miałam poczucie, jakby każdy centymetr tego domu był brudny. Nie do doczyszczenia — mówi Natalia.",
+    "link": "https://www.newsweek.pl/polska/spoleczenstwo/jakie-strategie-maja-wlamywacze-niekoniecznie-atakuja-w-dzien/yfzxmv4",
+    "image": "https://ocdn.eu/pulscms-transforms/1/Usbk9kpTURBXy9lMWUyZGQwMjA2NTFmNDNkZjQ5N2I2MjBlZDk3OTY3Zi5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2026-12-30T10:57:00+00:00",
+    "topic": "bezpieczeństwo"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "To już nie „Sylwester Marzeń”. Wiemy, ile kosztuje tegoroczna impreza w Zakopanem",
+    "summary": "Czasy, kiedy na zakopiańskiej scenie sylwestrowej występowały światowe gwiazdy, a koszty organizacji imprezy szacowano na 10 mln zł, minęły. W tym roku pod Tatrami będzie znacznie skromniej, choć nadal mowa o siedmiocyfrowej kwocie.",
+    "link": "https://lovekrakow.pl/podhale/to-juz-nie-sylwester-marzen-wiemy-ile-kosztuje-tegoroczna-impreza-w-zakopanem",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/35c0e13727c70be3f87c2a192fbc212c.jpg.webp?itok=hJGDK0lp",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-30T12:00:48+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Zamieszanie w sprawie atrakcyjnych terenów w Podgórzu. Urzędnicy kwestionują wersję innych urzędników",
+    "summary": "Zarząd Infrastruktury Sportowej zaprzeczył informacjom przekazanym przez pracowników krakowskiego magistratu w sprawie działań dotyczących zmiany przeznaczenia terenów przy ul. Wielickiej 101. – Urzędnicy przerzucają się odpowiedzialnością jak gorącym kartoflem – komentuje przedstawiciel Stowarzyszenia Cracovia Pany.",
+    "link": "https://lovekrakow.pl/zamieszanie-w-sprawie-atrakcyjnych-terenow-w-podgorzu-urzednicy-kwestionuja-wersje-innych",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/6f765b924a02d2b4c478a8857456934d.webp?itok=S8_d6wAc",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-30T11:15:43+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Ogromna inwestycja przy lotnisku w Krakowie. Siedem budynków i parking na 3,8 tys. aut",
+    "summary": "Przy Kraków Airport planowany jest kompleks usługowy składający się z siedmiu budynków. Inwestorem jest spółka należąca do Krakowskiego Parku Technologicznego.",
+    "link": "https://lovekrakow.pl/ogromna-inwestycja-przy-lotnisku-w-krakowie-siedem-budynkow-i-parking-na-38-tys-aut",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2024-04/d19ee0cdccfee809722a21ae95ceaeaaf75d9226.jpg.webp?h=c6cb2754&itok=eV4eIaDS",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2026-12-30T10:00:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "W Zakopanem prawie nie ma śniegu, a dzieci szaleją na sankach. I to za darmo",
+    "summary": "Choć pod Giewontem prawie nie ma już śniegu, turyści nie muszą rezygnować z zimowych zabaw. W samym centrum Zakopanego powstały dwie śnieżne górki, które okazały się turystycznym hitem. Od rana do wieczora korzystają z nich dzieci i dorośli. Co ważne, atrakcja jest całkowicie bezpłatna.",
+    "link": "https://radiokrakow.pl/wiadomosci/zakopane/w-zakopanem-prawie-nie-ma-sniegu-a-dzieci-szaleja-na-sankach-i-to-za-darmo/189502",
+    "image": "https://radiokrakow.pl/media/article/189502/5c52c83080e50974152bdfd0a1d98854.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-30T11:55:20+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Samotna gra Cata-Mackiewicza",
+    "summary": "Od triumfującego publicysty w Wilnie, przez bezkompromisowego premiera w skonfliktowanym Londynie, po „ogranego” przez bezpiekę osamotnionego buntownika w Warszawie. Stanisław Cat-Mackiewicz, jeden z najważniejszych polskich publicystów i pisarzy politycznych XX wieku.",
+    "link": "https://radiokrakow.pl/podcasty/historia-kolem-sie-toczy/samotna-gra-cata-mackiewicza/189496",
+    "image": "https://radiokrakow.pl/media/article/189496/fa7b68c2bacb7d5dd07af5f172cab92c.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-30T11:04:38+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Kraków przywraca systemy informatyczne po cyberataku. Pierwszy już działa",
+    "summary": "System do obsługi oświaty jest pierwszym z miejskich systemów informatycznych przywróconych po cyberataku na krakowski magistrat. Kolejne mają być uruchamiane w środę i czwartek. Przywrócenie wszystkich systemów może potrwać od kilku do kilkunastu dni.",
+    "link": "https://radiokrakow.pl/wiadomosci/krakow/krakow-przywraca-systemy-informatyczne-po-cyberataku-pierwszy-juz-dziala/189498",
+    "image": "https://radiokrakow.pl/media/article/189498/716d37d21ecd83d2fac00860a29183e4.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2026-12-30T10:20:00+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Sanatorium w PRL. Tu się leczy, ale i prowadzi życie towarzyskie. Sentymentalna podróż do sanatorium PRL, zobacz!",
+    "summary": "Pobyt w sanatorium to nie to samo, co picie wody mineralnej w domu. W czasach PRL wyjazdy do sanatorium cieszyły się dużą popularnością. Wtedy łatwiej było uzyskać skierowanie na bezpłatny pobyt w sanatorium i chętnie korzystano z tej możliwości, zwłaszcza w okresach wakacyjnych i ferii.",
+    "link": "https://gazetakrakowska.pl/sanatorium-w-prl-tu-sie-leczy-ale-i-prowadzi-zycie-towarzyskie-sentymentalna-podroz-do-sanatorium-prl-zobacz/ar/c14-17295017",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/87/17/6694c898d1601_o,size,640x400,q,71,h,535c98.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2026-12-30T08:08:46+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Audyty ostrzegały przed cyberatakiem na Kraków. Zalecenia ignorowano od lat",
+    "summary": "Prezydent Krakowa Łukasz Gibała poinformował w środę , że rozpoczęło się uruchamianie miejskich systemów informatycznych po cyberataku na miejską infrastrukturę internetową. Według niego atak był „bardzo profesjonalny i bardzo dobrze przygotowany”.",
+    "link": "https://www.bankier.pl/wiadomosc/audyty-ostrzegaly-przed-cyberatakiem-na-krakow-zalecenia-ignorowano-od-lat-9244547.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "image": "https://galeria.bankier.pl/p/1/3/a95568c048e935-948-567-0-136-4000-2395.jpg",
+    "source": "Bankier.pl",
+    "also": [],
+    "published": "2026-12-30T09:30:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Ponad połowa polskiego PKB powstała w pięciu regionach",
+    "summary": "Ponad połowa wartości polskiego PKB w 2025 r. została wytworzona w pięciu regionach: warszawskim stołecznym, śląskim, wielkopolskim, małopolskim i dolnośląskim - podał Główny Urząd Statystyczny.",
+    "link": "https://www.bankier.pl/wiadomosc/ponad-polowa-polskiego-pkb-powstala-w-pieciu-regionach-9244534.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+    "image": "https://galeria.bankier.pl/p/2/9/ad43e96508c009-789-473-0-0-789-473.png",
+    "source": "Bankier.pl",
+    "also": [],
+    "published": "2026-12-30T09:00:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Jan walczy z Teresą o opiekę nad Hanią. \"Super tata\" przegrał w sądzie, minister Żurek ma plan [TOP 2026]",
+    "summary": "Jan mďż˝wi o życiu w piekle i nasyła na byłą żonę policję. Teresa pozywa go o stalking i każe płacić za bezprawne przetrzymywanie cďż˝rki. W sądzie walczą o opiekę nad sześcioletnią Hanią. Minister sprawiedliwości Waldemar Żurek chce z tym skończyć.",
+    "link": "https://krakow.wyborcza.pl/krakow/7,44425,32786543,jan-walczy-z-teresa-o-opieke-nad-hania-super-tata-przegrywa.html",
+    "image": "https://bi.im-g.pl/im/f3/40/1f/z32771315IHG,Jan-Labza.jpg",
+    "source": "Wyborcza Kraków",
+    "also": [],
+    "published": "2026-12-30T08:00:00+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "British Museum leaders address donor ethics amid funding controversies",
+    "summary": "Chair George Osborne says Palantir co-founder Peter Thiel has not given money to the museum",
+    "link": "https://www.theartnewspaper.com/2026/12/30/british-museum-leaders-address-donor-ethics-amid-funding-controversies",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/281a2a5a5487ebcbd7a4149cb8ee4fc7201814b7-1200x801.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-30T10:29:15+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Serial „Harry Potter” z rekordem oglądalności na HBO [WIDEO]",
+    "summary": "Nowy serial o Harrym Potterze okazał się gigantycznym sukcesem. Produkcja, która zadebiutowała w Boże Narodzenie, w zaledwie trzy dni przyciągnęła przed ekrany 46,8 mln widzów na całym świecie. To najlepszy wynik w historii HBO i HBO Max.",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYnRBd0pkdDl5clVuaWJvNHhlMmQ1dnpONEZjRkRrRzN4VDdha2gzeWI4MktnWXVYdFVzbEtwRFN0R0gyOXJWeW1IT2xScGNlM29jWjBHQ3hIdnhrcGtTQ0FzWlVTTG11VHpmbzBYbUxGUU9vbG9qcEZoWTZFb09oUkl4TThJN095?oc=5",
+    "image": "https://cdn.kultura.onet.pl/1/Ua2k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9lMTJlMmYyNzYwMWViZTAyNjM1MjlhZDBiYmI5YWEyNC5qcGeSlQNMac0JRc0FN5MFzQlgzQZA3gACoTAHoTEE",
+    "source": "PAP",
+    "also": [
+     "Onet Kultura"
+    ],
+    "published": "2026-12-29T18:20:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Zabrze/ Nowe łodzie na trasie podziemnego spływu w Sztolni Królowa Luiza",
+    "summary": "Trasa podziemnego spływu w Sztolni Królowa Luiza pod ulicami Zabrza została wyposażona w nowe łodzie - poinformowało zarządzające Luizą Muzeum Górnictwa Węglowego (MGW). Łodzie mają być wygodniejsze, niż dotychczasowe i zapewniać sprawniejszą podróż.",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEJidGl1TTVRSGJXcENGU2hhWjNoV1BVeWdOcHlXT3VTbUEwM2EtZndtZ3pPUVVRZHdpcHFQWlEyZVJaS2tfNTJLMFVOY2ZpYUoxczN3aGt4YnE0TVZxcER1MkRJRUFaaWJRb3RsbWlvMm8yQ3pOdFBMUHdYdUlFSVlUMnZ4dGhxdk9zdDdfdk55VkdlZUxiMzc4VDF5WGpiTHVFa1dtQkxzYW9VN0xIVXE3RV84Y25Ic0lsWXpUMA?oc=5",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20170619_18S.jpg?h=3ef5afe3&itok=VLb-6bH7",
+    "source": "PAP",
+    "also": [
+     "Dzieje.pl"
+    ],
+    "published": "2026-12-29T17:53:36+00:00",
+    "topic": "historia"
+   },
+   {
+    "title": "Documenta, Skulptur Projekte Münster and Site Santa Fe: our pick of the biennials, triennials and festivals of 2027",
+    "summary": "Plus, listings of all art events taking place worldwide throughout the year",
+    "link": "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/b0fe64ad1b0ce98ecdfeae80f95ba8e3b1499f55-2953x1968.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-30T10:59:20+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Comment | Art institutions are missing great artists hiding in plain sight",
+    "summary": "The MCA Chicago has made strenuous efforts to give minority artists due prominence but in the wider art world, there is a long way to go",
+    "link": "https://www.theartnewspaper.com/2026/12/30/comment-art-institutions-are-missing-great-artists-hiding-in-plain-sight",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/55dfff494dba197a47f45d5a78d12baa83b544c8-2000x1334.jpg?w=140",
+    "source": "The Art Newspaper",
+    "also": [],
+    "published": "2026-12-30T10:42:26+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Moda sprzed 400 lat na naczyniach z Miechocina",
+    "summary": "Na przełomie XVI i XVII wieku garncarze z Miechocina malowali na naczyniach m.in. szlachciców w żupanach i deliach, panny w sukniach, żołnierzy i muzyków. Cztery wieki później te wizerunki zainspirowały do odtworzenia strojów, które razem z ceramiką pokazuje Muzeum Okręgowe w Rzeszowie.",
+    "link": "https://dzieje.pl/dzieje-sie/moda-sprzed-400-lat-na-naczyniach-z-miechocina",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/936621470_2001826001154971_7327848794959417371_n.jpg?itok=yctK9JqR",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-30T11:59:39+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Rozpoczął się nabór do konkursu „Zabytek Zadbany 2027”",
+    "summary": "Do 15 lutego 2027 r. potrwa nabór do konkursu promującego najlepsze praktyki w zakresie ochrony zabytków „Zabytek Zadbany 2027”. Podobnie jak w ubiegłych latach, procedurę konkursową prowadzi Narodowy Instytut Dziedzictwa.",
+    "link": "https://dzieje.pl/wiadomosci/rozpoczal-sie-nabor-do-konkursu-zabytek-zadbany-2027",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/zz%20kopia.jpg?h=34a8cb50&itok=M-Pqb7RI",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-30T11:12:00+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Stories They Don’t Tell at the Lucas Museum",
+    "summary": "A critic says the museum leaves out too much to deserve the designation “narrative art” in its name.",
+    "link": "https://www.nytimes.com/2026/12/30/arts/design/stories-untold-at-lucas-museum.html",
+    "image": null,
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-30T10:01:44+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+    "summary": "Unmissable events this coming year include prints from the Dutch master, a renovated archive of the German art and design movement and an exhibition at the Tate that goes far beyond water lilies … • More from the 2027 culture preview",
+    "link": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+    "image": "https://i.guim.co.uk/img/media/06a3c4f5aae27d9ff3dfcb1008cad0f8bd77f559/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=9bb60d50f57906c656f2ab4712a893f9",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2026-12-30T06:00:12+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Europejskie galerie w 2027: Monet w Oslo, McCartney w Berlinie, Czapski w Paryżu",
+    "summary": "Kahlo, Haring, Basquiat, Hockney, Duchamp, Monet, a także Paul McCartney znaleźli się w planach europejskich galerii sztuki i muzeów na rok 2027. Prace polskich twórców, w tym Meli Muter, Małgorzaty Mirgi-Tas i Józefa Czapskiego, pojawią się w Paryżu i Nicei w ramach sezonu Polska-",
+    "link": "https://dzieje.pl/wiadomosci/europejskie-galerie-w-2027-monet-w-oslo-mccartney-w-berlinie-czapski-w-paryzu",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20260917_0VN.jpg?itok=jbybmDG7",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2026-12-30T07:47:15+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Mark Rober’s Next Experiment? A Netflix Series",
+    "summary": "The YouTube science superstar didn’t like his earlier attempts at traditional TV. But he’s trying again with “Mark Rober’s Schooled!,” a competition show.",
+    "link": "https://www.nytimes.com/2026/12/30/arts/television/mark-rober-netflix-youtube.html",
+    "image": "https://static01.nyt.com/images/2026/01/03/multimedia/03cul-mark-rober-PROMO-vctz/03cul-mark-rober-PROMO-vctz-mediumSquareAt3X-v2.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-30T11:08:15+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "The Jazz Church Welcomes All",
+    "summary": "For six decades, St. Peter’s Church in Midtown Manhattan has been fusing Lutheran liturgy and jazz music.",
+    "link": "https://www.nytimes.com/2026/12/30/arts/music/jazz-church-st-peters-manhattan.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30cul-jazz-church-promo-gqwj/30cul-jazz-church-promo-gqwj-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2026-12-30T10:00:39+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Phil Collins zachwyca się legendą rocka. \"To najlepszy gitarzysta, z jakim kiedykolwiek grałem\"",
+    "summary": "Phil Collins w trakcie swojej kariery występował u boku największych gwiazd rocka, popu i jazzu. W listopadowym wywiadzie został zapytany o najlepszego gitarzystę, z jakim kiedykolwiek grał. Jego wybór padł na legendę brytyjskiej sceny muzycznej.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114526,33195984,phil-collins-zachwyca-sie-legenda-rocka-to-najlepszy-gitarzysta.html",
+    "image": "https://bi.im-g.pl/im/f0/a8/1f/z33196016IHG,Phil-Collins.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2026-12-30T08:19:00+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Nie żyje Jerzy Bojar. Teatr Wielki żegna wieloletniego dyrektora",
+    "summary": "Nie żyje Jerzy Bojar, wieloletni dyrektor techniczny i administracyjny Teatru Wielkiego. Informację o jego śmierci przekazała instytucja, z którą był związany od 1960 r. Przez ponad pół wieku współtworzył jej historię, a kilkukrotnie pełnił również obowiązki dyrektora naczelnego.",
+    "link": "https://kultura.onet.pl/nie-zyje-jerzy-bojar-teatr-wielki-zegna-wieloletniego-dyrektora/w7hdpk6",
+    "image": "https://cdn.kultura.onet.pl/1/5qck9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy83ZDlmNWMxZTU3NWVmMGRjYTEyOTc3YTIzOGU5MjY5NC5qcGeSlQPMis0B7s0LWs0GYpMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2026-12-30T11:35:02+00:00",
+    "topic": "teatr"
+   }
+  ]
+ }
+}
