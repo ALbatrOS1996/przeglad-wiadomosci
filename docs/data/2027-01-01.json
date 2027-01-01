@@ -1,0 +1,712 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T14:06+01:00",
+ "mode": "rss",
+ "topics": {
+  "polityka": "Polityka",
+  "bezpieczeństwo": "Bezpieczeństwo",
+  "gospodarka": "Gospodarka",
+  "kultura": "Kultura",
+  "nauka": "Nauka",
+  "zdrowie": "Zdrowie",
+  "klimat": "Klimat i przyroda",
+  "technologie": "Technologie",
+  "sport": "Sport",
+  "społeczeństwo": "Społeczeństwo",
+  "fakty": "Fact-checking",
+  "muzea": "Muzea i zabytki",
+  "sztuka": "Sztuka",
+  "film": "Film i seriale",
+  "muzyka": "Muzyka",
+  "literatura": "Książki",
+  "teatr": "Teatr i taniec",
+  "historia": "Historia"
+ },
+ "categories": {
+  "europa": [
+   {
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+    "source": "BBC News",
+    "also": [
+     "Euronews",
+     "France 24",
+     "NPR"
+    ],
+    "published": "2026-12-31T20:15:31+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+    "summary": "David Attenborough puts nature centre stage, as Pope Leo talks of hope and UAE sets off world record fireworks shell Europe’s largest new year fireworks display lit up London’s sky and 100,000 people gathered along the River Thames to hear David Attenborough declare nature was the “key to our survival”.",
+    "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+    "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
+    "source": "The Guardian",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2027-01-01T10:35:02+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+    "summary": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra care after the death of a mountaineer in…",
+    "link": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+    "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=140&quality=85&auto=format&fit=max&s=f147fbaf7b9d4b66c052745004061400",
+    "source": "The Guardian",
+    "also": [
+     "BBC News"
+    ],
+    "published": "2027-01-01T10:18:09+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Six civilians killed in Ukraine truce",
+    "summary": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, casting doubt over the prospects for a more lasting de-escalation.",
+    "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+    "image": "https://s.france24.com/media/display/76da0596-05d8-11f2-8614-59ec80bf33d0/w:1024/p:16x9/EN-20270101-121028-121218-CS.jpg",
+    "source": "France 24",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2027-01-01T11:44:04+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Pierwszy taki zakaz w Unii Europejskiej. Media społecznościowe nie dla wszystkich",
+    "summary": "Grecja jako pierwszy kraj w Unii Europejskiej wprowadziła zakaz korzystania z mediów społecznościowych przez osoby poniżej 15. roku życia. Obostrzenie zaczęło obowiązywać od początku nowego roku. Dla zarządców platform oznacza to konieczność wdrożenia pilnych zmian w infrastrukturze.",
+    "link": "https://www.polsatnews.pl/wiadomosc/2027-01-01/pierwszy-taki-zakaz-w-unii-europejskiej-media-spolecznosciowe-nie-dla-wszystkich/",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/9i/9ijswpanr2xbi4wo1j2ku4c5qyx2y79k.jpg",
+    "source": "Polsat News",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2027-01-01T11:42:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+    "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+    "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2027-01-01T12:16:53+00:00",
+    "topic": "klimat"
+   },
+   {
+    "title": "Zełenski o \"grze\" Putina z Trumpem. Skomentował świąteczne zawieszenia broni",
+    "summary": "Wołodymyr Zełenski sceptycznie odniósł się do decyzji Władimira Putina. W rozmowie z magazynem The Atlantic ocenił, że świąteczny rozejm to element gry Kremla, który nie chce stracić przychylności Donalda Trumpa. Ukraiński prezydent nie krył też rozczarowania postawą Waszyngtonu.",
+    "link": "https://www.polsatnews.pl/wiadomosc/2027-01-01/zelenski-o-grze-putina-z-trumpem-skomentowal-swiateczne-zawieszenia-broni/",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/ud/udscjh7hrxvvxx58f22dfyxa15ip5h63.png",
+    "source": "Polsat News",
+    "also": [
+     "TVP Info"
+    ],
+    "published": "2027-01-01T05:02:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high",
+    "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends!",
+    "link": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+    "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ad637dfaa25164fc8d73231d32bfb6e3",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2027-01-01T12:43:08+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+    "summary": "Pope Leo XIV said at a New Year’s Day Mass on Friday that “the thirst for peace and freedom is growing.”",
+    "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01pope-peace-lbgq/01pope-peace-lbgq-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2027-01-01T12:17:10+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Przez cztery lata był stolicą Włoch. Dziś skrywa jedną z najsłynniejszych relikwii świata.",
+    "summary": "W samym sercu Piemontu leży wyjątkowe miasto, które kształtowało historię Włoch. Rozwój Turynu – pierwszej stolicy Królestwa Włoskiego – jest nierozerwalnie związany z powstaniem słynnej marki motoryzacyjnej z Półwyspu Apenińskiego.",
+    "link": "https://www.national-geographic.pl/traveler/kierunki/to-miasto-bylo-pierwsza-stolica-wloch-odkryj-najbardziej-niezwykle-oblicze-turynu/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/54/to-miasto-bylo-pierwsza-stolica-wloch-odkryj-najbardziej-niezwykle-oblicze-turynu.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2027-01-01T10:32:55+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Crans Montana: Swiss bar fire remembered one year on",
+    "summary": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were teenagers and young adults celebrating the New Year.",
+    "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+    "image": "https://s.france24.com/media/display/7182a562-05c4-11f2-b4c6-dda51d11c6f2/w:1024/p:16x9/EN-20270101-100134-100322-CS.jpg",
+    "source": "France 24",
+    "also": [],
+    "published": "2027-01-01T09:30:32+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Kowalczyk triumfowała tu cztery razy. Pomysł powstał w saunie",
+    "summary": "W piątek 1 stycznia już po raz 20. biegaczki i biegacze narciarscy rozpoczną rywalizację w cyklu Tour de Ski. Pomysł na cieszącą się dużym prestiżem i popularnością imprezę narodził się latem 2005 roku w Oslo.",
+    "link": "https://eurosport.tvn24.pl/biegi-narciarskie/tour-de-ski/2027/justyna-kowalczyk-triumfowala-w-tour-de-ski-cztery-razy.-pomysl-na-cykl-powstal-w-saunie-przy-piwie-i-tour-de-france_sto23368671/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9413092.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2027-01-01T07:14:13+00:00",
+    "topic": "sport"
+   }
+  ],
+  "swiat": [
+   {
+    "title": "The world in business for 2027",
+    "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+    "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+    "image": "https://cdn.sanity.io/images/cxgd3urn/production/2219b810f69fd68e7a218956099ff5f647726890-1124x842.jpg?w=140",
+    "source": "Financial Times",
+    "also": [
+     "Al Jazeera",
+     "France 24",
+     "NPR",
+     "The Art Newspaper"
+    ],
+    "published": "2027-01-01T05:00:09+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "In pictures: World rings in new year with spectacular celebrations",
+    "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+    "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian",
+     "The New York Times"
+    ],
+    "published": "2027-01-01T11:47:07+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+    "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
+    "source": "BBC News",
+    "also": [
+     "The Guardian"
+    ],
+    "published": "2027-01-01T11:53:42+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+    "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+    "source": "BBC News",
+    "also": [
+     "Euronews"
+    ],
+    "published": "2027-01-01T10:41:37+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval…",
+    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+    "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=140&quality=85&auto=format&fit=max&s=1a519218999c9f5c6a3d7ed81f6c8d6d",
+    "source": "The Guardian",
+    "also": [
+     "Al Jazeera"
+    ],
+    "published": "2026-12-31T20:27:00+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "Prezydent przedłużył misje polskich żołnierzy w Iraku, Libanie i Turcji",
+    "summary": "Karol Nawrocki zdecydował. Chodzi o polskich żołnierzy",
+    "link": "https://www.rmf24.pl/fakty/polska/news-prezydent-przedluzyl-misje-polskich-zolnierzy-w-iraku-libani,nIdn,1032386",
+    "image": "https://rmf.rmffm.pl/news/attachments/66/c1/beret-wojskowy-polskiego-zolnierza-uczestniczacego-w-misji-w-libanie-zdjecie-ilustracyjne-fot-636x421-66c1f34b.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-31T15:14:00+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+    "summary": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe.",
+    "link": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+    "image": "https://i.guim.co.uk/img/media/7d06a5f70c4294a230c7f4917ae80ecff3bb5b99/148_0_1958_1566/master/1958.jpg?width=140&quality=85&auto=format&fit=max&s=a30c77fd57d74351d5b3e8e8d85bedb9",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2027-01-01T11:58:39+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+    "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said.",
+    "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+    "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2027-01-01T11:52:54+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+    "summary": "Chhay Sinarith, who leads Cambodia’s commission for combating online scams. Mr. Chhay said the authorities had not yet established whether the arrested man worked directly for the North Korean government.",
+    "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cambodia-scammer-kfqb/01int-cambodia-scammer-kfqb-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2027-01-01T10:41:08+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+    "summary": "Riyadh, the capital of Saudi Arabia, is a sprawling metropolis of around eight million people.",
+    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2027-01-01T10:08:46+00:00",
+    "topic": "bezpieczeństwo"
+   },
+   {
+    "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+    "summary": "Right-wing protesters demonstrate in Tel Aviv against the new Israeli government led by Prime Minister Gadi Eisenkot.",
+    "link": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00int-Israel-protests-01-bwfc/00int-Israel-protests-01-bwfc-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2027-01-01T09:59:03+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Klimat w 2026 roku. Czym się niepokoić, a z czego cieszyć",
+    "summary": "Miniony rok przyniósł zarówno pozytywne, jak i negatywne rozstrzygnięcia w sprawach klimatu. Z jednej strony wzrosło znaczenie odnawialnych źródeł energii - także w Polsce - a kraje rozwijały się mimo malejącego zużycia paliw kopalnych.",
+    "link": "https://tvn24.pl/tvnmeteo/swiat/klimat-w-2026-roku-czym-sie-niepokoic-a-z-czego-cieszyc-st9411768",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-9907731-susza-zmiany-klimatu-ph8236218/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2027-01-01T12:58:58+00:00",
+    "topic": "klimat"
+   }
+  ],
+  "polska": [
+   {
+    "title": "Nie żyje Marcin „Różal” Różalski. Miał 48 lat",
+    "summary": "Polskie środowisko sportów walki pogrążone w żałobie. W sylwestrową noc zmarł jeden z najbardziej charakterystycznych, ale i kontrowersyjnych zawodników, mocno zaangażowany w ratowanie zwierząt Marcin Różalski. Były mistrz federacji KSW miał 48 lat.",
+    "link": "https://www.rmf24.pl/nie-zyje/news-nie-zyje-marcin-rozal-rozalski-mial-48-lat,nIdn,1032419",
+    "image": "https://rmf.rmffm.pl/news/attachments/77/5c/marcin-rozalski-fot-636x421-775ca3f0.jpg",
+    "source": "RMF24",
+    "also": [
+     "Polsat News",
+     "TVN24",
+     "TVP Info"
+    ],
+    "published": "2027-01-01T08:03:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Tragiczny sylwester. Dwie osoby nie żyją po pożarze w Katowicach",
+    "summary": "W Katowicach.",
+    "link": "https://www.rmf24.pl/fakty/polska/news-tragiczny-sylwester-dwie-osoby-nie-zyja-po-pozarze-w-katowic,nIdn,1032418",
+    "image": "https://rmf.rmffm.pl/news/attachments/d6/78/zdj-636x421-d6785f3c.jpg",
+    "source": "RMF24",
+    "also": [
+     "Interia",
+     "TVN24",
+     "Wirtualna Polska"
+    ],
+    "published": "2027-01-01T07:39:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Karol Nawrocki wygłosił orędzie noworoczne",
+    "summary": "W swoim noworocznym orędziu prezydent Karol Nawrocki zaapelował do Sejmu, aby podjął pracę nad jego projektem ustawy \"Tani Prąd minus 33 procent\". Mówił także o wysokim deficycie budżetowym i \"siłowej ingerencji rządu\" w Trybunale Konstytucyjnym.",
+    "link": "https://tvn24.pl/polska/prezydent-karol-nawrocki-wyglosil-oredzie-noworoczne-st9412779",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-karol-nawrocki-ph9412790/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Bankier.pl",
+     "Polsat News"
+    ],
+    "published": "2026-12-31T19:11:02+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Wybuch w mieszkaniu, spalone pawilony. Strażacy podsumowali sylwestrową noc",
+    "summary": "W sylwestrową noc w Warszawie doszło do ponad 60 pożarów. Jedna osoba została ranna w wyniku wybuchu paliwa do biokominka. Na Pradze-Południe spłonęły pawilony handlowe, na Białołęce pożar śmietników doprowadził do zniszczenia elewacji marketu.",
+    "link": "https://tvn24.pl/tvnwarszawa/praga-poludnie/warszawa-wybuch-w-mieszkaniu-spalone-pawilony-strazacy-podsumowali-sylwestrowa-noc-st9413008",
+    "image": "https://tvn24.pl/_e/i/tvnwarszawa/najnowsze/cdn-zdjecie-w-sylwestrowa-noc-splonely-pawilony-handlowe-ph9413023/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [
+     "Wirtualna Polska"
+    ],
+    "published": "2027-01-01T09:55:57+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Polacy wskazali człowieka roku 2026 r. W top 10 dwóch polityków",
+    "summary": "Człowiekiem roku 2026 według sondażu przeprowadzonego przez United Surveys dla Wirtualnej Polski został Karol Nawrocki. Urzędujący prezydent wyprzedził m.in. Igę Świątek i Jerzego Owsiaka. W pierwszej dziesiątce rankingu oprócz Nawrockiego znalazł się tylko jeden polityk.",
+    "link": "https://wydarzenia.interia.pl/kraj/news-polacy-wskazali-czlowieka-roku-2026-r-w-pierwszej-dziesiatce,nId,23595070",
+    "image": "https://i.iplsc.com/-/000NOW70S1SV3SQC-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2027-01-01T09:39:15+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Nadciągają intensywne opady śniegu, szykują się alerty. Zostały godziny",
+    "summary": "Instytut Meteorologii i Gospodarki Wodnej prognozuje w nadchodzących dniach intensywne opady śniegu, zwłaszcza na południu, ale z czasem także na wschodzie kraju. O ile Nowy Rok ma być tylko pochmurny, tak kolejne dni przyniosą opady na tyle silne, że instytut przygotowuje ostrzeżenia I i II stopnia.",
+    "link": "https://wydarzenia.interia.pl/kraj/news-nadciagaja-intensywne-opady-sniegu-beda-alerty-i-i-ii-stopni,nId,23595058",
+    "image": "https://i.iplsc.com/-/000NOW4RLCXME24E-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2027-01-01T08:08:41+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Znamy maksymalne ceny paliw w nowym roku. Ile zapłacimy?",
+    "summary": "W piątek, 1 stycznia na stacjach paliw benzyna i olej napędowy są nieznacznie droższe niż w czwartek. W 2027 roku program Ceny Paliwa Niżej będzie obowiązywał w ograniczonej formie, a stawki mogą wzrosnąć już od 5 stycznia.",
+    "link": "https://www.rmf24.pl/fakty/ekonomia/news-znamy-maksymalne-ceny-paliw-w-nowym-roku-ile-zaplacimy,nIdn,1032366",
+    "image": "https://rmf.rmffm.pl/news/attachments/f3/48/fot-636x421-f348ae5b.jpg",
+    "source": "RMF24",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2026-12-31T11:29:00+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Tragedia w sylwestrowy wieczór. Są ofiary, 10-latek w szpitalu",
+    "summary": "Dwie osoby zginęły w tragicznym wypadku samochodowym, do którego doszło w Dąbroszynie (woj. lubuskie). W jednym z aut znajdował się 10-letni chłopiec, dziecko trafiło do szpitala. Policja ustala okoliczności zdarzenia.",
+    "link": "https://wydarzenia.interia.pl/lubuskie/news-tragedia-w-sylwestrowy-wieczor-sa-ofiary-10-latek-w-szpitalu,nId,23594903",
+    "image": "https://i.iplsc.com/-/000NOVPK6I3V5437-C321.webp",
+    "source": "Interia",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2026-12-31T20:40:32+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Ma 6 centymetrów, a decyduje o losach oceanu. Jeśli kryl antarktyczny zniknie, konsekwencje odczuje cały świat",
+    "summary": "Od mikroskopijnego fitoplanktonu po gigantyczne wieloryby – przetrwanie całego polarnego ekosystemu zależy od kryla antarktycznego. Ten niezwykły skorupiak nie tylko karmi oceaniczne drapieżniki, działa też jak potężny naturalny pochłaniacz węgla.",
+    "link": "https://www.national-geographic.pl/przyroda/ma-6-centymetrow-a-decyduje-o-losach-calego-oceanu-jesli-kryl-antarktyczny-zniknie-czeka-nas-katastrofa/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/53/kryl-antarktyczny.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2027-01-01T12:45:46+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Od 2027 r. rośnie nie tylko pensja minimalna. Sprawdź, co się zmieni dla pracowników",
+    "summary": "2027 r. przyniesie pracownikom falę zmian. Począwszy od wyższej pensji minimalnej i podwyżek innych dodatków, przez rewolucję w zwolnieniach lekarskich i nowe zasady pracy w wysokich temperaturach, po obowiązkowe procedury antymobbingowe i powrót do PPK. Sprawdź, na co musisz uważać, a z czego warto skorzystać.",
+    "link": "https://businessinsider.com.pl/prawo/rok-2027-zmieni-zasady-pracy-sprawdz-co-cie-czeka/gbv2qh7",
+    "image": "https://cdn.businessinsider.com.pl/1/zzIk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy84MDJmMTJjNTYxY2IxYTlkMjE3YzZiZmY1NTA0MWE5MS5qcGeSlQMAJ80HbM0ELZMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2027-01-01T12:41:37+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Padają tam deszcze, płyną rzeki i jest morze większe od Kaspijskiego. Dlaczego Tytan wygląda jak obca wersja Ziemi?",
+    "summary": "Tytan, największy księżyc Saturna i drugi co do wielkości naturalny satelita w Układzie Słonecznym, wyróżnia się na tle innych naturalnych satelitów nie tylko rozmiarami. Dla tego giganta charakterystyczna jest też gęsta atmosfera i w pełni rozwinięty, aktywny cykl hydrologiczny. Czym jeszcze wyróżnia się Tytan?",
+    "link": "https://www.national-geographic.pl/kosmos/tytan-ksiezyc-saturna-ma-aktywny-cykl-hydrologiczny-deszcze-metanu-i-wiatry-stale-zmieniaja-jego-powierzchnie/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0002/83/ace161bf0b17fb2e689efb156408ba59a937e0b1.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2027-01-01T12:05:02+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Nowa godzina konkursu w Ga-Pa. Skoki w Nowy Rok wcześniej",
+    "summary": "Ważne wieści dla fanów skoków narciarskich. Organizatorzy poinformowali, że zmianie uległa godzina startu noworocznego konkursu Turnieju Czterech Skoczni w Garmisch-Partenkirchen. Zawody rozpoczną się przeszło godzinę wcześniej, niż pierwotnie planowano.",
+    "link": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/skoki-narciarskie-garmisch-partenkirchen-2027.-nowa-godzina-noworocznego-konkursu-75.-turnieju-czterech-skoczni_sto23368822/story.shtml",
+    "image": "https://tvn24.pl/_e/i/najnowsze/article9413344.ece/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2027-01-01T11:56:27+00:00",
+    "topic": "sport"
+   },
+   {
+    "title": "Nie miał mikroskopu ani dowodów, a 2500 lat temu odkrył, z czego zbudowany jest świat. Kim był Demokryt?",
+    "summary": "Dwa i pół tysiąca lat temu Demokryt uznał, że świat składa się z niepodzielnych atomów poruszających się w próżni. Była to raczej intuicja niż coś, co można było sprawdzić w sposób naukowy.",
+    "link": "https://www.national-geographic.pl/ludzie/ten-starozytny-filozof-widzial-swiat-w-atomach-wyprzedzil-swoje-czasy-o-tysiaclecia/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/51/demokryt.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2027-01-01T11:17:53+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "Premiera \"Katii Kabanowej\" w Operze Narodowej. Mundruczó pokazuje walkę o godność",
+    "summary": "Dlaczego ludzie tkwią w nieszczęśliwych związkach? W \"Katii Kabanowej\" Leoša Janáčka Kornél Mundruczó przygląda się opresyjnym relacjom i pyta o sens życia, gdy ceną jest zdrada siebie. Historię osadza w retrofuturystycznym świecie, w którym przeszłość współistnieje z wyobrażoną przyszłością.",
+    "link": "https://www.newsweek.pl/kultura/dlaczego-tkwimy-w-nieszczesliwych-zwiazkach-odpowiedz-w-operze-janacka/7tgq5xx",
+    "image": "https://ocdn.eu/pulscms-transforms/1/VFek9kpTURBXy82NzU4NzIwYmEzMzMwYTMyNGRiNWQ1OWY4ZmJkYzk3ZC5qcGeRkwXMyMyF3gABoTAF",
+    "source": "Newsweek Polska",
+    "also": [],
+    "published": "2027-01-01T07:21:35+00:00",
+    "topic": "polityka"
+   }
+  ],
+  "krakow": [
+   {
+    "title": "Przeboje lat 80. i taniec na rynku. Nowy Sącz przywitał Nowy Rok",
+    "summary": "Mieszkańcy Nowego Sącza powitali 2027 rok przy dźwiękach przebojów z lat 80. Miejską zabawę na rynku poprowadził DJ Bigozz, a muzyka porwała część uczestników do tańca. Sylwestrowa noc w mieście przebiegła spokojnie.",
+    "link": "https://radiokrakow.pl/wiadomosci/nowy-sacz/przeboje-lat-80-i-taniec-na-rynku-nowy-sacz-przywital-nowy-rok/189565",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-warszawa-ph9412885/alternates/LANDSCAPE_1280",
+    "source": "Radio Kraków",
+    "also": [
+     "TVN24"
+    ],
+    "published": "2027-01-01T12:55:17+00:00",
+    "topic": "kultura"
+   },
+   {
+    "title": "Spalona choinka w Krakowie, pożary i dziewięć osób rannych w wypadku. Bilans nocy sylwestrowej w Małopolsce",
+    "summary": "Spalona choinka na placu Centralnym w Krakowie, pożary koszy na śmieci i kontenerów oraz groźny wypadek w Gronkowie koło Nowego Targu – to bilans nocy sylwestrowej w Małopolsce. Strażacy interweniowali około 70 razy, a przyczyną niemal wszystkich pożarów były fajerwerki.",
+    "link": "https://radiokrakow.pl/wiadomosci/nowy-targ/spalona-choinka-pozary-i-dziewiec-osob-rannych-w-wypadku-bilans-nocy-sylwestrowej-w-malopolsce/189555",
+    "image": "https://ipla.pluscdn.pl/dituel/cp/94/94n3zycqn3zhszcq4jcqqtq43s8iyk6j.jpg",
+    "source": "Radio Kraków",
+    "also": [
+     "Polsat News"
+    ],
+    "published": "2027-01-01T07:29:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Koniec nocnych wypraw po alkohol do Kościeliska. Nowa ustawa sporo zmieni pod Tatrami",
+    "summary": "Trzy czwarte policyjnych interwencji w miniony weekend pod Tatrami dotyczyło osób po spożyciu alkoholu. Czy ogólnopolska prohibicja to zmieni?",
+    "link": "https://lovekrakow.pl/podhale/koniec-nocnych-wypraw-po-alkohol-do-koscieliska-nowa-ustawa-sporo-zmieni-pod-tatrami",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/335651814edad9406332259f046f9556.JPG.webp?itok=5hMKVbyo",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2027-01-01T13:00:01+00:00",
+    "topic": "polityka"
+   },
+   {
+    "title": "Sylwestrowa noc dała się we znaki lekarzom. SOR w Krakowie zanotował rekord",
+    "summary": "Zatrucia alkoholem i czadem, urazy głowy, złamania, zaostrzenia chorób przewlekłych, a także problemy związane z używaniem substancji psychoaktywnych – tak wyglądał sylwestrowy dyżur lekarzy ze Szpitala Wojskowego w Krakowie.",
+    "link": "https://lovekrakow.pl/sylwestrowa-noc-dala-sie-we-znaki-lekarzom-sor-w-krakowie-zanotowal-rekord",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2020-08/61596268975_11_.jpg.webp?h=c6cb2754&itok=qb6qG9Lp",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2027-01-01T09:30:01+00:00",
+    "topic": "zdrowie"
+   },
+   {
+    "title": "Jarmark na Rynku Głównym dobiega końca. Warto wykorzystać ostatni dzień",
+    "summary": "Krakowski jarmark bożonarodzeniowy kończy działalność. 1 stycznia można jeszcze odwiedzić stoiska na Rynku Głównym, zrobić zakupy i skorzystać z gastronomicznej oferty.",
+    "link": "https://lovekrakow.pl/jarmark-na-rynku-glownym-dobiega-konca-warto-wykorzystac-ostatni-dzien",
+    "image": "https://lovekrakow.pl/sites/default/files/styles/teaser_card_xxxl/public/images/2026-12/768796c13b42043eaacba8f26d20ef64.JPG.webp?itok=XNZLNaqU",
+    "source": "LoveKraków",
+    "also": [],
+    "published": "2027-01-01T09:01:01+00:00",
+    "topic": "gospodarka"
+   },
+   {
+    "title": "Gotowe kartki z ŻYCZENIAMI na Nowy Rok 2027 do pobrania za darmo. Piękne życzenia noworoczne od serca dla rodziny i znajomych 1.01",
+    "summary": "Kartki z noworocznymi życzeniami to świetny sposób by sprawić przyjemność najbliższej osobie. Taką kartkę online wystarczy pobrać wraz z dołączonymi do niej życzeniami i wysłać w formie SMS, e-maila czy wiadomości na Facebooku. U nas znajdziecie piękne propozycje kartek z życzeniami na Nowy Rok.",
+    "link": "https://gazetakrakowska.pl/gotowe-kartki-z-zyczeniami-na-nowy-rok-2027-do-pobrania-za-darmo-piekne-zyczenia-noworoczne-od-serca-dla-rodziny-i-znajomych-101/ar/c11-18190593",
+    "image": "https://d-pt.ppstatic.pl/kadry/k/r/1/a1/29/6b3295d828381_o,size,640x400,q,71,h,a8ae89.jpg",
+    "source": "Gazeta Krakowska",
+    "also": [],
+    "published": "2027-01-01T11:31:00+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "Sylwester w Nowym Sączu. Tak wyglądało powitanie Nowego Roku z lotu ptaka",
+    "summary": "Kolorowe fajerwerki rozświetliły nocne niebo nad Nowym Sączem. Na zdjęciach widać, jak w różnych częściach miasta niemal jednocześnie rozbłyskują sztuczne ognie.",
+    "link": "https://radiokrakow.pl/galerie/sylwester-w-nowym-saczu-tak-wygladalo-powitanie-nowego-roku-z-lotu-ptaka/189562",
+    "image": "https://radiokrakow.pl/media/article/189562/7c8c9945d85759d827a1a0aebd3744b8.webp",
+    "source": "Radio Kraków",
+    "also": [],
+    "published": "2027-01-01T11:33:01+00:00",
+    "topic": "technologie"
+   },
+   {
+    "title": "Zaraz po północy miejska choinka stanęła w ogniu",
+    "summary": "Płomienie na szczycie kilkumetrowej choinki w centrum krakowskiej Nowej Huty. Prawdopodobną przyczyną pożaru były fajerwerki.",
+    "link": "https://tvn24.pl/krakow/pozar-choinki-w-nowej-hucie-strazacy-interweniowali-tuz-po-polnocy-st9412993",
+    "image": "https://tvn24.pl/_e/i/najnowsze/cdn-zdjecie-pozar-choinki-w-nowej-hucie-ph9413010/alternates/LANDSCAPE_1280",
+    "source": "TVN24",
+    "also": [],
+    "published": "2027-01-01T08:58:15+00:00",
+    "topic": "społeczeństwo"
+   },
+   {
+    "title": "„Odebrała matce własne dzieci”. Regencja Elżbiety Łokietkówny w Polsce miała swoją bezwzględną cenę",
+    "summary": "Gdy po śmierci Kazimierza Wielkiego w 1370 roku rządy w Polsce przejęli Andegawenowie, regencja Elżbiety Łokietkówny wydawała się genialnym posunięciem jej syna Ludwika. Z czasem jednak twardy charakter i faworyzowanie węgierskiego dworu doprowadziły do otwartego buntu i krwi na ulicach Krakowa.",
+    "link": "https://www.national-geographic.pl/historia/odebrala-matce-wlasne-dzieci-regencja-elzbiety-lokietkowny-w-polsce-miala-swoja-bezwzgledna-cene/",
+    "image": "https://cdn.burdamedia.pl/ng_prod/default/0003/59/thumb_258369_reference.jpg",
+    "source": "National Geographic Polska",
+    "also": [],
+    "published": "2027-01-01T08:15:44+00:00",
+    "topic": "nauka"
+   },
+   {
+    "title": "To najdroższy hotel w Polsce. Za jedną dobę można kupić... auto",
+    "summary": "Szukając dostępnego miejsca w bazie hotelowej, większość Polek i Polaków szuka opcji w rozsądnych cenach. Jednocześnie wiele osób chciałoby chociaż raz przekonać się, jakie warunki oferuje najdroższy hotel w Polsce. Tym bardziej że cena jednej doby hotelowej to równowartość samochodu.",
+    "link": "https://businessinsider.com.pl/lifestyle/to-najdrozszy-hotel-w-polsce-za-jedna-dobe-mozna-kupic-auto/jrz326g",
+    "image": "https://cdn.businessinsider.com.pl/1/N22k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8zMjM4ODFkZDE5ODkxMWJiOTU2ZjJjNjhjYTc2ZmM3My5qcGeSlQPM3c0B-s0O280IXJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Business Insider Polska",
+    "also": [],
+    "published": "2027-01-01T07:30:00+00:00",
+    "topic": "gospodarka"
+   }
+  ],
+  "kultura": [
+   {
+    "title": "Coffin prayers and snow cricket: photos of the day – Friday",
+    "summary": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world",
+    "link": "https://www.theguardian.com/news/gallery/2027/jan/01/coffin-prayers-and-snow-cricket-photos-of-the-day-friday",
+    "image": "https://i.guim.co.uk/img/media/05df729e2c146be530d619903e871f2fac8f12b3/0_0_3250_2600/master/3250.png?width=140&quality=85&auto=format&fit=max&s=fa56bf423825ffeaaa125c55d0f7fc60",
+    "source": "The Guardian",
+    "also": [],
+    "published": "2027-01-01T12:04:54+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Dyrektor skansenu w Sanoku: na kolejny kościół w miejsce spalonego poczekamy lata",
+    "summary": "Po sierpniowym pożarze, który strawił zabytkowy kościół w skansenie w Sanoku, muzealnicy szukają drewnianej świątyni, którą mogliby przenieść na jego miejsce. Są już pierwsze propozycje, ale zanim kościół stanie w skansenie, miną lata - powiedział PAP dyrektor muzeum Marcin",
+    "link": "https://dzieje.pl/wiadomosci/dyrektor-skansenu-w-sanoku-na-kolejny-kosciol-w-miejsce-spalonego-poczekamy-lata",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/pap_20260819_0LD.jpg?h=5eee306a&itok=1ftJ1ebO",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2027-01-01T06:00:00+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "La collectionnite, une manie bien ancrée en Belgique",
+    "summary": "Dans le pays, ce sont surtout des individus qui ont investi dans l’art après 1945, pour des questions de prestige, d’intérêt financier ou de goût personnel, donnant naissance à de grandes collections privées et de nombreuses fondations.",
+    "link": "https://www.lemonde.fr/culture/article/2027/01/01/la-collectionnite-une-manie-bien-ancree-en-belgique_6827243_3246.html",
+    "image": "https://img.lemde.fr/2026/12/29/153/0/1280/640/644/322/60/0/29e3f94_upload-1-zacgpqna2w5d-ddw-4-groot.jpg",
+    "source": "Le Monde",
+    "also": [],
+    "published": "2027-01-01T05:30:10+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+    "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+    "link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg",
+    "source": "BBC News",
+    "also": [],
+    "published": "2027-01-01T09:22:34+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Przewodnik po kulturze na 2027. Od Czapskiego po Scorsesego",
+    "summary": "W najnowszej odsłonie \"Kuratora kultury\" podsumowujemy 2026 r., podrzucamy pomysły na spędzenie Nowego Roku oraz śmiało patrzymy na nadchodzące miesiące w kulturze, wyłuskując kilka ciekawych propozycji.",
+    "link": "https://kultura.onet.pl/wiadomosci/nowosci-w-kulturze-2027-serial-o-kennedych-wystawa-czapskiego-i-film-scorsese/w4kvrb8",
+    "image": "https://cdn.kultura.onet.pl/1/yOik9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kZGIwZTRjMDJjNzJiMzY5MDIwNWM2YzZmY2Q0NWMzMS5wbmeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2027-01-01T09:11:48+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "8 Things Our Critics Are Looking Forward to in 2027",
+    "summary": "Greta Gerwig takes on C.S. Lewis, the Brooklyn Museum opens a new permanent gallery and the Wooster Group plans a trip for the audience.",
+    "link": "https://www.nytimes.com/2027/01/01/arts/tv-movie-art-picks-2027.html",
+    "image": null,
+    "source": "The New York Times",
+    "also": [],
+    "published": "2027-01-01T10:00:50+00:00",
+    "topic": "muzea"
+   },
+   {
+    "title": "Musiques afro-caribéennes : nos coups de cœur de l’année 2026, par « Le jazz et la salsa »",
+    "summary": "Cette année encore, le succès insolent de Bad Bunny a permis de mettre en lumière les musiques latines traditionnelles. « Le jazz et la salsa » vous propose dix albums publiés en 2026 qui témoignent de leur vitalité.",
+    "link": "https://www.lemonde.fr/le-jazz-et-la-salsa/article/2027/01/01/musiques-afro-caribeennes-nos-coups-de-c-ur-de-l-annee-2026-par-le-jazz-et-la-salsa_6827297_5324427.html",
+    "image": "https://img.lemde.fr/2026/12/31/200/0/1600/800/644/322/60/0/4d8ae24_upload-1-et0q9eb6l0v1-bestof2026.jpg",
+    "source": "Le Monde",
+    "also": [],
+    "published": "2027-01-01T10:18:05+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+    "summary": "Analysts expect little or no growth in ticket sales in 2027, even with more movies headed to theaters.",
+    "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+    "image": "https://static01.nyt.com/images/2026/01/02/multimedia/02biz-box-office-mqgc/02biz-box-office-mqgc-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2027-01-01T10:01:46+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Geese on the Grammys, Psyop Accusations and the Perils of Being Cool",
+    "summary": "The breakout rock band",
+    "link": "https://www.nytimes.com/2027/01/01/arts/music/geese-popcast-interview-cameron-winter-grammys.html",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/geese-promo-hkfg/geese-promo-hkfg-mediumSquareAt3X.jpg",
+    "source": "The New York Times",
+    "also": [],
+    "published": "2027-01-01T10:01:08+00:00",
+    "topic": "muzyka"
+   },
+   {
+    "title": "Takiego horroru w Polsce nie było. \"Opi\" idzie na całość [RECENZJA]",
+    "summary": "Zawsze cieszy mnie, kiedy polscy twórcy nie boją się kina gatunkowego. A jeszcze bardziej, kiedy wychodzi im ono tak dobrze jak w przypadku \"Opi\" Marty Giec. To horror, który czerpie z kaszubskich wierzeń, nie szczędzi widzom krwi i niepokojących obrazów, ale najwięcej strachu przynosi wcale nie za sprawą…",
+    "link": "https://kultura.onet.pl/film/recenzje/opi-polacy-nie-gesi-swoje-strachy-maja-ten-horror-naprawde-potrafi-przestraszyc/sjy8kqz",
+    "image": "https://cdn.kultura.onet.pl/1/oGFk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9jMzFjN2IwYTEyZTIxYzEwNjNiMGU2OGJjZmI5MzZjZi5qcGeSlQMAL80F3M0DTJMFzQlgzQZA3gACoTAHoTEE",
+    "source": "Onet Kultura",
+    "also": [],
+    "published": "2027-01-01T11:00:00+00:00",
+    "topic": "sztuka"
+   },
+   {
+    "title": "Porzucili role, które mogły zmienić ich kariery. Jeden stracił aż 100 milionów",
+    "summary": "Nie każdy aktor marzy o milionowych kontraktach i sławie zapisanej w historii kina. Niektórzy odrzucają propozycje, które innym wydawałyby się spełnieniem marzeń. Powody bywają zaskakujące - od obaw o reputację po zwyczajny brak chemii z reżyserem.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,30499374,connery-w-roli-gandalfa-nie-tylko-on-odmowil-pokaznej-sumki.html",
+    "image": "https://bi.im-g.pl/im/c9/a7/1f/z33190089IHG,Ian-McKellen-jako-Gandalf.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2027-01-01T08:02:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Otwierał okno na Europę w czasach, gdy granice były zamknięte - 110 lat temu urodził się Erwin Axer",
+    "summary": "110 lat temu, 1 stycznia 1917 r. w Wiedniu, urodził się Erwin Axer – reżyser i wieloletni dyrektor warszawskiego Teatru Współczesnego. W czasach PRL otworzył polską scenę na zakazaną zachodnią dramaturgię – wystawił w kraju m.in. sztuki Maxa Frischa, Bertolta Brechta i Thomasa Bernharda.",
+    "link": "https://dzieje.pl/wiadomosci/otwieral-okno-na-europe-w-czasach-gdy-granice-byly-zamkniete-110-lat-temu-urodzil-sie",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202701/pap_19620201_001.jpg?itok=mipJbO2k",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2027-01-01T08:01:35+00:00",
+    "topic": "teatr"
+   },
+   {
+    "title": "W PRL-u ustawiały się dla niej kolejki. Znów zagrała w horrorze, który zachwycił w USA",
+    "summary": "Na kultową \"Wilczycę\" z 1982 roku ustawiały się kolejki w Polsce i za granicą. Tylko u nas obejrzały go dwa miliony widzów. To pierwszy film grozy, jaki odniósł w naszym kraju tak duży sukces frekwencyjny.",
+    "link": "https://kultura.gazeta.pl/kultura/7,114438,33187178,w-prl-u-ustawialy-sie-dla-niej-kolejki-znow-zagrala-w-horrorze.html",
+    "image": "https://bi.im-g.pl/im/79/a7/1f/z33191289IHG,Iwona-Bielska-w--Opi-.jpg",
+    "source": "Wyborcza Kultura",
+    "also": [],
+    "published": "2027-01-01T06:31:00+00:00",
+    "topic": "film"
+   },
+   {
+    "title": "Represje wobec zespołu rockowego przelały czarę - 50 lat temu powstała Karta 77",
+    "summary": "Rządzeni od stłumienia Praskiej Wiosny żelazną ręką mieszkańcy Czechosłowacji 50 lat temu znów zaczęli się burzyć. Impulsem były represje wobec muzyków zespołu rockowego The Plastic People of Universe, a efektem Karta 77 – ogłoszona 1",
+    "link": "https://dzieje.pl/wiadomosci/represje-wobec-zespolu-rockowego-przelaly-czare-50-lat-temu-powstala-karta-77",
+    "image": "https://dzieje.pl/sites/default/files/styles/boxes_sg_small_crop/public/202612/PAP_Wdowinski_Karta77a.jpg?h=ed8ecabe&itok=kwUiYZZS",
+    "source": "Dzieje.pl",
+    "also": [],
+    "published": "2027-01-01T06:06:07+00:00",
+    "topic": "muzyka"
+   }
+  ]
+ }
+}
